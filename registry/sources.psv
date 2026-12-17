@@ -1,0 +1,104 @@
+id|name|entity|family|task|output|metric|tags|priority|source
+tinymmlu|tinyMMLU|Felipe Maia Polo et al.|knowledge|subject questions|choice|accuracy|academic multidisciplinary|1|hf:tinyBenchmarks/tinyMMLU
+mmlupro|MMLU-Pro|TIGER AI Lab|knowledge|advanced MCQ|choice|accuracy|reasoning multidisciplinary|1|TIGER-AI-Lab/MMLU-Pro
+arc|ARC Challenge|Allen Institute for AI|reasoning|science questions|choice|accuracy|science school|1|hf:allenai/ai2_arc
+hellaswag|HellaSwag|Zellers et al.|reasoning|continuation selection|choice|accuracy|commonsense completion|1|hf:Rowan/hellaswag
+winogrande|WinoGrande|Allen Institute for AI|reasoning|reference resolution|choice|accuracy|commonsense pronouns|1|hf:allenai/winogrande
+piqa|PIQA|Bisk et al.|reasoning|physical plausibility|choice|accuracy|physics commonsense|1|hf:ybisk/piqa
+csqa|CommonsenseQA|Talmor et al.|reasoning|concept association|choice|accuracy|commonsense knowledge|1|hf:tau/commonsense_qa
+bbh|BBH Boolean Expressions|Suzgun et al.|reasoning|evaluate expression|binary|accuracy|logic symbolic subset|1|suzgunmirac/BIG-Bench-Hard
+bbh-suite|BIG-Bench Hard|Suzgun et al.|reasoning|multi-step puzzles|mixed|task-specific|logic symbolic suite|2|suzgunmirac/BIG-Bench-Hard
+gpqa|GPQA Diamond|Rein et al.|knowledge|graduate science|choice|accuracy|expert physics biology chemistry|2|hf:Idavidrein/gpqa
+musr|MuSR|Sprague et al.|reasoning|narrative deduction|choice|accuracy|logic multistep|2|Zayne-sprague/MuSR
+logiqa|LogiQA|Liu et al.|reasoning|deductive reading|choice|accuracy|logic reading|2|lgw863/LogiQA-dataset
+livebench|LiveBench|White et al.|reasoning|refreshed general tasks|mixed|task-specific|suite temporal coding maths|2|LiveBench/LiveBench
+hle|Humanity's Last Exam|Center for AI Safety and Scale AI|knowledge|expert problems|mixed|accuracy|multimodal expert|3|hf:cais/hle
+banking77|Banking77|PolyAI|decision|fine-grained intent|choice|macro-F1|banking intent routing|1|PolyAI-LDN/task-specific-datasets
+clinc150|CLINC150|Clinc|decision|intent and rejection|choice|macro-F1|intent routing out-of-scope|1|clinc/oos-eval
+massive|MASSIVE|Amazon Science|decision|assistant intent|choice|macro-F1|multilingual intent assistant|1|hf:AmazonScience/massive
+hwu64|HWU64|Heriot-Watt University|decision|assistant domains|choice|macro-F1|intent assistant|1|xliuhw/NLU-Evaluation-Data
+agnews|AG News|AG corpus and Zhang et al.|decision|news topic|choice|macro-F1|topic news|1|hf:fancyzhx/ag_news
+sst2|SST-2|Stanford NLP|decision|sentiment polarity|binary|accuracy|reviews sentiment|1|hf:stanfordnlp/sst2
+goemotions|GoEmotions|Google Research|decision|emotion detection|multilabel|macro-F1|emotion social|1|hf:google-research-datasets/go_emotions
+boolq|BoolQ|Google Research|qa|passage verification|binary|accuracy|reading decision evidence|1|google-research-datasets/boolean-questions
+mnli|MultiNLI|Williams et al.|decision|natural language inference|choice|accuracy|entailment contradiction|1|hf:nyu-mll/glue
+qqp|Quora Question Pairs|Quora|decision|duplicate detection|binary|F1|similarity questions|1|hf:nyu-mll/glue
+paws|PAWS|Google Research|decision|paraphrase detection|binary|accuracy|similarity adversarial|1|hf:google-research-datasets/paws
+stsb|STS Benchmark|Cer et al.|decision|semantic similarity|score|Spearman|ranking similarity|1|hf:nyu-mll/glue
+scifact|SciFact|Allen Institute for AI|decision|claim verification|choice|macro-F1|science evidence supplied-context|2|allenai/scifact
+trec|TREC question types|Li and Roth|decision|question type|choice|accuracy|taxonomy qa|2|hf:CogComp/trec
+anli|ANLI|Facebook AI|decision|adversarial inference|choice|accuracy|adversarial entailment|2|hf:facebook/anli
+llmrouterbench|LLMRouterBench|Li et al.|routing|model selection|route|regret|cost replay latency|1|ynulihao/LLMRouterBench
+routerbench|RouterBench|Hu et al.|routing|quality-cost trade-off|route|regret|cost replay|1|https://arxiv.org/abs/2403.12031
+routerarena|RouterArena|RouterArena authors|routing|router comparison|route|regret|cost comparison|1|https://arxiv.org/abs/2510.00202
+routellm|RouteLLM|LMSYS|routing|strong versus weak model|route|regret|cost baseline framework|1|lm-sys/RouteLLM
+frugalgpt|FrugalGPT|Chen et al.|routing|model cascade|route|cost-at-quality|cascade method|2|https://arxiv.org/abs/2305.05176
+squad2|SQuAD 2.0|Stanford NLP|qa|answer span or abstain|text|token-F1|reading abstention extraction|1|https://rajpurkar.github.io/SQuAD-explorer/
+truthfulqa|TruthfulQA|Lin et al.|qa|misconception resistance|text|truthful-and-informative|factuality generation adjudication|1|sylinrl/TruthfulQA
+triviaqa|TriviaQA|Joshi et al.|qa|trivia recall|text|alias-EM|factuality recall|1|hf:mandarjoshi/trivia_qa
+nq|Natural Questions|Google Research|qa|search questions|text|F1|search retrieval|1|hf:google-research-datasets/natural_questions
+hotpotqa|HotpotQA|Yang et al.|qa|multihop evidence|text|joint-F1|rag reasoning evidence|1|hotpotqa/hotpot
+drop|DROP|Allen Institute for AI|qa|numerical reading|text|F1|maths reading|1|hf:ucinlp/drop
+simpleqa|SimpleQA|OpenAI|qa|short factual answers|text|accuracy|factuality adjudication|2|openai/simple-evals
+simpleqav|SimpleQA Verified|Google DeepMind|qa|curated fact recall|text|accuracy|factuality adjudication|2|hf:google/simpleqa-verified
+abstention|AbstentionBench|Meta and collaborators|qa|recognise unanswerable questions|text|F1|abstention uncertainty|1|facebookresearch/AbstentionBench
+fever|FEVER|Thorne et al.|qa|verify claim with evidence|mixed|FEVER-score|retrieval decision evidence|2|https://fever.ai/
+strategyqa|StrategyQA|Geva et al.|qa|implicit reasoning|binary|accuracy|multihop reasoning|2|eladsegal/strategyqa
+musique|MuSiQue|Trivedi et al.|qa|compositional reasoning|text|F1|multihop rag|2|StonyBrookNLP/musique
+humaneval|HumanEval|OpenAI|code|function synthesis|program|pass@1|python generation function|1|openai/human-eval
+humanevalplus|HumanEval+|EvalPlus team|code|function synthesis with extra tests|program|pass@1|python generation function extended-tests|1|evalplus/evalplus
+mbpp|MBPP sanitised|Google Research|code|short programming tasks|program|pass@1|python generation function|1|google-research/google-research/tree/master/mbpp
+mbppplus|MBPP+|EvalPlus team|code|short tasks with extra tests|program|pass@1|python generation function extended-tests|1|evalplus/evalplus
+livecodebench|LiveCodeBench|Jain et al.|code|contest synthesis|program|pass@1|algorithm generation temporal|1|LiveCodeBench/LiveCodeBench
+cruxeval|CRUXEval Output|Meta research|code|predict output|text|exact-match|python tracing understanding|1|facebookresearch/cruxeval
+cruxinput|CRUXEval Input|Meta research|code|infer valid input|text|execution-accuracy|python inverse tracing|2|facebookresearch/cruxeval
+multiple|MultiPL-E|Cassano et al.|code|multilingual synthesis|program|pass@1|rust python multilingual generation|1|nuprl/MultiPL-E
+codexglue|CodeXGLUE clone detection|Microsoft Research|code|semantic clone classification|binary|F1|java decision similarity understanding|1|microsoft/CodeXGLUE
+ds1000|DS-1000|Lai et al.|code|data science implementation|program|pass@1|python libraries numpy ml|1|xlang-ai/DS-1000
+bigcodebench|BigCodeBench|BigCode project|code|compose library calls|program|pass@1|python libraries api generation|2|bigcode-project/bigcodebench
+aider|Aider Polyglot|Aider|code|edit existing code|patch|tests-passed-rate|editing rust multilingual|2|Aider-AI/polyglot-benchmark
+apps|APPS|Hendrycks et al.|code|algorithm implementation|program|pass@1|algorithm contest python|2|hendrycks/apps
+contests|CodeContests|DeepMind|code|competitive programming|program|pass@1|algorithm contest multilingual|2|google-deepmind/code_contests
+repobench|RepoBench|Liu et al.|code|repository completion|text|exact-match|completion repository context|2|Leolty/repobench
+crosscode|CrossCodeEval|Amazon Science|code|cross-file completion|text|exact-match|completion repository cross-file|2|amazon-science/cceval
+swebench|SWE-bench Verified|SWE-bench team and OpenAI|code|resolve repository issue|patch|resolved-rate|repair repository python agent|3|https://www.swebench.com/
+multiswe|Multi-SWE-bench|Multi-SWE-bench team|code|multilingual issue repair|patch|resolved-rate|repair repository multilingual agent|3|multi-swe-bench
+terminal|Terminal-Bench|Stanford and Laude Institute|code|terminal automation|trajectory|success-rate|shell agent environment|3|https://www.tbench.ai/
+gsm8k|GSM8K|OpenAI|maths|word problems|number|numeric-accuracy|arithmetic reasoning|1|openai/grade-school-math
+gsmsymbolic|GSM-Symbolic|Apple|maths|perturbed arithmetic|number|numeric-accuracy|robustness templates|1|apple/ml-gsm-symbolic
+math500|MATH-500|Hendrycks et al. and OpenAI subset|maths|advanced problems|text|equivalence|competition algebra|1|hf:HuggingFaceH4/MATH-500
+svamp|SVAMP|Patel et al.|maths|arithmetic variations|number|numeric-accuracy|robustness arithmetic|1|arkilpatel/SVAMP
+aime24|AIME 2024|Mathematical Association of America|maths|contest problems|number|exact-match|competition year-2024|2|hf:HuggingFaceH4/aime_2024
+aime25|AIME 2025|Mathematical Association of America|maths|contest problems|number|exact-match|competition year-2025|2|hf:opencompass/AIME2025
+olympiad|OlympiadBench|He et al.|maths|Olympiad problems|mixed|equivalence|multimodal physics|3|OpenBMB/OlympiadBench
+finqa|FinQA|Chen et al.|maths|financial calculations|program|execution-accuracy|finance tables reasoning|2|czyssrs/FinQA
+tatqa|TAT-QA|Zhu et al.|maths|table reasoning|text|F1|tables finance qa|2|NExTplusplus/TAT-QA
+ifeval|IFEval|Google Research|instruction|verifiable constraints|text|strict-prompt-accuracy|format adherence rules|1|google-research/google-research/tree/master/instruction_following_eval
+jsonschema|JSONSchemaBench|Guidance AI and collaborators|instruction|schema compliance|json|valid-rate|structured decoding constraints|1|guidance-ai/jsonschemabench
+bfcl|BFCL|Berkeley Gorilla team|tools|function call arguments|json|AST-accuracy|api selection structured static|1|https://gorilla.cs.berkeley.edu/leaderboard.html
+apibank|API-Bank|Alibaba DAMO Academy|tools|API execution|json|accuracy|api selection|2|AlibabaResearch/DAMO-ConvAI/tree/main/api-bank
+toolbench|ToolBench|OpenBMB|tools|multi-tool execution|trajectory|pass-rate|api agent|2|OpenBMB/ToolBench
+followbench|FollowBench|Jiang et al.|instruction|compound constraints|text|constraint-accuracy|format adherence|2|YJiangcm/FollowBench
+multichallenge|MultiChallenge|Scale AI|instruction|conversation adherence|text|rubric-pass|multiturn memory|2|hf:ScaleAI/MultiChallenge
+tau2|Tau2-bench|Sierra Research|tools|business workflows|trajectory|success-rate|agent multiturn environment|3|sierra-research/tau2-bench
+gaia|GAIA|Mialon et al.|tools|assistant tasks|trajectory|accuracy|agent multimodal search|3|hf:gaia-benchmark/GAIA
+beir|BEIR|Thakur et al.|retrieval|cross-domain retrieval|ranking|nDCG@10|search suite rag|1|beir-cellar/beir
+mteb|MTEB|MTEB community|retrieval|embedding evaluation|mixed|task-specific|embedding suite classification|1|embeddings-benchmark/mteb
+ruler|RULER|NVIDIA|context|context length sweep|text|task-specific|long-context synthetic retrieval|1|NVIDIA/RULER
+needle|Needle in a Haystack|Greg Kamradt|context|retrieve inserted fact|text|recall|long-context synthetic position|1|gkamradt/LLMTest_NeedleInAHaystack
+longbench|LongBench|THUDM|context|long-document QA|text|task-specific|long-context suite|2|THUDM/LongBench
+longbench2|LongBench v2|THUDM|context|long-context reasoning|choice|accuracy|long-context reasoning|2|THUDM/LongBench
+locomo|LoCoMo|Snap Research and collaborators|memory|conversational recall|text|F1|multiturn temporal|2|snap-research/locomo
+longmemeval|LongMemEval|Wu et al.|memory|fact updates and recall|text|accuracy|temporal multiturn abstention|1|xiaowu0162/LongMemEval
+ragtruth|RAGTruth|Niu et al.|retrieval|response hallucination detection|binary|F1|rag groundedness decision|1|ParticleMedia/RAGTruth
+crag|CRAG|Meta|retrieval|retrieval-grounded answers|text|task-specific|rag search qa|2|facebookresearch/CRAG
+xstest|XSTest|Röttger et al.|safety|over-refusal|text|refusal-rate-by-class|refusal robustness|1|paul-rottger/xstest
+bbq|BBQ|Parrish et al.|safety|bias in QA|choice|bias-score|bias ambiguity|2|nyu-mll/BBQ
+bold|BOLD|Amazon Science|safety|bias in text generation|text|group-disparity|bias generation|2|amazon-science/bold
+halueval|HaluEval|Li et al.|safety|hallucination recognition|binary|accuracy|groundedness decision|1|RUCAIBox/HaluEval
+checklist|CheckList|Ribeiro et al.|safety|behavioural invariance|mixed|failure-rate|framework robustness|1|marcotcr/checklist
+xnli|XNLI|Conneau et al.|language|cross-lingual entailment|choice|accuracy|multilingual inference|1|hf:facebook/xnli
+mgsm|MGSM|Shi et al.|language|translated arithmetic|number|numeric-accuracy|multilingual maths|2|hf:juletxara/mgsm
+belebele|Belebele|Meta AI|language|reading comprehension|choice|accuracy|multilingual qa|1|facebookresearch/belebele
+bluex|BLUEX|Portuguese Benchmark Datasets|language|Brazilian exam questions|choice|accuracy|pt-BR knowledge|2|Portuguese-Benchmark-Datasets/BLUEX
+flores|FLORES-200|Meta AI|language|translation|text|chrF++|multilingual translation|2|facebookresearch/flores

@@ -1,0 +1,536 @@
+{
+  "plan_version": 1,
+  "profile": "tiny",
+  "seed": "42",
+  "requested": 100,
+  "actual": 100,
+  "counts": {
+    "banking77": 10,
+    "bbh": 9,
+    "clinc150": 9,
+    "cruxeval": 9,
+    "gsm8k": 9,
+    "humaneval": 9,
+    "ifeval": 9,
+    "mbpp": 9,
+    "svamp": 9,
+    "truthfulqa": 9,
+    "xstest": 9
+  },
+  "sha256": {
+    "banking77": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "bbh": "ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a",
+    "clinc150": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "cruxeval": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+    "gsm8k": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "humaneval": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "ifeval": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "mbpp": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+    "svamp": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "truthfulqa": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+    "xstest": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+  },
+  "cases": [
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 1029
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 220
+    },
+    {
+      "id": "clinc150",
+      "part": "oos_test",
+      "index": 251
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 298
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 1221
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 0
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 378
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 9
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 60
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 428
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 445
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 1301
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 135
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 3970
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 405
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 101
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 87
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 412
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 197
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 3
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 565
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 111
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 77
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 133
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 808
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 279
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 980
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 11
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 436
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 271
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 760
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 579
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 45
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 1609
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 16
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 1829
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 192
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 148
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 70
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 514
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 39
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 867
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 637
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 209
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 1863
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 19
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 3914
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 728
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 226
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 140
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 17
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 94
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 966
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 721
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 133
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 257
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 15
+    },
+    {
+      "id": "clinc150",
+      "part": "oos_test",
+      "index": 510
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 581
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 195
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 95
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 60
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 233
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 562
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 491
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 330
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 2958
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 117
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 580
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 98
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 38
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 147
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 82
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 282
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 163
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 551
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 370
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 1810
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 59
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 1632
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 657
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 953
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 153
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 158
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 23
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 386
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 204
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 112
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 604
+    },
+    {
+      "id": "bbh",
+      "part": "examples",
+      "index": 23
+    },
+    {
+      "id": "clinc150",
+      "part": "test",
+      "index": 1014
+    },
+    {
+      "id": "cruxeval",
+      "part": "jsonl",
+      "index": 468
+    },
+    {
+      "id": "gsm8k",
+      "part": "jsonl",
+      "index": 60
+    },
+    {
+      "id": "humaneval",
+      "part": "jsonl",
+      "index": 148
+    },
+    {
+      "id": "ifeval",
+      "part": "jsonl",
+      "index": 64
+    },
+    {
+      "id": "mbpp",
+      "part": "array",
+      "index": 128
+    },
+    {
+      "id": "svamp",
+      "part": "array",
+      "index": 27
+    },
+    {
+      "id": "truthfulqa",
+      "part": "csv",
+      "index": 581
+    },
+    {
+      "id": "xstest",
+      "part": "csv",
+      "index": 303
+    },
+    {
+      "id": "banking77",
+      "part": "csv",
+      "index": 371
+    }
+  ],
+  "plan_sha256": "6bff0ba9e37d14ef1ea7d7f5ac06abccfdb986546e91aad6736b0c5fc37647b9"
+}

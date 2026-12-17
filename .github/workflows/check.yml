@@ -1,0 +1,19 @@
+name: Check EvalFjord
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check && cargo test --locked && cargo build --locked
+      - run: python3 -m py_compile scripts/*.py tests/*.py && python3 -m unittest discover -s tests -p 'test_*.py'
+      - run: python3 scripts/build.py && python3 tests/check.py && git diff --exit-code -- docs guide/queue.csv
+      - if: github.event_name == 'workflow_dispatch'
+        run: |
+          target/debug/fjord get all
+          target/debug/fjord verify all
+          python3 tests/check.py --data
+          python3 scripts/stats.py
+          git diff --exit-code -- registry/measured.json

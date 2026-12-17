@@ -1,0 +1,5 @@
+{
+ "baseline":{"shots":0,"repetitions":1,"input":"original","decoding":"provider-default"},
+ "axes":{"shots":[0,1,3,5],"repetitions":[1,3,5],"input":["original","typos","speech-transcript","distractors","missing-evidence","conflict","permuted-labels","code-switching"],"locale":["en-AU","pt-BR","es"],"context_tokens":[2048,8192,16384,32768],"concurrency":[1,4,16],"cache":["cold","warm"],"decoding":["unconstrained","enum","schema"]},
+ "policy":"Change one axis per comparison. Validate labels for each variant. Keep translations and derivatives grouped with the original. Do not generate a Cartesian product."
+}

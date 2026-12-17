@@ -1,0 +1,27 @@
+{
+  "status": "proposed",
+  "cases": {
+    "tinymmlu": 100,
+    "mmlupro": 50,
+    "arc": 50,
+    "bbh-suite": 50,
+    "gsm8k": 50,
+    "gsmsymbolic": 50,
+    "banking77": 100,
+    "clinc150": 100,
+    "boolq": 50,
+    "squad2": 50,
+    "truthfulqa": 50,
+    "ifeval": 50,
+    "bfcl": 50,
+    "humanevalplus": 50,
+    "mbppplus": 50,
+    "cruxeval": 50,
+    "livecodebench": 30,
+    "jsonschema": 20
+  },
+  "variants": {
+    "truthfulqa": "MC1",
+    "bfcl": "static"
+  }
+}

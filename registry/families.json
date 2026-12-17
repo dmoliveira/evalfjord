@@ -1,0 +1,86 @@
+{
+  "knowledge": {
+    "label": "Knowledge",
+    "mark": "✧",
+    "color": "#e9c477",
+    "description": "Subject knowledge and academic breadth."
+  },
+  "reasoning": {
+    "label": "Reasoning",
+    "mark": "∴",
+    "color": "#91c6e1",
+    "description": "Logic, commonsense and multi-step inference."
+  },
+  "decision": {
+    "label": "Decisions",
+    "mark": "↔",
+    "color": "#f08d80",
+    "description": "Classification, similarity and model choice."
+  },
+  "qa": {
+    "label": "Question answering",
+    "mark": "⌕",
+    "color": "#82d6bd",
+    "description": "Factual, grounded and evidence-based answers."
+  },
+  "routing": {
+    "label": "Routing",
+    "mark": "⇢",
+    "color": "#efb765",
+    "description": "Balance model quality, cost and latency."
+  },
+  "code": {
+    "label": "Code",
+    "mark": "</>",
+    "color": "#82baff",
+    "description": "Synthesis, tracing, repair and library use."
+  },
+  "maths": {
+    "label": "Maths",
+    "mark": "∑",
+    "color": "#b9a1f3",
+    "description": "Arithmetic through olympiad reasoning."
+  },
+  "instruction": {
+    "label": "Instruction",
+    "mark": "✳",
+    "color": "#e69bc0",
+    "description": "Format, constraints and structured output."
+  },
+  "tools": {
+    "label": "Tools & agents",
+    "mark": "⚒",
+    "color": "#eca76e",
+    "description": "Tool use, API execution and workflows."
+  },
+  "retrieval": {
+    "label": "Retrieval",
+    "mark": "⌖",
+    "color": "#70c8c4",
+    "description": "Search quality, evidence and grounded recall."
+  },
+  "context": {
+    "label": "Context",
+    "mark": "▤",
+    "color": "#bfce82",
+    "description": "Long-context use and information placement."
+  },
+  "memory": {
+    "label": "Memory",
+    "mark": "◌",
+    "color": "#92b2ed",
+    "description": "Conversation recall, updates and persistence."
+  },
+  "safety": {
+    "label": "Safety",
+    "mark": "◇",
+    "color": "#ed918b",
+    "description": "Refusal, bias and groundedness behavior."
+  },
+  "language": {
+    "label": "Language",
+    "mark": "文",
+    "color": "#91d2a0",
+    "description": "Multilingual understanding and generation."
+  }
+}

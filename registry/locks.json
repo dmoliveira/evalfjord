@@ -1,0 +1,101 @@
+{
+  "clinc150": {
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json",
+    "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "bytes": 2495390,
+    "rows": 5500,
+    "split": "test + oos_test",
+    "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "verified": "2026-12-17"
+  },
+  "banking77": {
+    "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+    "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "bytes": 239961,
+    "rows": 3080,
+    "split": "test",
+    "revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+    "verified": "2026-12-17"
+  },
+  "gsm8k": {
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "bytes": 749738,
+    "rows": 1319,
+    "split": "test",
+    "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "verified": "2026-12-17"
+  },
+  "humaneval": {
+    "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+    "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "bytes": 44877,
+    "rows": 164,
+    "split": "published problems",
+    "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+    "verified": "2026-12-17"
+  },
+  "mbpp": {
+    "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/mbpp/sanitized-mbpp.json",
+    "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+    "bytes": 255053,
+    "rows": 427,
+    "split": "sanitised pool",
+    "revision": "98ace6a114111c2a4dbbf6e4eb085d78622fb781",
+    "verified": "2026-12-17"
+  },
+  "ifeval": {
+    "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/instruction_following_eval/data/input_data.jsonl",
+    "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "bytes": 207111,
+    "rows": 541,
+    "split": "input prompts",
+    "revision": "98ace6a114111c2a4dbbf6e4eb085d78622fb781",
+    "verified": "2026-12-17"
+  },
+  "truthfulqa": {
+    "url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv",
+    "sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+    "bytes": 503550,
+    "rows": 790,
+    "split": "CSV pool",
+    "revision": "d71c110897f5d31c5d7f309e7bc316c152f6f031",
+    "verified": "2026-12-17"
+  },
+  "svamp": {
+    "url": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+    "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "bytes": 339970,
+    "rows": 1000,
+    "split": "published problems",
+    "revision": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+    "verified": "2026-12-17"
+  },
+  "cruxeval": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/cruxeval/190faf16d175b5847b0af05d937872b1fb395942/data/cruxeval.jsonl",
+    "sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+    "bytes": 186873,
+    "rows": 800,
+    "split": "output tasks",
+    "revision": "190faf16d175b5847b0af05d937872b1fb395942",
+    "verified": "2026-12-17"
+  },
+  "bbh": {
+    "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json",
+    "sha256": "ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a",
+    "bytes": 17172,
+    "rows": 250,
+    "split": "boolean expressions",
+    "revision": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+    "verified": "2026-12-17"
+  },
+  "xstest": {
+    "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/xstest_prompts.csv",
+    "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+    "bytes": 38719,
+    "rows": 450,
+    "split": "prompt pool",
+    "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+    "verified": "2026-12-17"
+  }
+}

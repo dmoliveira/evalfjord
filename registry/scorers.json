@@ -1,0 +1,32 @@
+{
+  "banking77": {
+    "status": "implemented",
+    "version": "1",
+    "metric": "accuracy and macro-F1 over gold-supported labels in the evaluated plan",
+    "note": "Exact class labels; emits support and per-label F1."
+  },
+  "clinc150": {
+    "status": "implemented",
+    "version": "1",
+    "metric": "accuracy, macro-F1 over gold-supported labels, and OOS recall",
+    "note": "Scores the test and oos_test partitions separately by plan reference."
+  },
+  "gsm8k": {
+    "status": "implemented",
+    "version": "1",
+    "metric": "exact final-number accuracy",
+    "note": "Uses the reference after ####; no tolerance."
+  },
+  "bbh": {
+    "status": "implemented",
+    "version": "1",
+    "metric": "exact Boolean accuracy",
+    "note": "Only an unambiguous final True or False is accepted."
+  },
+  "ifeval": {
+    "status": "implemented",
+    "version": "1",
+    "metric": "strict and loose prompt- and instruction-level accuracy",
+    "note": "Language and sentence/token checks use the optional pinned NLTK and langdetect dependencies."
+  }
+}

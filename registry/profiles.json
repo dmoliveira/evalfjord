@@ -1,0 +1,8 @@
+{
+ "tiny":{"cases":100,"purpose":"Check adapters and output formats"},
+ "small":{"cases":300,"purpose":"Screen a model pool"},
+ "medium":{"cases":1000,"purpose":"Compare candidates"},
+ "large":{"cases":3000,"purpose":"Examine subgroup failures"},
+ "xlarge":{"cases":10000,"purpose":"Validate a shortlist"},
+ "full":{"cases":null,"purpose":"Exhaust the selected eligible pools"}
+}

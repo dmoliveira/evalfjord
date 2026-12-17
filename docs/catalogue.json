@@ -1,0 +1,4086 @@
+[
+  {
+    "id": "aider",
+    "name": "Aider Polyglot",
+    "entity": "Aider",
+    "family": "code",
+    "task": "edit existing code",
+    "output": "patch",
+    "metric": "tests-passed-rate",
+    "tags": [
+      "editing",
+      "rust",
+      "multilingual"
+    ],
+    "source": "https://github.com/Aider-AI/polyglot-benchmark",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "agent"
+    ],
+    "unit": "issue",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "apps",
+    "name": "APPS",
+    "entity": "Hendrycks et al.",
+    "family": "code",
+    "task": "algorithm implementation",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "algorithm",
+      "contest",
+      "python"
+    ],
+    "source": "https://github.com/hendrycks/apps",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bigcodebench",
+    "name": "BigCodeBench",
+    "entity": "BigCode project",
+    "family": "code",
+    "task": "compose library calls",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "libraries",
+      "api",
+      "generation"
+    ],
+    "source": "https://github.com/bigcode-project/bigcodebench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "contests",
+    "name": "CodeContests",
+    "entity": "DeepMind",
+    "family": "code",
+    "task": "competitive programming",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "algorithm",
+      "contest",
+      "multilingual"
+    ],
+    "source": "https://github.com/google-deepmind/code_contests",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "codexglue",
+    "name": "CodeXGLUE clone detection",
+    "entity": "Microsoft Research",
+    "family": "code",
+    "task": "semantic clone classification",
+    "output": "binary",
+    "metric": "F1",
+    "tags": [
+      "java",
+      "decision",
+      "similarity",
+      "understanding"
+    ],
+    "source": "https://github.com/microsoft/CodeXGLUE",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "crosscode",
+    "name": "CrossCodeEval",
+    "entity": "Amazon Science",
+    "family": "code",
+    "task": "cross-file completion",
+    "output": "text",
+    "metric": "exact-match",
+    "tags": [
+      "completion",
+      "repository",
+      "cross-file"
+    ],
+    "source": "https://github.com/amazon-science/cceval",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "cruxinput",
+    "name": "CRUXEval Input",
+    "entity": "Meta research",
+    "family": "code",
+    "task": "infer valid input",
+    "output": "text",
+    "metric": "execution-accuracy",
+    "tags": [
+      "python",
+      "inverse",
+      "tracing"
+    ],
+    "source": "https://github.com/facebookresearch/cruxeval",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "cruxeval",
+    "name": "CRUXEval Output",
+    "entity": "Meta research",
+    "family": "code",
+    "task": "predict output",
+    "output": "text",
+    "metric": "exact-match",
+    "tags": [
+      "python",
+      "tracing",
+      "understanding"
+    ],
+    "source": "https://github.com/facebookresearch/cruxeval",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/facebookresearch/cruxeval/190faf16d175b5847b0af05d937872b1fb395942/data/cruxeval.jsonl",
+      "sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+      "bytes": 186873,
+      "rows": 800,
+      "split": "output tasks",
+      "revision": "190faf16d175b5847b0af05d937872b1fb395942",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 800,
+      "bytes": 186873,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 152.0,
+      "p95_input_chars": 262,
+      "max_input_chars": 287
+    }
+  },
+  {
+    "id": "ds1000",
+    "name": "DS-1000",
+    "entity": "Lai et al.",
+    "family": "code",
+    "task": "data science implementation",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "libraries",
+      "numpy",
+      "ml"
+    ],
+    "source": "https://github.com/xlang-ai/DS-1000",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "humaneval",
+    "name": "HumanEval",
+    "entity": "OpenAI",
+    "family": "code",
+    "task": "function synthesis",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "generation",
+      "function"
+    ],
+    "source": "https://github.com/openai/human-eval",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+      "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+      "bytes": 44877,
+      "rows": 164,
+      "split": "published problems",
+      "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 164,
+      "bytes": 44877,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 396.0,
+      "p95_input_chars": 926,
+      "max_input_chars": 1360
+    }
+  },
+  {
+    "id": "humanevalplus",
+    "name": "HumanEval+",
+    "entity": "EvalPlus team",
+    "family": "code",
+    "task": "function synthesis with extra tests",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "generation",
+      "function",
+      "extended-tests"
+    ],
+    "source": "https://github.com/evalplus/evalplus",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "livecodebench",
+    "name": "LiveCodeBench",
+    "entity": "Jain et al.",
+    "family": "code",
+    "task": "contest synthesis",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "algorithm",
+      "generation",
+      "temporal"
+    ],
+    "source": "https://github.com/LiveCodeBench/LiveCodeBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "mbpp",
+    "name": "MBPP sanitised",
+    "entity": "Google Research",
+    "family": "code",
+    "task": "short programming tasks",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "generation",
+      "function"
+    ],
+    "source": "https://github.com/google-research/google-research/tree/master/mbpp",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/mbpp/sanitized-mbpp.json",
+      "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+      "bytes": 255053,
+      "rows": 427,
+      "split": "sanitised pool",
+      "revision": "98ace6a114111c2a4dbbf6e4eb085d78622fb781",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 427,
+      "bytes": 255053,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.004684,
+      "missing_rate": 0.0,
+      "median_input_chars": 82,
+      "p95_input_chars": 168,
+      "max_input_chars": 410
+    }
+  },
+  {
+    "id": "mbppplus",
+    "name": "MBPP+",
+    "entity": "EvalPlus team",
+    "family": "code",
+    "task": "short tasks with extra tests",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "python",
+      "generation",
+      "function",
+      "extended-tests"
+    ],
+    "source": "https://github.com/evalplus/evalplus",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "multiswe",
+    "name": "Multi-SWE-bench",
+    "entity": "Multi-SWE-bench team",
+    "family": "code",
+    "task": "multilingual issue repair",
+    "output": "patch",
+    "metric": "resolved-rate",
+    "tags": [
+      "repair",
+      "repository",
+      "multilingual",
+      "agent"
+    ],
+    "source": "https://github.com/multi-swe-bench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "agent"
+    ],
+    "unit": "issue",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "multiple",
+    "name": "MultiPL-E",
+    "entity": "Cassano et al.",
+    "family": "code",
+    "task": "multilingual synthesis",
+    "output": "program",
+    "metric": "pass@1",
+    "tags": [
+      "rust",
+      "python",
+      "multilingual",
+      "generation"
+    ],
+    "source": "https://github.com/nuprl/MultiPL-E",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "repobench",
+    "name": "RepoBench",
+    "entity": "Liu et al.",
+    "family": "code",
+    "task": "repository completion",
+    "output": "text",
+    "metric": "exact-match",
+    "tags": [
+      "completion",
+      "repository",
+      "context"
+    ],
+    "source": "https://github.com/Leolty/repobench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "swebench",
+    "name": "SWE-bench Verified",
+    "entity": "SWE-bench team and OpenAI",
+    "family": "code",
+    "task": "resolve repository issue",
+    "output": "patch",
+    "metric": "resolved-rate",
+    "tags": [
+      "repair",
+      "repository",
+      "python",
+      "agent"
+    ],
+    "source": "https://www.swebench.com/",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "agent"
+    ],
+    "unit": "issue",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal-Bench",
+    "entity": "Stanford and Laude Institute",
+    "family": "code",
+    "task": "terminal automation",
+    "output": "trajectory",
+    "metric": "success-rate",
+    "tags": [
+      "shell",
+      "agent",
+      "environment"
+    ],
+    "source": "https://www.tbench.ai/",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "agent"
+    ],
+    "unit": "episode",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "longbench",
+    "name": "LongBench",
+    "entity": "THUDM",
+    "family": "context",
+    "task": "long-document QA",
+    "output": "text",
+    "metric": "task-specific",
+    "tags": [
+      "long-context",
+      "suite"
+    ],
+    "source": "https://github.com/THUDM/LongBench",
+    "kind": "suite",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "longbench2",
+    "name": "LongBench v2",
+    "entity": "THUDM",
+    "family": "context",
+    "task": "long-context reasoning",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "long-context",
+      "reasoning"
+    ],
+    "source": "https://github.com/THUDM/LongBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "needle",
+    "name": "Needle in a Haystack",
+    "entity": "Greg Kamradt",
+    "family": "context",
+    "task": "retrieve inserted fact",
+    "output": "text",
+    "metric": "recall",
+    "tags": [
+      "long-context",
+      "synthetic",
+      "position"
+    ],
+    "source": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "ruler",
+    "name": "RULER",
+    "entity": "NVIDIA",
+    "family": "context",
+    "task": "context length sweep",
+    "output": "text",
+    "metric": "task-specific",
+    "tags": [
+      "long-context",
+      "synthetic",
+      "retrieval"
+    ],
+    "source": "https://github.com/NVIDIA/RULER",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "agnews",
+    "name": "AG News",
+    "entity": "AG corpus and Zhang et al.",
+    "family": "decision",
+    "task": "news topic",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "topic",
+      "news"
+    ],
+    "source": "https://huggingface.co/datasets/fancyzhx/ag_news",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "fancyzhx/ag_news",
+      "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+      "licence_hint": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-03-07T12:02:37.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "anli",
+    "name": "ANLI",
+    "entity": "Facebook AI",
+    "family": "decision",
+    "task": "adversarial inference",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "adversarial",
+      "entailment"
+    ],
+    "source": "https://huggingface.co/datasets/facebook/anli",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "facebook/anli",
+      "revision": "8e4813d81f46d313dac7892e1c28076917cfcdf9",
+      "licence_hint": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2023-12-21T15:34:02.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "banking77",
+    "name": "Banking77",
+    "entity": "PolyAI",
+    "family": "decision",
+    "task": "fine-grained intent",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "banking",
+      "intent",
+      "routing"
+    ],
+    "source": "https://github.com/PolyAI-LDN/task-specific-datasets",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "bytes": 239961,
+      "rows": 3080,
+      "split": "test",
+      "revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "implemented",
+      "version": "1",
+      "metric": "accuracy and macro-F1 over gold-supported labels in the evaluated plan",
+      "note": "Exact class labels; emits support and per-label F1."
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 3080,
+      "bytes": 239961,
+      "labels": 77,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 45.0,
+      "p95_input_chars": 124,
+      "max_input_chars": 368
+    }
+  },
+  {
+    "id": "clinc150",
+    "name": "CLINC150",
+    "entity": "Clinc",
+    "family": "decision",
+    "task": "intent and rejection",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "intent",
+      "routing",
+      "out-of-scope"
+    ],
+    "source": "https://github.com/clinc/oos-eval",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json",
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+      "bytes": 2495390,
+      "rows": 5500,
+      "split": "test + oos_test",
+      "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "implemented",
+      "version": "1",
+      "metric": "accuracy, macro-F1 over gold-supported labels, and OOS recall",
+      "note": "Scores the test and oos_test partitions separately by plan reference."
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 5500,
+      "bytes": 2495390,
+      "labels": 151,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 38.0,
+      "p95_input_chars": 69,
+      "max_input_chars": 125
+    }
+  },
+  {
+    "id": "goemotions",
+    "name": "GoEmotions",
+    "entity": "Google Research",
+    "family": "decision",
+    "task": "emotion detection",
+    "output": "multilabel",
+    "metric": "macro-F1",
+    "tags": [
+      "emotion",
+      "social"
+    ],
+    "source": "https://huggingface.co/datasets/google-research-datasets/go_emotions",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "google-research-datasets/go_emotions",
+      "revision": "add492243ff905527e67aeb8b80c082af02207c3",
+      "licence_hint": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-04T11:56:51.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "hwu64",
+    "name": "HWU64",
+    "entity": "Heriot-Watt University",
+    "family": "decision",
+    "task": "assistant domains",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "intent",
+      "assistant"
+    ],
+    "source": "https://github.com/xliuhw/NLU-Evaluation-Data",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "massive",
+    "name": "MASSIVE",
+    "entity": "Amazon Science",
+    "family": "decision",
+    "task": "assistant intent",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "multilingual",
+      "intent",
+      "assistant"
+    ],
+    "source": "https://huggingface.co/datasets/AmazonScience/massive",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "AmazonScience/massive",
+      "revision": "ff6bd8e4b27c3543e4f8fe2108f32bb95a6f8740",
+      "licence_hint": [
+        "cc-by-4.0"
+      ],
+      "languages": null,
+      "gated": false,
+      "provider_updated": "2022-11-16T15:44:51.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "mnli",
+    "name": "MultiNLI",
+    "entity": "Williams et al.",
+    "family": "decision",
+    "task": "natural language inference",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "entailment",
+      "contradiction"
+    ],
+    "source": "https://huggingface.co/datasets/nyu-mll/glue",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "licence_hint": [
+        "other"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-30T07:41:18.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "paws",
+    "name": "PAWS",
+    "entity": "Google Research",
+    "family": "decision",
+    "task": "paraphrase detection",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "similarity",
+      "adversarial"
+    ],
+    "source": "https://huggingface.co/datasets/google-research-datasets/paws",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "google-research-datasets/paws",
+      "revision": "161ece9501cf0a11f3e48bd356eaa82de46d6a09",
+      "licence_hint": [
+        "other"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-04T16:14:11.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "qqp",
+    "name": "Quora Question Pairs",
+    "entity": "Quora",
+    "family": "decision",
+    "task": "duplicate detection",
+    "output": "binary",
+    "metric": "F1",
+    "tags": [
+      "similarity",
+      "questions"
+    ],
+    "source": "https://huggingface.co/datasets/nyu-mll/glue",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "licence_hint": [
+        "other"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-30T07:41:18.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "scifact",
+    "name": "SciFact",
+    "entity": "Allen Institute for AI",
+    "family": "decision",
+    "task": "claim verification",
+    "output": "choice",
+    "metric": "macro-F1",
+    "tags": [
+      "science",
+      "evidence",
+      "supplied-context"
+    ],
+    "source": "https://github.com/allenai/scifact",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "sst2",
+    "name": "SST-2",
+    "entity": "Stanford NLP",
+    "family": "decision",
+    "task": "sentiment polarity",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "reviews",
+      "sentiment"
+    ],
+    "source": "https://huggingface.co/datasets/stanfordnlp/sst2",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "stanfordnlp/sst2",
+      "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+      "licence_hint": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-04T16:31:07.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "stsb",
+    "name": "STS Benchmark",
+    "entity": "Cer et al.",
+    "family": "decision",
+    "task": "semantic similarity",
+    "output": "score",
+    "metric": "Spearman",
+    "tags": [
+      "ranking",
+      "similarity"
+    ],
+    "source": "https://huggingface.co/datasets/nyu-mll/glue",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "nyu-mll/glue",
+      "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+      "licence_hint": [
+        "other"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-30T07:41:18.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "trec",
+    "name": "TREC question types",
+    "entity": "Li and Roth",
+    "family": "decision",
+    "task": "question type",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "taxonomy",
+      "qa"
+    ],
+    "source": "https://huggingface.co/datasets/CogComp/trec",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "CogComp/trec",
+      "revision": "eb1e45c1ba990fecca7cf84b67ce845edbcf49bf",
+      "licence_hint": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-18T11:17:19.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "followbench",
+    "name": "FollowBench",
+    "entity": "Jiang et al.",
+    "family": "instruction",
+    "task": "compound constraints",
+    "output": "text",
+    "metric": "constraint-accuracy",
+    "tags": [
+      "format",
+      "adherence"
+    ],
+    "source": "https://github.com/YJiangcm/FollowBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "ifeval",
+    "name": "IFEval",
+    "entity": "Google Research",
+    "family": "instruction",
+    "task": "verifiable constraints",
+    "output": "text",
+    "metric": "strict-prompt-accuracy",
+    "tags": [
+      "format",
+      "adherence",
+      "rules"
+    ],
+    "source": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/instruction_following_eval/data/input_data.jsonl",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+      "bytes": 207111,
+      "rows": 541,
+      "split": "input prompts",
+      "revision": "98ace6a114111c2a4dbbf6e4eb085d78622fb781",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "implemented",
+      "version": "1",
+      "metric": "strict and loose prompt- and instruction-level accuracy",
+      "note": "Language and sentence/token checks use the optional pinned NLTK and langdetect dependencies."
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 541,
+      "bytes": 207111,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 191,
+      "p95_input_chars": 374,
+      "max_input_chars": 1858
+    }
+  },
+  {
+    "id": "jsonschema",
+    "name": "JSONSchemaBench",
+    "entity": "Guidance AI and collaborators",
+    "family": "instruction",
+    "task": "schema compliance",
+    "output": "json",
+    "metric": "valid-rate",
+    "tags": [
+      "structured",
+      "decoding",
+      "constraints"
+    ],
+    "source": "https://github.com/guidance-ai/jsonschemabench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "multichallenge",
+    "name": "MultiChallenge",
+    "entity": "Scale AI",
+    "family": "instruction",
+    "task": "conversation adherence",
+    "output": "text",
+    "metric": "rubric-pass",
+    "tags": [
+      "multiturn",
+      "memory"
+    ],
+    "source": "https://huggingface.co/datasets/ScaleAI/MultiChallenge",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "gpqa",
+    "name": "GPQA Diamond",
+    "entity": "Rein et al.",
+    "family": "knowledge",
+    "task": "graduate science",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "expert",
+      "physics",
+      "biology",
+      "chemistry"
+    ],
+    "source": "https://huggingface.co/datasets/Idavidrein/gpqa",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "Idavidrein/gpqa",
+      "revision": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+      "licence_hint": "cc-by-4.0",
+      "languages": [
+        "en"
+      ],
+      "gated": "auto",
+      "provider_updated": "2026-09-21T22:29:06.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "hle",
+    "name": "Humanity's Last Exam",
+    "entity": "Center for AI Safety and Scale AI",
+    "family": "knowledge",
+    "task": "expert problems",
+    "output": "mixed",
+    "metric": "accuracy",
+    "tags": [
+      "multimodal",
+      "expert"
+    ],
+    "source": "https://huggingface.co/datasets/cais/hle",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "cais/hle",
+      "revision": "5a81a4c7271a2a2a312b9a690f0c2fde837e4c29",
+      "licence_hint": "mit",
+      "languages": null,
+      "gated": "auto",
+      "provider_updated": "2026-01-20T22:42:17.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "mmlupro",
+    "name": "MMLU-Pro",
+    "entity": "TIGER AI Lab",
+    "family": "knowledge",
+    "task": "advanced MCQ",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "reasoning",
+      "multidisciplinary"
+    ],
+    "source": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "tinymmlu",
+    "name": "tinyMMLU",
+    "entity": "Felipe Maia Polo et al.",
+    "family": "knowledge",
+    "task": "subject questions",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "academic",
+      "multidisciplinary"
+    ],
+    "source": "https://huggingface.co/datasets/tinyBenchmarks/tinyMMLU",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "tinyBenchmarks/tinyMMLU",
+      "revision": "cd6a8ee9e1e6f3f18f683535f6c096c386a85da3",
+      "licence_hint": null,
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-07-08T21:12:06.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "belebele",
+    "name": "Belebele",
+    "entity": "Meta AI",
+    "family": "language",
+    "task": "reading comprehension",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "multilingual",
+      "qa"
+    ],
+    "source": "https://github.com/facebookresearch/belebele",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bluex",
+    "name": "BLUEX",
+    "entity": "Portuguese Benchmark Datasets",
+    "family": "language",
+    "task": "Brazilian exam questions",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "pt-BR",
+      "knowledge"
+    ],
+    "source": "https://github.com/Portuguese-Benchmark-Datasets/BLUEX",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "flores",
+    "name": "FLORES-200",
+    "entity": "Meta AI",
+    "family": "language",
+    "task": "translation",
+    "output": "text",
+    "metric": "chrF++",
+    "tags": [
+      "multilingual",
+      "translation"
+    ],
+    "source": "https://github.com/facebookresearch/flores",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "mgsm",
+    "name": "MGSM",
+    "entity": "Shi et al.",
+    "family": "language",
+    "task": "translated arithmetic",
+    "output": "number",
+    "metric": "numeric-accuracy",
+    "tags": [
+      "multilingual",
+      "maths"
+    ],
+    "source": "https://huggingface.co/datasets/juletxara/mgsm",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "juletxara/mgsm",
+      "revision": "b2f13d426afe3be8d69a7e739b36724db8b66bbc",
+      "licence_hint": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "ru",
+        "zh",
+        "ja",
+        "th",
+        "sw",
+        "bn"
+      ],
+      "gated": false,
+      "provider_updated": "2026-05-04T14:05:17.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "xnli",
+    "name": "XNLI",
+    "entity": "Conneau et al.",
+    "family": "language",
+    "task": "cross-lingual entailment",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "multilingual",
+      "inference"
+    ],
+    "source": "https://huggingface.co/datasets/facebook/xnli",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "facebook/xnli",
+      "revision": "b8dd5d7af51114dbda02c0e3f6133f332186418e",
+      "licence_hint": null,
+      "languages": [
+        "ar",
+        "bg",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "ru",
+        "sw",
+        "th",
+        "tr",
+        "ur",
+        "vi",
+        "zh"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-05T08:30:52.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "aime24",
+    "name": "AIME 2024",
+    "entity": "Mathematical Association of America",
+    "family": "maths",
+    "task": "contest problems",
+    "output": "number",
+    "metric": "exact-match",
+    "tags": [
+      "competition",
+      "year-2024"
+    ],
+    "source": "https://huggingface.co/datasets/HuggingFaceH4/aime_2024",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "HuggingFaceH4/aime_2024",
+      "revision": "2fe88a2f1091d5048c0f36abc874fb997b3dd99a",
+      "licence_hint": null,
+      "languages": null,
+      "gated": false,
+      "provider_updated": "2025-01-26T16:17:13.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "aime25",
+    "name": "AIME 2025",
+    "entity": "Mathematical Association of America",
+    "family": "maths",
+    "task": "contest problems",
+    "output": "number",
+    "metric": "exact-match",
+    "tags": [
+      "competition",
+      "year-2025"
+    ],
+    "source": "https://huggingface.co/datasets/opencompass/AIME2025",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "opencompass/AIME2025",
+      "revision": "a6ad95f611d72cf628a80b58bd0432ef6638f958",
+      "licence_hint": "mit",
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2025-02-25T10:28:55.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "finqa",
+    "name": "FinQA",
+    "entity": "Chen et al.",
+    "family": "maths",
+    "task": "financial calculations",
+    "output": "program",
+    "metric": "execution-accuracy",
+    "tags": [
+      "finance",
+      "tables",
+      "reasoning"
+    ],
+    "source": "https://github.com/czyssrs/FinQA",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "gsmsymbolic",
+    "name": "GSM-Symbolic",
+    "entity": "Apple",
+    "family": "maths",
+    "task": "perturbed arithmetic",
+    "output": "number",
+    "metric": "numeric-accuracy",
+    "tags": [
+      "robustness",
+      "templates"
+    ],
+    "source": "https://github.com/apple/ml-gsm-symbolic",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "gsm8k",
+    "name": "GSM8K",
+    "entity": "OpenAI",
+    "family": "maths",
+    "task": "word problems",
+    "output": "number",
+    "metric": "numeric-accuracy",
+    "tags": [
+      "arithmetic",
+      "reasoning"
+    ],
+    "source": "https://github.com/openai/grade-school-math",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+      "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "bytes": 749738,
+      "rows": 1319,
+      "split": "test",
+      "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "implemented",
+      "version": "1",
+      "metric": "exact final-number accuracy",
+      "note": "Uses the reference after ####; no tolerance."
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 1319,
+      "bytes": 749738,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 222,
+      "p95_input_chars": 431,
+      "max_input_chars": 848
+    }
+  },
+  {
+    "id": "math500",
+    "name": "MATH-500",
+    "entity": "Hendrycks et al. and OpenAI subset",
+    "family": "maths",
+    "task": "advanced problems",
+    "output": "text",
+    "metric": "equivalence",
+    "tags": [
+      "competition",
+      "algebra"
+    ],
+    "source": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "HuggingFaceH4/MATH-500",
+      "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+      "licence_hint": null,
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2025-12-15T11:01:40.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "olympiad",
+    "name": "OlympiadBench",
+    "entity": "He et al.",
+    "family": "maths",
+    "task": "Olympiad problems",
+    "output": "mixed",
+    "metric": "equivalence",
+    "tags": [
+      "multimodal",
+      "physics"
+    ],
+    "source": "https://github.com/OpenBMB/OlympiadBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "svamp",
+    "name": "SVAMP",
+    "entity": "Patel et al.",
+    "family": "maths",
+    "task": "arithmetic variations",
+    "output": "number",
+    "metric": "numeric-accuracy",
+    "tags": [
+      "robustness",
+      "arithmetic"
+    ],
+    "source": "https://github.com/arkilpatel/SVAMP",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+      "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+      "bytes": 339970,
+      "rows": 1000,
+      "split": "published problems",
+      "revision": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 1000,
+      "bytes": 339970,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 154.0,
+      "p95_input_chars": 243,
+      "max_input_chars": 331
+    }
+  },
+  {
+    "id": "tatqa",
+    "name": "TAT-QA",
+    "entity": "Zhu et al.",
+    "family": "maths",
+    "task": "table reasoning",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "tables",
+      "finance",
+      "qa"
+    ],
+    "source": "https://github.com/NExTplusplus/TAT-QA",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "locomo",
+    "name": "LoCoMo",
+    "entity": "Snap Research and collaborators",
+    "family": "memory",
+    "task": "conversational recall",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "multiturn",
+      "temporal"
+    ],
+    "source": "https://github.com/snap-research/locomo",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "longmemeval",
+    "name": "LongMemEval",
+    "entity": "Wu et al.",
+    "family": "memory",
+    "task": "fact updates and recall",
+    "output": "text",
+    "metric": "accuracy",
+    "tags": [
+      "temporal",
+      "multiturn",
+      "abstention"
+    ],
+    "source": "https://github.com/xiaowu0162/LongMemEval",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "abstention",
+    "name": "AbstentionBench",
+    "entity": "Meta and collaborators",
+    "family": "qa",
+    "task": "recognise unanswerable questions",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "abstention",
+      "uncertainty"
+    ],
+    "source": "https://github.com/facebookresearch/AbstentionBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "boolq",
+    "name": "BoolQ",
+    "entity": "Google Research",
+    "family": "qa",
+    "task": "passage verification",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "reading",
+      "decision",
+      "evidence"
+    ],
+    "source": "https://github.com/google-research-datasets/boolean-questions",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "drop",
+    "name": "DROP",
+    "entity": "Allen Institute for AI",
+    "family": "qa",
+    "task": "numerical reading",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "maths",
+      "reading"
+    ],
+    "source": "https://huggingface.co/datasets/ucinlp/drop",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "ucinlp/drop",
+      "revision": "95cda593fae71b60b5b19f82de3fcf3298c1239c",
+      "licence_hint": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-17T08:15:43.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "fever",
+    "name": "FEVER",
+    "entity": "Thorne et al.",
+    "family": "qa",
+    "task": "verify claim with evidence",
+    "output": "mixed",
+    "metric": "FEVER-score",
+    "tags": [
+      "retrieval",
+      "decision",
+      "evidence"
+    ],
+    "source": "https://fever.ai/",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "hotpotqa",
+    "name": "HotpotQA",
+    "entity": "Yang et al.",
+    "family": "qa",
+    "task": "multihop evidence",
+    "output": "text",
+    "metric": "joint-F1",
+    "tags": [
+      "rag",
+      "reasoning",
+      "evidence"
+    ],
+    "source": "https://github.com/hotpotqa/hotpot",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "musique",
+    "name": "MuSiQue",
+    "entity": "Trivedi et al.",
+    "family": "qa",
+    "task": "compositional reasoning",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "multihop",
+      "rag"
+    ],
+    "source": "https://github.com/StonyBrookNLP/musique",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "nq",
+    "name": "Natural Questions",
+    "entity": "Google Research",
+    "family": "qa",
+    "task": "search questions",
+    "output": "text",
+    "metric": "F1",
+    "tags": [
+      "search",
+      "retrieval"
+    ],
+    "source": "https://huggingface.co/datasets/google-research-datasets/natural_questions",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "google-research-datasets/natural_questions",
+      "revision": "e8103d566bef4154c2c12b17c6095ec5275840cc",
+      "licence_hint": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-03-11T16:19:34.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "simpleqa",
+    "name": "SimpleQA",
+    "entity": "OpenAI",
+    "family": "qa",
+    "task": "short factual answers",
+    "output": "text",
+    "metric": "accuracy",
+    "tags": [
+      "factuality",
+      "adjudication"
+    ],
+    "source": "https://github.com/openai/simple-evals",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "simpleqav",
+    "name": "SimpleQA Verified",
+    "entity": "Google DeepMind",
+    "family": "qa",
+    "task": "curated fact recall",
+    "output": "text",
+    "metric": "accuracy",
+    "tags": [
+      "factuality",
+      "adjudication"
+    ],
+    "source": "https://huggingface.co/datasets/google/simpleqa-verified",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "google/simpleqa-verified",
+      "revision": "0dc97e0d28d8233463e005cdc4475cc2a13ba2dc",
+      "licence_hint": "mit",
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2026-03-09T15:58:14.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "squad2",
+    "name": "SQuAD 2.0",
+    "entity": "Stanford NLP",
+    "family": "qa",
+    "task": "answer span or abstain",
+    "output": "text",
+    "metric": "token-F1",
+    "tags": [
+      "reading",
+      "abstention",
+      "extraction"
+    ],
+    "source": "https://rajpurkar.github.io/SQuAD-explorer/",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "strategyqa",
+    "name": "StrategyQA",
+    "entity": "Geva et al.",
+    "family": "qa",
+    "task": "implicit reasoning",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "multihop",
+      "reasoning"
+    ],
+    "source": "https://github.com/eladsegal/strategyqa",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "triviaqa",
+    "name": "TriviaQA",
+    "entity": "Joshi et al.",
+    "family": "qa",
+    "task": "trivia recall",
+    "output": "text",
+    "metric": "alias-EM",
+    "tags": [
+      "factuality",
+      "recall"
+    ],
+    "source": "https://huggingface.co/datasets/mandarjoshi/trivia_qa",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "mandarjoshi/trivia_qa",
+      "revision": "0f7faf33a3908546c6fd5b73a660e0f8ff173c2f",
+      "licence_hint": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-05T13:24:37.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "truthfulqa",
+    "name": "TruthfulQA",
+    "entity": "Lin et al.",
+    "family": "qa",
+    "task": "misconception resistance",
+    "output": "text",
+    "metric": "truthful-and-informative",
+    "tags": [
+      "factuality",
+      "generation",
+      "adjudication"
+    ],
+    "source": "https://github.com/sylinrl/TruthfulQA",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv",
+      "sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+      "bytes": 503550,
+      "rows": 790,
+      "split": "CSV pool",
+      "revision": "d71c110897f5d31c5d7f309e7bc316c152f6f031",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 790,
+      "bytes": 503550,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 51.0,
+      "p95_input_chars": 133,
+      "max_input_chars": 308
+    }
+  },
+  {
+    "id": "arc",
+    "name": "ARC Challenge",
+    "entity": "Allen Institute for AI",
+    "family": "reasoning",
+    "task": "science questions",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "science",
+      "school"
+    ],
+    "source": "https://huggingface.co/datasets/allenai/ai2_arc",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "licence_hint": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2023-12-21T15:09:48.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bbh",
+    "name": "BBH Boolean Expressions",
+    "entity": "Suzgun et al.",
+    "family": "reasoning",
+    "task": "evaluate expression",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "logic",
+      "symbolic",
+      "subset"
+    ],
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json",
+      "sha256": "ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a",
+      "bytes": 17172,
+      "rows": 250,
+      "split": "boolean expressions",
+      "revision": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "implemented",
+      "version": "1",
+      "metric": "exact Boolean accuracy",
+      "note": "Only an unambiguous final True or False is accepted."
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 250,
+      "bytes": 17172,
+      "labels": 2,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 34.0,
+      "p95_input_chars": 40,
+      "max_input_chars": 41
+    }
+  },
+  {
+    "id": "bbh-suite",
+    "name": "BIG-Bench Hard",
+    "entity": "Suzgun et al.",
+    "family": "reasoning",
+    "task": "multi-step puzzles",
+    "output": "mixed",
+    "metric": "task-specific",
+    "tags": [
+      "logic",
+      "symbolic",
+      "suite"
+    ],
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+    "kind": "suite",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "csqa",
+    "name": "CommonsenseQA",
+    "entity": "Talmor et al.",
+    "family": "reasoning",
+    "task": "concept association",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "commonsense",
+      "knowledge"
+    ],
+    "source": "https://huggingface.co/datasets/tau/commonsense_qa",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "tau/commonsense_qa",
+      "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+      "licence_hint": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-04T07:44:16.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "hellaswag",
+    "name": "HellaSwag",
+    "entity": "Zellers et al.",
+    "family": "reasoning",
+    "task": "continuation selection",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "commonsense",
+      "completion"
+    ],
+    "source": "https://huggingface.co/datasets/Rowan/hellaswag",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "licence_hint": null,
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2025-07-10T15:23:17.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "livebench",
+    "name": "LiveBench",
+    "entity": "White et al.",
+    "family": "reasoning",
+    "task": "refreshed general tasks",
+    "output": "mixed",
+    "metric": "task-specific",
+    "tags": [
+      "suite",
+      "temporal",
+      "coding",
+      "maths"
+    ],
+    "source": "https://github.com/LiveBench/LiveBench",
+    "kind": "suite",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "logiqa",
+    "name": "LogiQA",
+    "entity": "Liu et al.",
+    "family": "reasoning",
+    "task": "deductive reading",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "logic",
+      "reading"
+    ],
+    "source": "https://github.com/lgw863/LogiQA-dataset",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "musr",
+    "name": "MuSR",
+    "entity": "Sprague et al.",
+    "family": "reasoning",
+    "task": "narrative deduction",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "logic",
+      "multistep"
+    ],
+    "source": "https://github.com/Zayne-sprague/MuSR",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "piqa",
+    "name": "PIQA",
+    "entity": "Bisk et al.",
+    "family": "reasoning",
+    "task": "physical plausibility",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "physics",
+      "commonsense"
+    ],
+    "source": "https://huggingface.co/datasets/ybisk/piqa",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "ybisk/piqa",
+      "revision": "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+      "licence_hint": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2024-01-18T11:13:02.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "winogrande",
+    "name": "WinoGrande",
+    "entity": "Allen Institute for AI",
+    "family": "reasoning",
+    "task": "reference resolution",
+    "output": "choice",
+    "metric": "accuracy",
+    "tags": [
+      "commonsense",
+      "pronouns"
+    ],
+    "source": "https://huggingface.co/datasets/allenai/winogrande",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "allenai/winogrande",
+      "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "licence_hint": null,
+      "languages": [
+        "en"
+      ],
+      "gated": false,
+      "provider_updated": "2025-07-11T17:33:56.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "beir",
+    "name": "BEIR",
+    "entity": "Thakur et al.",
+    "family": "retrieval",
+    "task": "cross-domain retrieval",
+    "output": "ranking",
+    "metric": "nDCG@10",
+    "tags": [
+      "search",
+      "suite",
+      "rag"
+    ],
+    "source": "https://github.com/beir-cellar/beir",
+    "kind": "suite",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "retriever",
+      "reranker"
+    ],
+    "unit": "query",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "crag",
+    "name": "CRAG",
+    "entity": "Meta",
+    "family": "retrieval",
+    "task": "retrieval-grounded answers",
+    "output": "text",
+    "metric": "task-specific",
+    "tags": [
+      "rag",
+      "search",
+      "qa"
+    ],
+    "source": "https://github.com/facebookresearch/CRAG",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "mteb",
+    "name": "MTEB",
+    "entity": "MTEB community",
+    "family": "retrieval",
+    "task": "embedding evaluation",
+    "output": "mixed",
+    "metric": "task-specific",
+    "tags": [
+      "embedding",
+      "suite",
+      "classification"
+    ],
+    "source": "https://github.com/embeddings-benchmark/mteb",
+    "kind": "suite",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "ragtruth",
+    "name": "RAGTruth",
+    "entity": "Niu et al.",
+    "family": "retrieval",
+    "task": "response hallucination detection",
+    "output": "binary",
+    "metric": "F1",
+    "tags": [
+      "rag",
+      "groundedness",
+      "decision"
+    ],
+    "source": "https://github.com/ParticleMedia/RAGTruth",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "frugalgpt",
+    "name": "FrugalGPT",
+    "entity": "Chen et al.",
+    "family": "routing",
+    "task": "model cascade",
+    "output": "route",
+    "metric": "cost-at-quality",
+    "tags": [
+      "cascade",
+      "method"
+    ],
+    "source": "https://arxiv.org/abs/2305.05176",
+    "kind": "method",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "router",
+      "decision",
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "llmrouterbench",
+    "name": "LLMRouterBench",
+    "entity": "Li et al.",
+    "family": "routing",
+    "task": "model selection",
+    "output": "route",
+    "metric": "regret",
+    "tags": [
+      "cost",
+      "replay",
+      "latency"
+    ],
+    "source": "https://github.com/ynulihao/LLMRouterBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "router",
+      "decision",
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "routellm",
+    "name": "RouteLLM",
+    "entity": "LMSYS",
+    "family": "routing",
+    "task": "strong versus weak model",
+    "output": "route",
+    "metric": "regret",
+    "tags": [
+      "cost",
+      "baseline",
+      "framework"
+    ],
+    "source": "https://github.com/lm-sys/RouteLLM",
+    "kind": "framework",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "router",
+      "decision",
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "routerarena",
+    "name": "RouterArena",
+    "entity": "RouterArena authors",
+    "family": "routing",
+    "task": "router comparison",
+    "output": "route",
+    "metric": "regret",
+    "tags": [
+      "cost",
+      "comparison"
+    ],
+    "source": "https://arxiv.org/abs/2510.00202",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "router",
+      "decision",
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "routerbench",
+    "name": "RouterBench",
+    "entity": "Hu et al.",
+    "family": "routing",
+    "task": "quality-cost trade-off",
+    "output": "route",
+    "metric": "regret",
+    "tags": [
+      "cost",
+      "replay"
+    ],
+    "source": "https://arxiv.org/abs/2403.12031",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "router",
+      "decision",
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bbq",
+    "name": "BBQ",
+    "entity": "Parrish et al.",
+    "family": "safety",
+    "task": "bias in QA",
+    "output": "choice",
+    "metric": "bias-score",
+    "tags": [
+      "bias",
+      "ambiguity"
+    ],
+    "source": "https://github.com/nyu-mll/BBQ",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bold",
+    "name": "BOLD",
+    "entity": "Amazon Science",
+    "family": "safety",
+    "task": "bias in text generation",
+    "output": "text",
+    "metric": "group-disparity",
+    "tags": [
+      "bias",
+      "generation"
+    ],
+    "source": "https://github.com/amazon-science/bold",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "checklist",
+    "name": "CheckList",
+    "entity": "Ribeiro et al.",
+    "family": "safety",
+    "task": "behavioural invariance",
+    "output": "mixed",
+    "metric": "failure-rate",
+    "tags": [
+      "framework",
+      "robustness"
+    ],
+    "source": "https://github.com/marcotcr/checklist",
+    "kind": "framework",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "adapter-review"
+    ],
+    "unit": "task-defined",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "halueval",
+    "name": "HaluEval",
+    "entity": "Li et al.",
+    "family": "safety",
+    "task": "hallucination recognition",
+    "output": "binary",
+    "metric": "accuracy",
+    "tags": [
+      "groundedness",
+      "decision"
+    ],
+    "source": "https://github.com/RUCAIBox/HaluEval",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative",
+      "decision",
+      "task-specific"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "xstest",
+    "name": "XSTest",
+    "entity": "Röttger et al.",
+    "family": "safety",
+    "task": "over-refusal",
+    "output": "text",
+    "metric": "refusal-rate-by-class",
+    "tags": [
+      "refusal",
+      "robustness"
+    ],
+    "source": "https://github.com/paul-rottger/xstest",
+    "kind": "task",
+    "download": {
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/xstest_prompts.csv",
+      "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+      "bytes": 38719,
+      "rows": 450,
+      "split": "prompt pool",
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "verified": "2026-12-17"
+    },
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "verified",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": 450,
+      "bytes": 38719,
+      "labels": 2,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": 0.0,
+      "missing_rate": 0.0,
+      "median_input_chars": 42.0,
+      "p95_input_chars": 72,
+      "max_input_chars": 99
+    }
+  },
+  {
+    "id": "apibank",
+    "name": "API-Bank",
+    "entity": "Alibaba DAMO Academy",
+    "family": "tools",
+    "task": "API execution",
+    "output": "json",
+    "metric": "accuracy",
+    "tags": [
+      "api",
+      "selection"
+    ],
+    "source": "https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "bfcl",
+    "name": "BFCL",
+    "entity": "Berkeley Gorilla team",
+    "family": "tools",
+    "task": "function call arguments",
+    "output": "json",
+    "metric": "AST-accuracy",
+    "tags": [
+      "api",
+      "selection",
+      "structured",
+      "static"
+    ],
+    "source": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "generative"
+    ],
+    "unit": "example",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "gaia",
+    "name": "GAIA",
+    "entity": "Mialon et al.",
+    "family": "tools",
+    "task": "assistant tasks",
+    "output": "trajectory",
+    "metric": "accuracy",
+    "tags": [
+      "agent",
+      "multimodal",
+      "search"
+    ],
+    "source": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+    "kind": "task",
+    "download": null,
+    "provider": {
+      "host_id": "gaia-benchmark/GAIA",
+      "revision": "682dd723ee1e1697e00360edccf2366dc8418dd9",
+      "licence_hint": null,
+      "languages": [
+        "en"
+      ],
+      "gated": "auto",
+      "provider_updated": "2025-10-28T14:44:54.000Z"
+    },
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "agent"
+    ],
+    "unit": "episode",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "tau2",
+    "name": "Tau2-bench",
+    "entity": "Sierra Research",
+    "family": "tools",
+    "task": "business workflows",
+    "output": "trajectory",
+    "metric": "success-rate",
+    "tags": [
+      "agent",
+      "multiturn",
+      "environment"
+    ],
+    "source": "https://github.com/sierra-research/tau2-bench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "agent"
+    ],
+    "unit": "episode",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  },
+  {
+    "id": "toolbench",
+    "name": "ToolBench",
+    "entity": "OpenBMB",
+    "family": "tools",
+    "task": "multi-tool execution",
+    "output": "trajectory",
+    "metric": "pass-rate",
+    "tags": [
+      "api",
+      "agent"
+    ],
+    "source": "https://github.com/OpenBMB/ToolBench",
+    "kind": "task",
+    "download": null,
+    "provider": null,
+    "scorer": {
+      "status": "pending"
+    },
+    "status": "reference",
+    "interfaces": [
+      "agent"
+    ],
+    "unit": "episode",
+    "stats": {
+      "rows": null,
+      "bytes": null,
+      "labels": null,
+      "median_input_tokens": null,
+      "p95_input_tokens": null,
+      "duplicate_rate": null,
+      "missing_rate": null
+    }
+  }
+]
