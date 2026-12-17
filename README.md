@@ -1,4 +1,4 @@
-![Six survey stations rising above a fjord](docs/assets/summits.png)
+![Futuristic research archipelago at the heart of EvalFjord](docs/assets/evalfjord-hero.png)
 
 # 🏔️ EvalFjord
 
@@ -6,9 +6,9 @@
 
 [Explore the catalogue](https://dmoliveira.github.io/evalfjord/) · [JSON](docs/catalogue.json) · [CSV](docs/catalogue.csv) · [Implementation queue](guide/queue.csv) · [AI handover](START_HERE.md)
 
-103 entries across coding, reasoning, decision models, Q&A, routing, retrieval and agents. Eleven checked downloads expose 14,321 selectable cases. Five local scoring adapters cover Banking77, CLINC150, GSM8K, BBH Boolean Expressions and IFEval. Open `docs/index.html` locally before the website launches.
+103 entries across coding, reasoning, decision models, Q&A, routing, retrieval and agents. Eleven checked downloads expose 14,321 selectable cases. Five local scoring adapters cover Banking77, CLINC150, GSM8K, BBH Boolean Expressions and IFEval. Browse the live [GitHub Pages site](https://dmoliveira.github.io/evalfjord/) or open `docs/index.html` locally.
 
-The catalogue homepage now includes a generated fjord atlas, a color-and-symbol key for all 14 task families, and an optional drag-to-rotate Three.js constellation. The static illustration remains as a fallback if WebGL or the pinned CDN module is unavailable. Execution ordering stays in the internal registry and queue; published catalogue exports and pages omit priority levels.
+The catalogue homepage features generated research artwork and an interactive Three.js terrain map with 14 selectable benchmark-family islands. A generated isometric map remains as a fallback if WebGL or the pinned CDN module is unavailable. Execution ordering stays in the internal registry and queue; published catalogue exports and pages omit priority levels.
 
 > [!IMPORTANT]
 > Verified means that the pinned file passed size, SHA-256 and parsing checks. Scores, licence clearance and model performance are separate questions. No commercial API is called.

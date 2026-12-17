@@ -19,6 +19,6 @@
 - registry/sources.psv is the editorial source. Use GitHub owner/repository, hf:owner/name or a complete HTTPS URL.
 - registry/locks.json contains approved technical pins. Adding a lock also requires parser and stats branches, tests and a rebuild of the Rust binary.
 - registry/profiles.json controls case caps. registry/scenarios.json describes optional experimental axes for a later runner.
-- scripts/build.py produces the static catalogue, detail pages, sitemap, CSV, JSON and queue. docs/style.css and docs/assets/summits.png are maintained inputs.
+- scripts/build.py produces the static catalogue, detail pages, sitemap, CSV, JSON and queue. docs/style.css and the generated artwork in docs/assets are maintained inputs.
 - src/main.rs downloads data through system curl and verifies bytes locally. scripts/plan.py creates case references. scripts/budget.py estimates cost. examples/tiny.json contains no prompts or answers.
 - Keep branding independent. The hero is original AI-generated artwork. The screenshot is captured from the included site.

@@ -13,10 +13,15 @@ for x in items:
     assert x['scorer']['status'] in ('implemented','pending')
     assert not re.search(r'\bP[1-4]\b',page.read_text())
 assert 'priority' not in next(csv.reader(open('docs/catalogue.csv')))
-assert not re.search(r'\bP[1-4]\b',Path('docs/index.html').read_text())
+index_html=Path('docs/index.html').read_text()
+assert not re.search(r'\bP[1-4]\b',index_html)
 family_data=json.loads(Path('registry/families.json').read_text())
 assert {x['family'] for x in items}<=set(family_data)
-assert Path('docs/assets/benchmark-atlas.png').exists()
+assert index_html.count('class="family-key-item"')==len(family_data)
+assert 'id="atlas-canvas"' in index_html and 'id="no-results"' in index_html
+assert Path('docs/assets/evalfjord-hero.png').exists()
+assert Path('docs/assets/benchmark-islands.png').exists()
+assert 'ExtrudeGeometry' in Path('docs/assets/fjord-scene.js').read_text()
 for k,l in locks.items():
     assert re.fullmatch('[a-f0-9]{64}',l['sha256']) and l['revision'] in l['url']
 if '--data' in sys.argv:
