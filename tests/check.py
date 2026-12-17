@@ -1,4 +1,5 @@
 import sys,json,hashlib,re,csv
+from html.parser import HTMLParser
 from pathlib import Path
 sys.path.insert(0,'scripts')
 from plan import *
@@ -17,22 +18,33 @@ index_html=Path('docs/index.html').read_text()
 assert not re.search(r'\bP[1-4]\b',index_html)
 family_data=json.loads(Path('registry/families.json').read_text())
 assert {x['family'] for x in items}<=set(family_data)
-assert index_html.count('class="family-key-item"')==len(family_data)
-assert 'id="atlas-canvas"' not in index_html and 'id="no-results"' in index_html
-assert f'id="atlas-current-count">{len(items)}</span>' in index_html
-assert index_html.count('class="map-pin"')==len(family_data)
-assert index_html.count('class="benchmark-row"')==len(items)
-assert index_html.count('class="card"')==len(items)
-assert 'id="view-table"' in index_html and 'id="view-grid"' in index_html
-assert 'id="pagination"' in index_html and 'id="family-expand"' in index_html
-assert 'class="profile-landscape"' in index_html and 'class="profile-track"' not in index_html
-assert Path('docs/assets/evalfjord-hero.png').exists()
-assert Path('docs/assets/benchmark-islands.png').exists()
-assert not Path('docs/assets/fjord-scene.js').exists()
-assert 'fjord-scene.js' not in index_html
-assert 'three.module.js' not in index_html
-for meta in family_data.values():
-    assert len(meta['map'])==2 and all(0<=point<=100 for point in meta['map'])
+
+class Catalogue(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.elements=[]
+    def handle_starttag(self, tag, attrs):
+        self.elements.append(dict(attrs))
+    def values(self, attribute, **filters):
+        return sorted(e[attribute] for e in self.elements if attribute in e and
+                      all(e.get(k)==v for k,v in filters.items()))
+
+page=Catalogue()
+page.feed(index_html)
+page.close()
+for key in ('map-pin','family-key-item'):
+    assert page.values('data-family-filter',**{'class':key})==sorted(family_data)
+assert page.values('data-id')==sorted(i['id'] for i in items)
+assert page.values('href',**{'class':'benchmark'})==sorted(f"tasks/{i['id']}/index.html" for i in items)
+assert page.values('value',name='size')==sorted(profiles)
+assert {'view-table','view-grid','pagination','no-results'}<=set(page.values('id'))
+assert all(link[1:] in page.values('id') for link in page.values('href') if link.startswith('#'))
+assets=page.values('src')+page.values('href')+re.findall(r'url\("([^"]+)"\)',Path('docs/style.css').read_text())
+for asset in assets:
+    if not asset.startswith(('#','https://')):
+        assert (Path('docs')/asset).exists(),asset
+assert 'atlas-canvas' not in index_html and 'fjord-scene.js' not in index_html
+assert len({tuple(meta['map']) for meta in family_data.values()})==len(family_data)
 for k,l in locks.items():
     assert re.fullmatch('[a-f0-9]{64}',l['sha256']) and l['revision'] in l['url']
 if '--data' in sys.argv:

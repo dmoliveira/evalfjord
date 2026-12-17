@@ -1,5 +1,6 @@
 import csv,json,html,os,re,collections,shutil
 from pathlib import Path
+from site_icons import icon
 d=Path('docs')
 base=os.environ.get('SITE_URL','https://dmoliveira.github.io/evalfjord').rstrip('/')+'/'
 assert re.fullmatch(r'https://[\w./-]+',base)
@@ -45,91 +46,346 @@ shutil.copy('registry/profiles.json',d)
 with open(d/'catalogue.csv','w',newline='') as f:
     w=csv.writer(f,lineterminator='\n');w.writerow(public_items[0].keys())
     for x in public_items:w.writerow([json.dumps(a,ensure_ascii=False) if isinstance(a,(list,dict)) else a for a in x.values()])
-def head(title,desc,path,p=''):
-    return f'''<!doctype html><html lang="en-AU"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{base+path}"><meta property="og:image" content="{base}assets/evalfjord-hero.png"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{base+path}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="{p}style.css"><body><main>'''
-def options(key):
-    return '<select aria-label="'+key+'" data-key="'+key+'"><option value="">All · '+key+'</option>'+''.join(f'<option>{esc(a)}</option>' for a in sorted({str(a) for i in items for a in (i[key] if isinstance(i[key],list) else [i[key]])}))+'</select>'
+
+repo = 'https://github.com/dmoliveira/evalfjord'
+n = sum(l['rows'] for l in locks.values())
+family_counts = collections.Counter(i['family'] for i in public_items)
+landmarks = ['code', 'reasoning', 'language', 'maths']
+index_keys = ['code', 'reasoning', 'maths', 'language', 'knowledge', 'decision']
+index_keys += sorted(set(families) - set(index_keys))
+assert set(family_counts) == set(families)
 for value in families.values():
-    assert re.fullmatch(r'#[0-9a-fA-F]{6}',value['color'])
-    assert len(value['map'])==2 and all(isinstance(point,int) and 0<=point<=100 for point in value['map'])
-def family_info(key):
-    return families.get(key,{'label':key.title(),'mark':'◈','color':'#79e8d0','description':'Explore this benchmark family.'})
-def family_symbol(key):
-    value=family_info(key)
-    return f'<span class="family-symbol" style="--family-color:{value["color"]}" aria-hidden="true">{esc(value["mark"])}</span>'
-n=sum(l['rows'] for l in locks.values())
-s=head('EvalFjord | The model evaluation atlas','A research field guide to 103 AI benchmarks across 14 families. Explore the landscape, compare tasks and plan reproducible evaluations.','')
-family_counts=collections.Counter(i['family'] for i in public_items)
-ranked_families=sorted(families.items(),key=lambda pair:(-family_counts.get(pair[0],0),pair[1]['label'].casefold()))
-max_cases=max((v['cases'] or n) for v in sizes.values())
-s+=f'''<header class="masthead"><div class="masthead-top"><a class="brand" href="./"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M2 27 16 7l8 12 6-9 16 17H2Z"/><path d="m5 24 10-2 5 2m11-8 5 3 5-1"/></svg><span>EvalFjord</span></a><nav class="hero-nav" aria-label="Main navigation"><a href="#atlas">Explore</a><a href="#catalogue">Catalogue</a><a href="https://github.com/dmoliveira/evalfjord#readme">Docs</a><a class="github-button" href="https://github.com/dmoliveira/evalfjord"><span aria-hidden="true">◉</span> GitHub</a></nav></div><div class="hero-copy"><p class="eyebrow">OPEN BENCHMARK ATLAS</p><h1>Map model<br><em>capabilities.</em></h1><p class="hero-summary">Discover benchmarks, choose a sample size and build your evaluation suite.</p><div class="hero-actions"><a class="hero-cta" href="#catalogue">Browse benchmarks <span aria-hidden="true">↘</span></a><a class="hero-docs-link" href="https://github.com/dmoliveira/evalfjord#readme">Read the docs <span aria-hidden="true">↗</span></a></div></div><div class="hero-bottom"><span class="hero-caption">FIELD NOTE 01 <i>—</i> THE EVALUATION LANDSCAPE</span><div class="hero-stats"><span><b>{len(items)}</b><small>benchmarks</small></span><i></i><span><b>{len(families)}</b><small>territories</small></span><i></i><span><b>{len(sizes)}</b><small>run sizes</small></span></div></div></header>
-<section class="profiles" aria-labelledby="profiles-heading"><div class="section-heading section-heading-row"><div><p class="eyebrow">01 / CONFIGURE</p><h2 id="profiles-heading">Choose a run size</h2></div><a class="section-link" href="profiles.json">View sampling rules <span aria-hidden="true">↗</span></a></div><div class="profile-grid">'''
-for k,v in sizes.items():
-    cases=v['cases'] or n
-    terrain_height=0.3+(cases/max_cases)**0.5*0.7
-    s+=f'''<article class="profile-card" style="--terrain-height:{terrain_height:.2f}"><div class="profile-card-head"><span>{esc(k.upper())}</span><span>{cases:,} CASES</span></div><strong>{cases:,}</strong><span class="profile-purpose">{esc(v["purpose"])}</span><div class="profile-landscape" aria-hidden="true"></div></article>'''
-s+=f'''</div></section>
-<section class="atlas-section" id="atlas" aria-labelledby="atlas-heading"><div class="section-heading section-heading-row"><div><p class="eyebrow">02 / EXPLORE</p><h2 id="atlas-heading">Capability map</h2></div><span class="territory-total"><em>{len(families)} territories</em></span></div><div class="atlas-layout"><figure class="atlas-figure"><img src="assets/benchmark-islands.png" width="1536" height="1024" alt="An isometric research archipelago with miniature islands representing AI benchmark families." loading="lazy"><div class="map-pins" role="group" aria-label="Map territory filters">'''
-for family,meta in sorted(families.items(),key=lambda pair:(pair[1]['map'][1],pair[1]['map'][0])):
-    count=family_counts.get(family,0)
-    x,y=meta['map']
-    label={'qa':'Q&A'}.get(family,meta['label'])
-    s+=f'''<button class="map-pin" type="button" data-family-filter="{esc(family)}" data-family-label="{esc(meta["label"])}" data-family-description="{esc(meta["description"])}" data-family-color="{meta["color"]}" data-family-mark="{esc(meta["mark"])}" data-family-count="{count}" style="--family-color:{meta["color"]};--pin-x:{x}%;--pin-y:{y}%" aria-pressed="false" aria-label="Filter by {esc(meta["label"])} ({count} benchmarks)" title="{esc(meta["label"])} · {count} benchmarks"><span class="map-pin-mark">{esc(meta["mark"])}</span><span class="map-pin-label">{esc(label)}</span></button>'''
-s+=f'''</div><div class="atlas-overlay"><span>FIELD MAP <i>·</i> {len(families)} TERRITORIES</span><span>MODEL EVALUATION / 2026</span></div><figcaption><span>ISOMETRIC RESEARCH ARCHIPELAGO</span><span>SELECT AN ISLAND OR TERRITORY</span></figcaption></figure><aside class="atlas-sidebar" aria-label="Benchmark family index"><div class="atlas-sidebar-heading"><h3>Territories</h3><span>{len(families)} / {len(families)}</span></div><div class="atlas-current" id="atlas-current" data-territory-count="{len(families)}" style="--family-color:#9be5c8"><span class="atlas-current-mark">◈</span><div><small>EXPLORE THE LANDSCAPE</small><strong id="atlas-current-title">{len(families)} research territories</strong><p id="atlas-current-description">Choose a family from the index to filter the catalogue.</p></div><span class="atlas-current-count" id="atlas-current-count">{len(public_items)}</span></div><div class="family-key" aria-label="Filter by benchmark family">'''
-for rank,(family,meta) in enumerate(ranked_families):
-    count=family_counts.get(family,0)
-    if count:
-        extra=' hidden data-extra="true"' if rank>=6 else ''
-        s+=f'''<button class="family-key-item" type="button" data-family-filter="{esc(family)}" data-family-label="{esc(meta["label"])}" data-family-description="{esc(meta["description"])}" data-family-color="{meta["color"]}" data-family-mark="{esc(meta["mark"])}" data-family-count="{count}" style="--family-color:{meta["color"]}" aria-pressed="false"{extra}><span class="family-symbol" aria-hidden="true">{esc(meta["mark"])}</span><span class="family-key-copy"><strong>{esc(meta["label"])}</strong><small>{count} benchmarks</small></span><span class="family-key-arrow" aria-hidden="true">→</span></button>'''
-s+=f'''</div><div class="territory-actions"><button id="family-expand" type="button" aria-expanded="false">View all {len(families)} <span aria-hidden="true">↗</span></button><button class="clear-family" id="clear-family" type="button">Clear filter <span aria-hidden="true">×</span></button></div></aside></div></section>
-<section class="explorer" id="catalogue" aria-labelledby="explore-heading"><div class="catalogue-heading"><div><p class="eyebrow">03 / LIBRARY</p><h2 id="explore-heading">Benchmark catalogue <span class="catalogue-total">{len(public_items)}</span></h2></div><div class="catalogue-view" role="group" aria-label="Catalogue view"><button id="view-table" type="button" aria-pressed="true">☷ Table</button><button id="view-grid" type="button" aria-pressed="false">▦ Grid</button></div></div><div id="filters"><input id="search" type="search" placeholder="Search benchmarks…" aria-label="Search catalogue">'''+''.join(options(a) for a in ['family','output','interfaces','status'])+'''<button id="reset-filters" type="button" aria-label="Clear filters">☷</button></div><p id="count" role="status" aria-live="polite"></p><p id="no-results" class="no-results" hidden>No benchmarks match those filters. Try a wider search.</p><div class="table-wrap" id="table-view"><table class="benchmark-table"><thead><tr><th scope="col">Benchmark</th><th scope="col">Territory</th><th scope="col">Task</th><th scope="col">Metric</th><th scope="col">Source</th></tr></thead><tbody>'''
-links=[base]
-cards_html=[]
-for i in public_items:
-    k=i['id'];p='tasks/'+k+'/'
-    links.append(base+p)
-    t=d/p;t.mkdir(exist_ok=True,parents=True)
-    name=esc(i['name']);tags=' · '.join(i['tags'])
-    short=esc(i['task']+' · '+i['metric'])
-    l=i['download']
-    state=f'{l["rows"]:,} cases' if l else 'Reference'
-    attrs=' '.join('data-'+a+'="'+esc('|'.join(i[a]) if isinstance(i[a],list) else str(i[a]))+'"' for a in ['family','output','interfaces','status','tags'])
-    family=family_info(i['family'])
-    table_tags=' · '.join(i['tags'][:3])
-    s+=f'''<tr class="benchmark-row" {attrs} data-id="{esc(k)}"><td><a class="table-benchmark" href="{p}index.html">{name}</a><small>{esc(i["task"])}</small></td><td><span class="table-family" style="--family-color:{family["color"]}">{family_symbol(i["family"])}{esc(family["label"])}</span></td><td><span class="table-task">{esc(i["task"])}</span><small>{esc(table_tags)}</small></td><td><span class="metric-badge">{esc(i["metric"])}</span></td><td><a class="table-source" href="{esc(i["source"])}">{esc(i["entity"])} <span aria-hidden="true">↗</span></a></td></tr>'''
-    cards_html.append(f'''<a class="card" {attrs} data-id="{esc(k)}" href="{p}index.html" style="--family-color:{family["color"]}"><div class="card-top">{family_symbol(i["family"])}<span class="family-name">{esc(family["label"])}</span><span class="pool-count">{state}</span></div><h3>{name}<span class="card-arrow" aria-hidden="true">↗</span></h3><p class="card-task">{short}</p><div class="card-tags"><span>{esc(i["output"])}</span><span>{esc(i["metric"])}</span></div><p class="card-entity">{esc(i["entity"])}</p><small>{esc(tags)}</small></a>''')
-    desc=i['name']+' by '+i['entity']+' evaluates '+i['task']+'. Explore '+i['output']+' outputs, '+i['metric']+' scoring and source access.'
-    page=head(i['name']+' benchmark | '+i['task']+' | EvalFjord',desc,p,'../../')
-    page+=f'''<nav class="site-nav"><a href="../../index.html">◈ EVALFJORD / Atlas</a></nav><div class="detail-kicker" style="--family-color:{family["color"]}">{family_symbol(i["family"])}<span>{esc(family["label"])}</span><span>·</span><span>{esc(i["kind"])}</span></div><h1>{name}</h1><h2>{short}</h2><p>{esc(tags)}</p><div class="detail-facts"><span><small>Creator / project</small>{esc(i["entity"])}</span><span><small>Output</small>{esc(i["output"])} per {esc(i["unit"])}</span><span><small>Metric</small>{esc(i["metric"])}</span></div><p>Candidate interfaces · {", ".join(esc(value) for value in i["interfaces"])}</p><a class="source-link" href="{esc(i["source"])}">Explore upstream source ↗</a><h2>{state}</h2>'''
-    page+=f'''<h2>Scorer readiness</h2><p>{esc(i['scorer']['status'])}'''
-    if i['scorer'].get('metric'):page+=f''' · {esc(i['scorer']['metric'])}'''
-    if i['scorer'].get('note'):page+=f'''<br>{esc(i['scorer']['note'])}'''
-    page+='</p>'
-    if l:page+=f'''<p>{l['split']} · {l['bytes']:,} transfer bytes</p><pre>fjord get {k}
-python3 scripts/plan.py tiny --ids {k}</pre><p>SHA-256 · {l['sha256']}</p><a href="{l['url']}">Pinned file ↗</a><p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>'''
-    else:page+='<p>Follow the source for access. No built-in downloader for this entry yet.</p>'
-    if l:
-        m=i['stats']
-        page+=f"""<h2>Input statistics</h2><p>Median {m['median_input_chars']:g} characters · p95 {m['p95_input_chars']} · max {m['max_input_chars']}</p><p>Exact duplicates {m['duplicate_rate']:.2%} · blank inputs {m['missing_rate']:.2%}</p>"""
-    if i['provider']:page+='<h2>Provider metadata</h2><pre>'+esc(json.dumps(i['provider'],indent=2))+'</pre>'
-    (t/'index.html').write_text(page+'</main></body></html>')
-s+='''</tbody></table></div><div class="grid" id="grid-view" hidden>'''+''.join(cards_html)+'''</div><nav class="pagination" id="pagination" aria-label="Catalogue pages"></nav></section><footer class="site-footer"><a class="footer-brand" href="./">◈ EVALFJORD</a><span>Independent field guide to model evaluation · 2026</span><nav aria-label="Data and project links"><a href="catalogue.json">JSON data</a><a href="catalogue.csv">CSV data</a><a href="profiles.json">Run profiles</a><a href="https://github.com/dmoliveira/evalfjord">GitHub</a></nav></footer><script>
- const fields=[...document.querySelectorAll('#filters select')],familyField=fields.find(field=>field.dataset.key==='family'),q=document.querySelector('#search'),rows=[...document.querySelectorAll('.benchmark-row')],cards=[...document.querySelectorAll('.card')],familyButtons=[...document.querySelectorAll('[data-family-filter]')],spotlight=document.querySelector('#atlas-current'),tableView=document.querySelector('#table-view'),gridView=document.querySelector('#grid-view'),pagination=document.querySelector('#pagination');
- const pageSize=8;let currentPage=1,matchingRows=rows.slice();
-  function showFamily(button){if(!button)return;spotlight.style.setProperty('--family-color',button.dataset.familyColor);spotlight.querySelector('.atlas-current-mark').textContent=button.dataset.familyMark;document.querySelector('#atlas-current-title').textContent=button.dataset.familyLabel;document.querySelector('#atlas-current-description').textContent=button.dataset.familyDescription;document.querySelector('#atlas-current-count').textContent=button.dataset.familyCount;familyButtons.forEach(item=>item.classList.toggle('map-hover',item.dataset.familyFilter===button.dataset.familyFilter));}
-  function clearSpotlight(){spotlight.style.setProperty('--family-color','#9be5c8');spotlight.querySelector('.atlas-current-mark').textContent='◈';document.querySelector('#atlas-current-title').textContent=spotlight.dataset.territoryCount+' research territories';document.querySelector('#atlas-current-description').textContent='Choose a family from the index to filter the catalogue.';document.querySelector('#atlas-current-count').textContent=rows.length;familyButtons.forEach(item=>item.classList.remove('map-hover'));}
- function renderPage(){const pageCount=Math.max(1,Math.ceil(matchingRows.length/pageSize));currentPage=Math.min(currentPage,pageCount);const start=(currentPage-1)*pageSize;const pageRows=new Set(matchingRows.slice(start,start+pageSize));const matchIds=new Set(matchingRows.map(row=>row.dataset.id));rows.forEach(row=>row.hidden=tableView.hidden||!pageRows.has(row));cards.forEach(card=>card.hidden=gridView.hidden||!matchIds.has(card.dataset.id));const end=Math.min(start+pageSize,matchingRows.length);document.querySelector('#count').textContent=matchingRows.length===0?'0 benchmarks':tableView.hidden?matchingRows.length+' benchmarks':`Showing ${start+1}–${end} of ${matchingRows.length} benchmarks`;document.querySelector('#no-results').hidden=matchingRows.length!==0;pagination.hidden=tableView.hidden||matchingRows.length<=pageSize;pagination.innerHTML='<button type="button" data-page="'+Math.max(1,currentPage-1)+'" aria-label="Previous page">‹</button>'+Array.from({length:pageCount},(_,index)=>index+1).map(page=>'<button type="button" data-page="'+page+'"'+(page===currentPage?' aria-current="page"':'')+'>'+page+'</button>').join('')+'<button type="button" data-page="'+Math.min(pageCount,currentPage+1)+'" aria-label="Next page">›</button>';}
- function apply(){const query=q.value.trim().toLowerCase();matchingRows=rows.filter(row=>(row.textContent+' '+Object.values(row.dataset).join(' ')).toLowerCase().includes(query)&&fields.every(field=>!field.value||row.dataset[field.dataset.key].split('|').includes(field.value)));currentPage=1;familyButtons.forEach(button=>button.setAttribute('aria-pressed',String(familyField.value===button.dataset.familyFilter)));if(familyField.value)showFamily(familyButtons.find(button=>button.dataset.familyFilter===familyField.value));else clearSpotlight();renderPage();}
- function setView(table){tableView.hidden=!table;gridView.hidden=table;document.querySelector('#view-table').setAttribute('aria-pressed',String(table));document.querySelector('#view-grid').setAttribute('aria-pressed',String(!table));renderPage();}
- familyButtons.forEach(button=>{button.addEventListener('click',()=>{familyField.value=familyField.value===button.dataset.familyFilter?'':button.dataset.familyFilter;apply()});button.addEventListener('mouseenter',()=>showFamily(button));button.addEventListener('mouseleave',()=>familyField.value?showFamily(familyButtons.find(item=>item.dataset.familyFilter===familyField.value)):clearSpotlight());button.addEventListener('focus',()=>showFamily(button));button.addEventListener('blur',()=>familyField.value?showFamily(familyButtons.find(item=>item.dataset.familyFilter===familyField.value)):clearSpotlight())});
-  document.querySelector('#family-expand').addEventListener('click',event=>{const expanded=event.currentTarget.getAttribute('aria-expanded')==='true';document.querySelectorAll('[data-extra]').forEach(button=>button.hidden=expanded);event.currentTarget.setAttribute('aria-expanded',String(!expanded));event.currentTarget.innerHTML=expanded?'View all '+spotlight.dataset.territoryCount+' <span aria-hidden="true">↗</span>':'Show fewer <span aria-hidden="true">↑</span>'});
- document.querySelector('#clear-family').addEventListener('click',()=>{familyField.value='';apply()});
- document.querySelector('#reset-filters').addEventListener('click',()=>{fields.forEach(field=>field.value='');q.value='';apply()});
- document.querySelector('#view-table').addEventListener('click',()=>setView(true));document.querySelector('#view-grid').addEventListener('click',()=>setView(false));
- pagination.addEventListener('click',event=>{const button=event.target.closest('[data-page]');if(button){currentPage=Number(button.dataset.page);renderPage()}});
- document.addEventListener('input',apply);document.addEventListener('change',apply);apply()
-</script></main></body></html>'''
-(d/'index.html').write_text(s)
+    assert re.fullmatch(r'#[0-9a-fA-F]{6}', value['color'])
+    assert len(value['map']) == 2 and all(isinstance(p, int) and 0 <= p <= 100 for p in value['map'])
+
+
+def head(title, desc, path=''):
+    prefix = '../../' if path else ''
+    home = '../../index.html' if path else ''
+    return f'''<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{base+path}">
+<meta property="og:image" content="{base}assets/observatory.jpg">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{base+path}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#002827">
+<link rel="icon" href="{prefix}assets/fjord.svg" type="image/svg+xml">
+<link rel="preload" href="{prefix}assets/observatory.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="{prefix}style.css">
+<script defer src="{prefix}assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="cover{' detail-cover' if path else ''}">
+  <div class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="{home or './'}"><img src="{prefix}assets/fjord.svg" width="54" height="30" alt="">EvalFjord</a>
+      <button class="menu-button" type="button" aria-label="Navigation" aria-controls="navigation" aria-expanded="false">{icon('menu')}{icon('close')}</button>
+      <nav id="navigation" aria-label="Main">
+        <a href="{home}#atlas">Explore</a>
+        <a href="{home}#catalogue">Catalogue</a>
+        <a href="{repo}#readme">Docs</a>
+      </nav>
+      <a class="github" href="{repo}">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.466-1.332-5.466-5.93 0-1.31.467-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.552 3.285-1.23 3.285-1.23.66 1.653.255 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.62-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub
+      </a>
+    </div>
+  </div>
+'''
+
+
+def footer(prefix=''):
+    return f'''</main>
+<footer class="wrap footer">
+  <a class="brand" href="{prefix or './'}"><img src="{prefix}assets/fjord.svg" width="32" height="25" alt="">EvalFjord</a>
+  <nav aria-label="Data and project">
+    <a href="{prefix}catalogue.json">JSON</a><a href="{prefix}catalogue.csv">CSV</a>
+    <a href="{prefix}profiles.json">Run profiles</a><a href="{repo}">GitHub {icon('external')}</a>
+  </nav>
+</footer>
+</body></html>
+'''
+
+
+def family_icon(key):
+    return f'<span class="family-icon" style="--tint:{families[key]["color"]}">{icon(key)}</span>'
+
+
+def family_label(key):
+    return {'maths': 'Mathematics', 'qa': 'Q&A'}.get(key, families[key]['label'])
+
+
+def run_sizes():
+    cards = []
+    for index, (key, profile) in enumerate(sizes.items()):
+        label = 'XL' if key == 'xlarge' else key.capitalize()
+        cases = profile['cases'] or n
+        cards.append(f'''<label class="profile-card" style="--ridge:{index*20}%" title="{esc(profile['purpose'])}">
+          <input type="radio" name="size" value="{esc(key)}" data-purpose="{esc(profile['purpose'])}" aria-label="{esc(label)}, {cases:,} cases" {'checked' if key=='medium' else ''}>
+          <span class="radio">{icon('check')}</span>
+          <span class="profile-name">{esc(label)}</span>
+          <span class="profile-count">{cases:,}</span>
+        </label>''')
+    return f'''<section id="run-sizes" aria-labelledby="sizes-title">
+    <div class="section-heading">
+      <div><p class="step">01 / Configure</p><h2 id="sizes-title">Choose a run size</h2></div>
+      <button id="sampling-help" class="text-link" type="button" aria-haspopup="dialog">View plan &amp; sampling rules {icon('external')}</button>
+    </div>
+    <div class="profiles" role="radiogroup" aria-labelledby="sizes-title">{''.join(cards)}</div>
+    <dialog id="sampling" aria-labelledby="sampling-title">
+      <form method="dialog"><button aria-label="Close">{icon('close')}</button></form>
+      <h2 id="sampling-title">How sampling works</h2>
+      <p id="purpose"></p>
+      <div class="command">{icon('terminal')}<code id="plan">python3 scripts/plan.py medium</code>
+        <button type="button" id="copy" aria-label="Copy plan command" title="Copy plan command">{icon('copy')}</button>
+        <span role="status" id="copy-status"></span>
+      </div>
+      <p>The run size sets a limit across all selected datasets. The default plan samples from {len(locks)} pinned datasets. Full uses all {n:,} cases.</p>
+      <p>After <code>fjord get all</code>, run the command from the project root. To choose datasets, add <code>--ids gsm8k,humaneval</code>. Catalogue filters only affect browsing.</p>
+      <p>The planner alternates between datasets. Keep the same datasets and seed to reproduce a sample or extend it with a larger run. Planning makes no model calls.</p>
+      <a class="text-link" href="{repo}#readme">Setup and examples {icon('external')}</a>
+    </dialog>
+  </section>
+'''
+
+
+def atlas():
+    pins, entries = [], []
+    numbered = landmarks + [key for key in index_keys if key not in landmarks]
+    for key in index_keys:
+        meta = families[key]
+        count = family_counts[key]
+        x, y = meta['map']
+        label = esc(family_label(key))
+        attrs = f'type="button" data-family-filter="{key}" aria-pressed="false" aria-controls="catalogue"'
+        flag = 'data-landmark' if key in landmarks else ''
+        pins.append(f'''<button class="map-pin" {attrs} {flag} style="left:{x}%;top:{y}%"
+            aria-label="{label}, {count} benchmarks"><span><b>{numbered.index(key)+1:02}</b><em>{label}</em></span></button>''')
+        entries.append(f'''<button class="family-key-item" {attrs} title="{esc(meta['description'])}" aria-label="{label}, {count} benchmarks">
+            {icon(key)}<span>{label}</span><b>{count}</b>{icon('arrow')}</button>''')
+    return f'''<section id="atlas" aria-labelledby="atlas-title">
+    <div class="section-heading">
+      <div><p class="step">02 / Explore</p><h2 id="atlas-title">Capability map</h2></div>
+      <em>{len(families)} territories</em>
+    </div>
+    <div class="atlas-layout">
+      <div class="map">
+        <div class="map-window" role="group" aria-label="Choose a territory to filter the catalogue">
+          <div class="terrain">
+            <img src="assets/archipelago.webp" alt="" width="1800" height="900" loading="lazy" draggable="false">
+            <svg viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M140 360 Q50 197 160 210 T360 320 C490 359 326 150 490 115 S787 79 890 110 Q932 171 870 210 T770 305 C665 393 600 162 415 265"/>
+            </svg>
+            {''.join(pins)}
+          </div>
+        </div>
+        <img class="compass" src="assets/compass.svg" alt="">
+        <span id="map-caption" aria-hidden="true"></span>
+        <div class="zoom"><button type="button" aria-label="Zoom in">{icon('plus')}</button><button type="button" aria-label="Zoom out" disabled>{icon('minus')}</button></div>
+      </div>
+      <div class="territories">
+        <div class="territory-heading">
+          <h3>Territories</h3>
+          <button id="clear-family" class="text-link" type="button" hidden>{icon('close')} Clear</button>
+        </div>
+        <div class="family-key">{''.join(entries[:6])}</div>
+        <div class="map-summary">
+          <button type="button" id="family-expand" class="text-link" aria-expanded="false" aria-controls="all-territories"><span>View all {len(families)}</span> {icon('external')}</button>
+          <a class="text-link" id="show-matches" href="#catalogue" hidden><span></span> {icon('down')}</a>
+        </div>
+      </div>
+    </div>
+    <div id="all-territories" hidden>{''.join(entries[6:])}</div>
+  </section>
+'''
+
+
+def options(key, label, title=''):
+    values = {value for item in public_items for value in
+              (item[key] if isinstance(item[key], list) else [item[key]])}
+    def text(value):
+        if key == 'family':
+            return family_label(value)
+        if value == 'json':
+            return 'JSON'
+        return value[:1].upper() + value[1:]
+    choices = ''.join(f'<option value="{esc(v)}">{esc(text(v))}</option>'
+                      for v in sorted(values, key=text))
+    return f'''<label class="select">{title}<select aria-label="{label}" data-key="{key}">
+        <option value="">All {label}</option>{choices}</select>{icon('chevron')}</label>'''
+
+
+examples = {
+    'humaneval': 'Generate Python functions from docstrings.',
+    'swebench': 'Resolve real-world issues in GitHub repositories.',
+    'mmlupro': 'Answer advanced multiple-choice questions across disciplines.',
+    'gsm8k': 'Solve grade-school maths word problems.',
+}
+
+
+def row(item):
+    key, family = item['id'], item['family']
+    attrs = ' '.join(f'data-{a}="{esc("|".join(item[a]) if isinstance(item[a], list) else item[a])}"'
+                     for a in ['family', 'output', 'interfaces', 'status', 'tags', 'task', 'metric'])
+    count = f'{item["download"]["rows"]:,}' if item['download'] else 'Reference'
+    tags = ''.join(f'<span>{esc(tag.replace("-", " "))}</span>' for tag in item['tags'][:2])
+    label = family_label(family)
+    return f'''<tr class="benchmark-row" data-id="{key}" {attrs} style="--tint:{families[family]['color']}">
+        <th scope="row">
+          <div class="row-name">{family_icon(family)}
+            <div><a class="benchmark" href="tasks/{key}/index.html">{esc(item['name'])}</a>
+              <small>{esc(examples.get(key, item['task']))}</small></div>
+          </div>
+        </th>
+        <td class="territory"><span>{esc(label)}</span></td>
+        <td class="task"><div>{tags}</div></td>
+        <td class="origin"><a class="source" href="{esc(item['source'])}">{esc(item['entity'])}&nbsp;{icon('external')}</a></td>
+        <td class="metric">{esc(item['metric'])} · {count}{' cases' if item['download'] else ''}</td>
+        <td class="save"><button type="button" aria-label="Bookmark {esc(item['name'])}" aria-pressed="false">{icon('bookmark')}</button></td>
+      </tr>
+'''
+
+
+def catalogue():
+    # Both layouts use the same accessible set of results and task links.
+    by_id = {item['id']: item for item in public_items}
+    ordered = [by_id[k] for k in examples if k in by_id]
+    ordered += sorted((i for i in public_items if i['id'] not in examples), key=lambda i: i['name'].casefold())
+    return f'''<section id="catalogue" aria-labelledby="catalogue-title">
+    <div class="section-heading">
+      <div><p class="step">03 / Library</p><h2 id="catalogue-title">Benchmark catalogue <span class="badge">{len(public_items)}</span></h2></div>
+      <div class="views" role="group" aria-label="Catalogue view">
+        <button type="button" id="view-table" aria-pressed="true" aria-label="Table">{icon('table')}<span>Table</span></button>
+        <button type="button" id="view-grid" aria-pressed="false" aria-label="Grid">{icon('grid')}<span>Grid</span></button>
+      </div>
+    </div>
+    <form id="filters" role="search">
+      <label class="search">{icon('search')}<input id="search" type="search" placeholder="Search benchmarks…" aria-label="Search benchmarks"></label>
+      {options('family', 'territories', 'Territory')}{options('task', 'tasks', 'Task')}
+      <button type="button" id="more-filters" aria-controls="extra-filters" aria-expanded="false" aria-label="More filters" title="More filters">{icon('sliders')}</button>
+      <div id="extra-filters" hidden>{options('output', 'outputs')}{options('interfaces', 'interfaces')}{options('status', 'statuses')}
+        <label class="select"><select id="page-size" aria-label="Results per page">
+          <option value="">4 per page</option><option value="12">12 per page</option>
+          <option value="24">24 per page</option><option value="all">Show all</option>
+        </select>{icon('chevron')}</label>
+      </div>
+      <button type="reset" id="reset-filters" hidden>{icon('reset')} Reset filters</button>
+    </form>
+    <div class="results" data-view="table">
+      <table aria-label="Benchmarks">
+        <thead><tr><th scope="col" aria-sort="none"><button type="button" id="sort">Benchmark {icon('sort')}</button></th>
+          <th scope="col">Territory</th><th scope="col">Task</th><th class="origin" scope="col">Source</th><th class="metric" scope="col">Metric and data</th>
+          <th scope="col" class="save"><button type="button" id="saved-only" aria-label="Show bookmarked benchmarks" title="Show bookmarked benchmarks" aria-pressed="false">{icon('bookmark')}</button></th></tr></thead>
+        <tbody>
+        {''.join(row(i) for i in ordered)}
+        </tbody>
+      </table>
+      <p id="no-results" hidden>No benchmarks match these filters. <button type="reset" form="filters" class="text-link">Clear filters</button></p>
+    </div>
+    <div class="page-tools">
+      <span id="count" role="status"></span>
+      <nav id="pagination" aria-label="Catalogue pages">
+        <button type="button" id="previous" aria-label="Previous page">{icon('arrow')}</button>
+        <span id="pages"></span>
+        <button type="button" id="next" aria-label="Next page">{icon('arrow')}</button>
+      </nav>
+    </div>
+  </section>
+'''
+
+
+title = 'EvalFjord | AI benchmark atlas'
+desc = f'Explore {len(public_items)} AI benchmarks across {len(families)} capabilities, compare evaluation methods and plan reproducible experiments.'
+s = head(title, desc) + f'''  <div class="wrap hero">
+    <p class="eyebrow">Open benchmark atlas</p>
+    <h1>Map model<br><em>capabilities.</em></h1>
+    <p class="intro">Discover benchmarks, choose a sample size and build your evaluation suite.</p>
+    <div class="actions">
+      <a class="button primary" href="#catalogue">Browse benchmarks {icon('down')}</a>
+      <a class="button secondary" href="{repo}#readme"><span>Read the docs</span> {icon('external')}</a>
+    </div>
+    <div class="stats">
+      <span><b>{len(public_items)}</b> Benchmarks</span>
+      <span><b>{len(families)}</b> Territories</span>
+      <span><b>{len(sizes)}</b> Run sizes</span>
+    </div>
+  </div>
+</header>
+<main id="content" class="wrap">
+'''
+(d/'index.html').write_text(s + run_sizes() + atlas() + catalogue() + footer())
+
+
+def task_page(i, path):
+    k, family, scorer = i['id'], i['family'], i['scorer']
+    desc = i['name']+' by '+i['entity']+' evaluates '+i['task']+'. Explore '+i['output']+' outputs, '+i['metric']+' scoring and source access.'
+    page = head(i['name']+' benchmark | '+i['task']+' | EvalFjord', desc, path)
+    page += f'''  <div class="wrap task-hero">
+    <nav aria-label="Breadcrumb"><a href="../../index.html#catalogue">Catalogue</a>{icon('chevron')}
+      <a href="../../index.html?family={family}#catalogue">{esc(family_label(family))}</a>
+    </nav>
+    <h1>{esc(i['name'])}</h1>
+    <p>{esc(i['entity'])}</p>
+  </div>
+</header>
+<main id="content" class="wrap detail">
+  <section>
+    <h2>{family_icon(family)} Evaluation</h2>
+    <dl>
+      <dt>Task</dt><dd>{esc(i['task'])}</dd>
+      <dt>Type</dt><dd>{esc(i['kind'])}</dd>
+      <dt>Output</dt><dd>{esc(i['output'])} per {esc(i['unit'])}</dd>
+      <dt>Metric</dt><dd>{esc(i['metric'])}</dd>
+      <dt>Interfaces</dt><dd>{esc(', '.join(i['interfaces']))}</dd>
+      <dt>Tags</dt><dd>{esc(' · '.join(i['tags']))}</dd>
+    </dl>
+    <h3>Scorer readiness</h3>
+    <p>{esc(scorer['status'].capitalize())}'''
+    if scorer.get('metric'):
+        page += f' · {esc(scorer["metric"])}'
+    if scorer.get('note'):
+        page += f'<br>{esc(scorer["note"])}'
+    page += f'''</p>
+  </section>
+  <section>
+    <h2>Data access</h2>
+    <a class="text-link" href="{esc(i['source'])}">View upstream source {icon('external')}</a>'''
+    lock = i['download']
+    if lock:
+        stats = i['stats']
+        page += f'''
+    <h3>{lock['rows']:,} cases</h3>
+    <p>{esc(lock['split'])} · {lock['bytes']:,} transfer bytes</p>
+    <pre><code>fjord get {k}
+python3 scripts/plan.py tiny --ids {k}</code></pre>
+    <a class="text-link" href="{esc(lock['url'])}">Pinned file {icon('external')}</a>
+    <p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>
+    <details><summary>SHA-256 checksum</summary><code>{lock['sha256']}</code></details>
+    <h3>Input statistics</h3>
+    <p>Median {stats['median_input_chars']:g} characters · p95 {stats['p95_input_chars']} · max {stats['max_input_chars']}<br>
+      Exact duplicates {stats['duplicate_rate']:.2%} · blank inputs {stats['missing_rate']:.2%}</p>'''
+    else:
+        page += '<h3>Reference</h3><p>Follow the upstream source for access. This entry has no built-in downloader.</p>'
+    if i['provider']:
+        page += f'<details><summary>Provider metadata</summary><pre>{esc(json.dumps(i["provider"], indent=2))}</pre></details>'
+    return page + '\n  </section>\n' + footer('../../')
+
+
+links = [base]
+for item in public_items:
+    path = 'tasks/'+item['id']+'/'
+    links.append(base+path)
+    folder = d/path
+    folder.mkdir(exist_ok=True, parents=True)
+    (folder/'index.html').write_text(task_page(item, path))
 (d/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in links)+'</urlset>')
 (d/'.nojekyll').touch()
 print(len(items),len(locks),n)

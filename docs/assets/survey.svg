@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024" preserveAspectRatio="none" fill="none">
+  <defs>
+    <path id="edge" d="M1180 246c135-112 216 13 302-88s115 10 166-79 156 1 222-55 182-54 238-163"/>
+    <path id="bank" d="M621 1084c124-178 259-31 323-108s23-63 119-81 44-63 123-82 85 34 140-58"/>
+    <g id="contours">
+      <use href="#edge"/><use href="#bank"/>
+    </g>
+  </defs>
+  <g stroke="#f7d29a" opacity=".38" stroke-width="1.2">
+    <use href="#contours"/><use href="#contours" x="8" y="8"/><use href="#contours" x="16" y="16"/>
+    <use href="#contours" x="24" y="24"/><use href="#contours" x="32" y="32"/>
+    <use href="#contours" x="40" y="40"/><use href="#contours" x="48" y="48"/>
+    <use href="#contours" x="56" y="56"/><use href="#contours" x="64" y="64"/>
+  </g>
+  <path d="M781 983C962 914 908 840 1072 796S1059 739 1219 701Q1453 626 1249 620T1404 562Q1541 551 1468 521T1465 454" stroke="#f8ffdc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/>
+  <g fill="#ffffec">
+    <circle cx="1072" cy="796" r="4"/><circle cx="1404" cy="562" r="5"/>
+    <circle cx="1072" cy="796" r="9" stroke="#ffffec" fill="none" stroke-width="2"/>
+  </g>
+</svg>

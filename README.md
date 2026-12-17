@@ -1,4 +1,4 @@
-![Futuristic research archipelago at the heart of EvalFjord](docs/assets/evalfjord-hero.png)
+![A telescope in a glass observatory overlooking a fjord at sunset](docs/assets/observatory.jpg)
 
 # 🏔️ EvalFjord
 
@@ -8,7 +8,7 @@
 
 103 entries across coding, reasoning, decision models, Q&A, routing, retrieval and agents. Eleven checked downloads expose 14,321 selectable cases. Five local scoring adapters cover Banking77, CLINC150, GSM8K, BBH Boolean Expressions and IFEval. Browse the live [GitHub Pages site](https://dmoliveira.github.io/evalfjord/) or open `docs/index.html` locally.
 
-The homepage pairs generated fjord artwork with a static isometric atlas for 14 benchmark families and a searchable table/grid catalogue. Selecting a map pin or family filters the catalogue. Execution ordering stays in the internal registry and queue; published catalogue exports and pages omit priority levels.
+Choose a run size and open **View plan & sampling rules** to copy the planning command. Select a territory on the map to filter the catalogue. Bookmark benchmarks in your browser, or share a filtered table or grid using its URL. Execution ordering stays in the internal registry and queue; published catalogue exports and pages omit priority levels.
 
 > [!IMPORTANT]
 > Verified means that the pinned file passed size, SHA-256 and parsing checks. Scores, licence clearance and model performance are separate questions. No commercial API is called.
