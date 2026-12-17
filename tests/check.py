@@ -19,6 +19,7 @@ family_data=json.loads(Path('registry/families.json').read_text())
 assert {x['family'] for x in items}<=set(family_data)
 assert index_html.count('class="family-key-item"')==len(family_data)
 assert 'id="atlas-canvas"' in index_html and 'id="no-results"' in index_html
+assert f'id="atlas-current-count">{len(items)}</span>' in index_html
 assert Path('docs/assets/evalfjord-hero.png').exists()
 assert Path('docs/assets/benchmark-islands.png').exists()
 assert 'ExtrudeGeometry' in Path('docs/assets/fjord-scene.js').read_text()
