@@ -3,84 +3,98 @@
     "label": "Knowledge",
     "mark": "✧",
     "color": "#e9c477",
+    "map": [27, 14],
     "description": "Subject knowledge and academic breadth."
   },
   "reasoning": {
     "label": "Reasoning",
     "mark": "∴",
     "color": "#91c6e1",
+    "map": [42, 15],
     "description": "Logic, commonsense and multi-step inference."
   },
   "decision": {
     "label": "Decisions",
     "mark": "↔",
     "color": "#f08d80",
+    "map": [55, 14],
     "description": "Classification, similarity and model choice."
   },
   "qa": {
     "label": "Question answering",
     "mark": "⌕",
     "color": "#82d6bd",
+    "map": [72, 15],
     "description": "Factual, grounded and evidence-based answers."
   },
   "routing": {
     "label": "Routing",
     "mark": "⇢",
     "color": "#efb765",
+    "map": [86, 28],
     "description": "Balance model quality, cost and latency."
   },
   "code": {
     "label": "Code",
     "mark": "</>",
     "color": "#82baff",
+    "map": [83, 45],
     "description": "Synthesis, tracing, repair and library use."
   },
   "maths": {
     "label": "Maths",
     "mark": "∑",
     "color": "#b9a1f3",
+    "map": [87, 60],
     "description": "Arithmetic through olympiad reasoning."
   },
   "instruction": {
     "label": "Instruction",
     "mark": "✳",
     "color": "#e69bc0",
+    "map": [77, 77],
     "description": "Format, constraints and structured output."
   },
   "tools": {
     "label": "Tools & agents",
     "mark": "⚒",
     "color": "#eca76e",
+    "map": [63, 83],
     "description": "Tool use, API execution and workflows."
   },
   "retrieval": {
     "label": "Retrieval",
     "mark": "⌖",
     "color": "#70c8c4",
+    "map": [50, 82],
     "description": "Search quality, evidence and grounded recall."
   },
   "context": {
     "label": "Context",
     "mark": "▤",
     "color": "#bfce82",
+    "map": [29, 80],
     "description": "Long-context use and information placement."
   },
   "memory": {
     "label": "Memory",
     "mark": "◌",
     "color": "#92b2ed",
+    "map": [13, 64],
     "description": "Conversation recall, updates and persistence."
   },
   "safety": {
     "label": "Safety",
     "mark": "◇",
     "color": "#ed918b",
+    "map": [10, 44],
     "description": "Refusal, bias and groundedness behavior."
   },
   "language": {
     "label": "Language",
     "mark": "文",
     "color": "#91d2a0",
+    "map": [14, 22],
     "description": "Multilingual understanding and generation."
   }
 }

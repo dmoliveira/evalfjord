@@ -18,11 +18,21 @@ assert not re.search(r'\bP[1-4]\b',index_html)
 family_data=json.loads(Path('registry/families.json').read_text())
 assert {x['family'] for x in items}<=set(family_data)
 assert index_html.count('class="family-key-item"')==len(family_data)
-assert 'id="atlas-canvas"' in index_html and 'id="no-results"' in index_html
+assert 'id="atlas-canvas"' not in index_html and 'id="no-results"' in index_html
 assert f'id="atlas-current-count">{len(items)}</span>' in index_html
+assert index_html.count('class="map-pin"')==len(family_data)
+assert index_html.count('class="benchmark-row"')==len(items)
+assert index_html.count('class="card"')==len(items)
+assert 'id="view-table"' in index_html and 'id="view-grid"' in index_html
+assert 'id="pagination"' in index_html and 'id="family-expand"' in index_html
+assert 'class="profile-landscape"' in index_html and 'class="profile-track"' not in index_html
 assert Path('docs/assets/evalfjord-hero.png').exists()
 assert Path('docs/assets/benchmark-islands.png').exists()
-assert 'ExtrudeGeometry' in Path('docs/assets/fjord-scene.js').read_text()
+assert not Path('docs/assets/fjord-scene.js').exists()
+assert 'fjord-scene.js' not in index_html
+assert 'three.module.js' not in index_html
+for meta in family_data.values():
+    assert len(meta['map'])==2 and all(0<=point<=100 for point in meta['map'])
 for k,l in locks.items():
     assert re.fullmatch('[a-f0-9]{64}',l['sha256']) and l['revision'] in l['url']
 if '--data' in sys.argv:
