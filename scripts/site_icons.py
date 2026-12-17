@@ -3,6 +3,15 @@
 paths = {
     'arrow': 'M4 12h16m-6-6 6 6-6 6',
     'external': 'M6 18 18 6M7 6h11v11',
+    'links': 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7m2.2 5.8a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7',
+    'download': 'M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4',
+    'files': 'M3 6q0-2 2-2h5l3 3h6q2 0 2 2v9q0 2-2 2H5q-2 0-2-2ZM3 10h18',
+    'access': 'M7 10V7a5 5 0 0 1 10 0v3M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2Zm6 4v3',
+    'github': 'M6 3v12m12-6a9 9 0 0 1-9 9M6 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM18 3a3 3 0 1 1 0 6 3 3 0 1 1 0-6Z',
+    'paper': 'M14 3H6q-1 0-1 1v16q0 1 1 1h12q1 0 1-1V8Zm0 0v5h5M9 12h6m-6 4h6',
+    'project': 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-8 10 0 20 8-10 0-20Z',
+    'leaderboard': 'M5 20v-8h5v8m0 0V4h5v16m0 0v-5h5v5M3 20h19',
+    'video': 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM10 8l6 4-6 4Z',
     'down': 'M6 6l12 12M7 18h11V7',
     'bookmark': 'M6 3h12q1 0 1 1v17l-7-5-7 5V4q0-1 1-1Z',
     'sliders': 'M3 6h4m4 0h10M3 12h10m4 0h4M3 18h5m4 0h9M9 4a2 2 0 1 1 0 4 2 2 0 1 1 0-4zm6 6a2 2 0 1 1 0 4 2 2 0 1 1 0-4zm-5 6a2 2 0 1 1 0 4 2 2 0 1 1 0-4Z',
@@ -36,6 +45,9 @@ paths = {
 paths['knowledge'] = paths['book']
 paths['retrieval'] = paths['search']
 paths['language'] = paths['layers']
+paths['guide'] = paths['book']
+paths['blog'] = paths['book']
+paths['dataset'] = paths['memory']
 
 
 def icon(name):

@@ -62,10 +62,10 @@ contests|CodeContests|DeepMind|code|competitive programming|program|pass@1|algor
 repobench|RepoBench|Liu et al.|code|repository completion|text|exact-match|completion repository context|2|Leolty/repobench
 crosscode|CrossCodeEval|Amazon Science|code|cross-file completion|text|exact-match|completion repository cross-file|2|amazon-science/cceval
 swebench|SWE-bench Verified|SWE-bench team and OpenAI|code|resolve repository issue|patch|resolved-rate|repair repository python agent|3|https://www.swebench.com/
-multiswe|Multi-SWE-bench|Multi-SWE-bench team|code|multilingual issue repair|patch|resolved-rate|repair repository multilingual agent|3|multi-swe-bench
+multiswe|Multi-SWE-bench|Multi-SWE-bench team|code|multilingual issue repair|patch|resolved-rate|repair repository multilingual agent|3|multi-swe-bench/multi-swe-bench
 terminal|Terminal-Bench|Stanford and Laude Institute|code|terminal automation|trajectory|success-rate|shell agent environment|3|https://www.tbench.ai/
 gsm8k|GSM8K|OpenAI|maths|word problems|number|numeric-accuracy|arithmetic reasoning|1|openai/grade-school-math
-gsmsymbolic|GSM-Symbolic|Apple|maths|perturbed arithmetic|number|numeric-accuracy|robustness templates|1|apple/ml-gsm-symbolic
+gsmsymbolic|GSM-Symbolic|Apple|maths|perturbed arithmetic|number|numeric-accuracy|robustness templates|1|apple-aiml-research/ml-gsm-symbolic
 math500|MATH-500|Hendrycks et al. and OpenAI subset|maths|advanced problems|text|equivalence|competition algebra|1|hf:HuggingFaceH4/MATH-500
 svamp|SVAMP|Patel et al.|maths|arithmetic variations|number|numeric-accuracy|robustness arithmetic|1|arkilpatel/SVAMP
 aime24|AIME 2024|Mathematical Association of America|maths|contest problems|number|exact-match|competition year-2024|2|hf:HuggingFaceH4/aime_2024
@@ -85,7 +85,7 @@ gaia|GAIA|Mialon et al.|tools|assistant tasks|trajectory|accuracy|agent multimod
 beir|BEIR|Thakur et al.|retrieval|cross-domain retrieval|ranking|nDCG@10|search suite rag|1|beir-cellar/beir
 mteb|MTEB|MTEB community|retrieval|embedding evaluation|mixed|task-specific|embedding suite classification|1|embeddings-benchmark/mteb
 ruler|RULER|NVIDIA|context|context length sweep|text|task-specific|long-context synthetic retrieval|1|NVIDIA/RULER
-needle|Needle in a Haystack|Greg Kamradt|context|retrieve inserted fact|text|recall|long-context synthetic position|1|gkamradt/LLMTest_NeedleInAHaystack
+needle|Needle in a Haystack|Greg Kamradt|context|retrieve inserted fact|text|recall|long-context synthetic position|1|gkamradt/needle-in-a-haystack
 longbench|LongBench|THUDM|context|long-document QA|text|task-specific|long-context suite|2|THUDM/LongBench
 longbench2|LongBench v2|THUDM|context|long-context reasoning|choice|accuracy|long-context reasoning|2|THUDM/LongBench
 locomo|LoCoMo|Snap Research and collaborators|memory|conversational recall|text|F1|multiturn temporal|2|snap-research/locomo

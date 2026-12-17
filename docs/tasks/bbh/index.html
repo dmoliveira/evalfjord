@@ -57,19 +57,27 @@
     <h3>Scorer readiness</h3>
     <p>Implemented · exact Boolean accuracy<br>Only an unambiguous final True or False is accepted.</p>
   </section>
-  <section>
-    <h2>Data access</h2>
-    <a class="text-link" href="https://github.com/suzgunmirac/BIG-Bench-Hard">View upstream source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <h3>250 cases</h3>
-    <p>boolean expressions · 17,172 transfer bytes</p>
-    <pre><code>fjord get bbh
+  <section id="resources" aria-labelledby="resource-title">
+    <h2 id="resource-title">Resources <span class="badge">3</span></h2>
+    <ul class="resource-list"><li><a class="resource" data-kind="download" href="https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>Download JSON<small>Verified by EvalFjord · boolean_expressions.json</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="github" href="https://github.com/suzgunmirac/BIG-Bench-Hard" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12m12-6a9 9 0 0 1-9 9M6 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM18 3a3 3 0 1 1 0 6 3 3 0 1 1 0-6Z"/></svg><span>GitHub<small>suzgunmirac/BIG-Bench-Hard</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="paper" href="https://arxiv.org/abs/2210.09261" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6q-1 0-1 1v16q0 1 1 1h12q1 0 1-1V8Zm0 0v5h5M9 12h6m-6 4h6"/></svg><span>arXiv · 2210.09261<small>Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li></ul>
+  </section>
+  <section class="pinned-data">
+    <div>
+      <h2>Verified download</h2>
+      <p>250 cases · boolean expressions · 17,172 transfer bytes</p>
+      <pre><code>fjord get bbh
 python3 scripts/plan.py tiny --ids bbh</code></pre>
-    <a class="text-link" href="https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json">Pinned file <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>
-    <details><summary>SHA-256 checksum</summary><code>ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a</code></details>
-    <h3>Input statistics</h3>
-    <p>Median 34 characters · p95 40 · max 41<br>
-      Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <details><summary>SHA-256 checksum</summary><code>ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a</code></details>
+    </div>
+    <div>
+      <h2>Input statistics</h2>
+      <p>Median 34 characters · p95 40 · max 41<br>
+        Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <p>Verification covers file integrity. Review upstream terms before use. Scoring adapters are separate.</p>
+    </div>
   </section>
 </main>
 <footer class="wrap footer">

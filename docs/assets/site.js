@@ -88,6 +88,25 @@ function setupMap() {
   });
 }
 
+function setupResources() {
+  const dialog = $('#resource-dialog');
+  if (!dialog.showModal) return;
+  $('.results').addEventListener('click', event => {
+    const link = event.target.closest('.link-count');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const row = link.closest('.benchmark-row');
+    const benchmark = row.querySelector('.benchmark');
+    const previous = dialog.querySelector('.resource-list:not([hidden])');
+    if (previous) previous.hidden = true;
+    $(`#links-${row.dataset.id}`).hidden = false;
+    $('#resource-title').textContent = benchmark.textContent;
+    $('#view-benchmark').href = benchmark.href;
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  });
+}
+
 function setupCatalogue() {
   const form = $('#filters');
   const search = $('#search');
@@ -99,8 +118,9 @@ function setupCatalogue() {
   const limit = $('#page-size');
   const params = new URLSearchParams(location.search);
   const searchIndex = rows.map(row => [
-    ...[...row.cells].map(cell => cell.textContent.trim()),
+    ...[...row.cells].filter(cell => !cell.classList.contains('links')).map(cell => cell.textContent.trim()),
     ...Object.values(row.dataset),
+    $(`#links-${row.dataset.id}`).textContent,
   ].join(' ').toLowerCase());
   let page = Math.max(1, parseInt(params.get('page'), 10) || 1);
   let view = params.get('view') === 'grid' ? 'grid' : 'table';
@@ -289,5 +309,6 @@ function setupCatalogue() {
 if ($('#catalogue')) {
   setupProfiles();
   setupMap();
+  setupResources();
   setupCatalogue();
 }

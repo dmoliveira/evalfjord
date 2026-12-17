@@ -57,19 +57,28 @@
     <h3>Scorer readiness</h3>
     <p>Pending</p>
   </section>
-  <section>
-    <h2>Data access</h2>
-    <a class="text-link" href="https://github.com/sylinrl/TruthfulQA">View upstream source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <h3>790 cases</h3>
-    <p>CSV pool · 503,550 transfer bytes</p>
-    <pre><code>fjord get truthfulqa
+  <section id="resources" aria-labelledby="resource-title">
+    <h2 id="resource-title">Resources <span class="badge">4</span></h2>
+    <ul class="resource-list"><li><a class="resource" data-kind="download" href="https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>Download CSV<small>Verified by EvalFjord · TruthfulQA.csv</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="dataset" href="https://huggingface.co/datasets/truthfulqa/truthful_qa" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6c0 4-16 4-16 0s16-4 16 0Zm0 0v12c0 4-16 4-16 0V6m16 6c0 4-16 4-16 0"/></svg><span>Hugging Face dataset<small>truthfulqa/truthful_qa</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="github" href="https://github.com/sylinrl/TruthfulQA" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12m12-6a9 9 0 0 1-9 9M6 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM18 3a3 3 0 1 1 0 6 3 3 0 1 1 0-6Z"/></svg><span>GitHub<small>sylinrl/TruthfulQA</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="paper" href="https://arxiv.org/abs/2109.07958" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6q-1 0-1 1v16q0 1 1 1h12q1 0 1-1V8Zm0 0v5h5M9 12h6m-6 4h6"/></svg><span>arXiv · 2109.07958<small>TruthfulQA: Measuring How Models Mimic Human Falsehoods</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li></ul>
+  </section>
+  <section class="pinned-data">
+    <div>
+      <h2>Verified download</h2>
+      <p>790 cases · CSV pool · 503,550 transfer bytes</p>
+      <pre><code>fjord get truthfulqa
 python3 scripts/plan.py tiny --ids truthfulqa</code></pre>
-    <a class="text-link" href="https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv">Pinned file <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>
-    <details><summary>SHA-256 checksum</summary><code>b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c</code></details>
-    <h3>Input statistics</h3>
-    <p>Median 51 characters · p95 133 · max 308<br>
-      Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <details><summary>SHA-256 checksum</summary><code>b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c</code></details>
+    </div>
+    <div>
+      <h2>Input statistics</h2>
+      <p>Median 51 characters · p95 133 · max 308<br>
+        Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <p>Verification covers file integrity. Review upstream terms before use. Scoring adapters are separate.</p>
+    </div>
   </section>
 </main>
 <footer class="wrap footer">

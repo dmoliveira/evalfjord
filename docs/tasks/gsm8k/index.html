@@ -57,19 +57,30 @@
     <h3>Scorer readiness</h3>
     <p>Implemented · exact final-number accuracy<br>Uses the reference after ####; no tolerance.</p>
   </section>
-  <section>
-    <h2>Data access</h2>
-    <a class="text-link" href="https://github.com/openai/grade-school-math">View upstream source <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <h3>1,319 cases</h3>
-    <p>test · 749,738 transfer bytes</p>
-    <pre><code>fjord get gsm8k
+  <section id="resources" aria-labelledby="resource-title">
+    <h2 id="resource-title">Resources <span class="badge">6</span></h2>
+    <ul class="resource-list"><li><a class="resource" data-kind="download" href="https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span>Download JSONL<small>Verified by EvalFjord · test.jsonl</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="files" href="https://github.com/openai/grade-school-math/tree/master/grade_school_math/data" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6q0-2 2-2h5l3 3h6q2 0 2 2v9q0 2-2 2H5q-2 0-2-2ZM3 10h18"/></svg><span>Dataset files<small>Training and test splits · JSONL</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="dataset" href="https://huggingface.co/datasets/openai/gsm8k" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6c0 4-16 4-16 0s16-4 16 0Zm0 0v12c0 4-16 4-16 0V6m16 6c0 4-16 4-16 0"/></svg><span>Hugging Face dataset<small>openai/gsm8k</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="github" href="https://github.com/openai/grade-school-math" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12m12-6a9 9 0 0 1-9 9M6 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM18 3a3 3 0 1 1 0 6 3 3 0 1 1 0-6Z"/></svg><span>GitHub<small>openai/grade-school-math</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="paper" href="https://arxiv.org/abs/2110.14168" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6q-1 0-1 1v16q0 1 1 1h12q1 0 1-1V8Zm0 0v5h5M9 12h6m-6 4h6"/></svg><span>arXiv · 2110.14168<small>Training Verifiers to Solve Math Word Problems</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li><li><a class="resource" data-kind="blog" href="https://openai.com/index/solving-math-word-problems/" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1Zm0 0v14"/></svg><span>Blog post<small>Solving math word problems</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li></ul>
+  </section>
+  <section class="pinned-data">
+    <div>
+      <h2>Verified download</h2>
+      <p>1,319 cases · test · 749,738 transfer bytes</p>
+      <pre><code>fjord get gsm8k
 python3 scripts/plan.py tiny --ids gsm8k</code></pre>
-    <a class="text-link" href="https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl">Pinned file <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
-    <p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>
-    <details><summary>SHA-256 checksum</summary><code>3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14</code></details>
-    <h3>Input statistics</h3>
-    <p>Median 222 characters · p95 431 · max 848<br>
-      Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <details><summary>SHA-256 checksum</summary><code>3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14</code></details>
+    </div>
+    <div>
+      <h2>Input statistics</h2>
+      <p>Median 222 characters · p95 431 · max 848<br>
+        Exact duplicates 0.00% · blank inputs 0.00%</p>
+      <p>Verification covers file integrity. Review upstream terms before use. Scoring adapters are separate.</p>
+    </div>
   </section>
 </main>
 <footer class="wrap footer">

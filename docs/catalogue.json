@@ -16,6 +16,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Polyglot exercises · repository archive · github.com",
+        "url": "https://github.com/Aider-AI/polyglot-benchmark/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "Aider-AI/polyglot-benchmark",
+        "url": "https://github.com/Aider-AI/polyglot-benchmark"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "o1 tops aider’s new polyglot leaderboard",
+        "url": "https://aider.chat/2024/12/21/polyglot.html"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "aider.chat",
+        "url": "https://aider.chat/docs/leaderboards/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -52,6 +78,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Test split · 1.29 GB · huggingface.co",
+        "url": "https://huggingface.co/datasets/codeparrot/apps/resolve/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "codeparrot/apps",
+        "url": "https://huggingface.co/datasets/codeparrot/apps"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "hendrycks/apps",
+        "url": "https://github.com/hendrycks/apps"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2105.09938",
+        "detail": "Measuring Coding Challenge Competence With APPS",
+        "url": "https://arxiv.org/abs/2105.09938"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -88,6 +140,50 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Version 0.1.4 · huggingface.co",
+        "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/main/data/v0.1.4-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Versioned releases · Parquet",
+        "url": "https://huggingface.co/datasets/bigcode/bigcodebench/tree/main/data"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "bigcode/bigcodebench",
+        "url": "https://huggingface.co/datasets/bigcode/bigcodebench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "bigcode-project/bigcodebench",
+        "url": "https://github.com/bigcode-project/bigcodebench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2406.15877",
+        "detail": "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions",
+        "url": "https://arxiv.org/abs/2406.15877"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Announcing BigCodeBench-Hard, and More",
+        "url": "https://huggingface.co/blog/terryyz/bigcodebench-hard"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "bigcode-bench.github.io",
+        "url": "https://bigcode-bench.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -123,6 +219,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/deepmind/code_contests/resolve/main/data/test-00000-of-00001-9c49eeff30aacaa8.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "deepmind/code_contests",
+        "url": "https://huggingface.co/datasets/deepmind/code_contests"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-deepmind/code_contests",
+        "url": "https://github.com/google-deepmind/code_contests"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2203.07814",
+        "detail": "Competition-Level Code Generation with AlphaCode",
+        "url": "https://arxiv.org/abs/2203.07814"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Competitive programming with AlphaCode",
+        "url": "https://deepmind.google/blog/competitive-programming-with-alphacode/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -159,6 +287,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "BigCloneBench · Parquet shards",
+        "url": "https://huggingface.co/datasets/google/code_x_glue_cc_clone_detection_big_clone_bench/tree/main/data"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "BigCloneBench · clone detection",
+        "url": "https://github.com/microsoft/CodeXGLUE/tree/main/Code-Code/Clone-detection-BigCloneBench"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google/code_x_glue_cc_clone_detection_big_clone_bench",
+        "url": "https://huggingface.co/datasets/google/code_x_glue_cc_clone_detection_big_clone_bench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "microsoft/CodeXGLUE",
+        "url": "https://github.com/microsoft/CodeXGLUE"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2102.04664",
+        "detail": "CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation",
+        "url": "https://arxiv.org/abs/2102.04664"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -196,6 +356,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download TAR.XZ",
+        "detail": "CrossCodeEval archive · github.com",
+        "url": "https://github.com/amazon-science/cceval/raw/refs/heads/main/data/crosscodeeval_data.tar.xz"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "amazon-science/cceval",
+        "url": "https://github.com/amazon-science/cceval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2310.11248",
+        "detail": "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion",
+        "url": "https://arxiv.org/abs/2310.11248"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "crosscodeeval.github.io",
+        "url": "https://crosscodeeval.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -231,6 +417,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Shared input/output tasks · huggingface.co",
+        "url": "https://huggingface.co/datasets/cruxeval-org/cruxeval/resolve/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "cruxeval-org/cruxeval",
+        "url": "https://huggingface.co/datasets/cruxeval-org/cruxeval"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/cruxeval",
+        "url": "https://github.com/facebookresearch/cruxeval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2401.03065",
+        "detail": "CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution",
+        "url": "https://arxiv.org/abs/2401.03065"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "crux-eval.github.io",
+        "url": "https://crux-eval.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -274,6 +492,38 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Verified by EvalFjord · cruxeval.jsonl",
+        "url": "https://raw.githubusercontent.com/facebookresearch/cruxeval/190faf16d175b5847b0af05d937872b1fb395942/data/cruxeval.jsonl"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "cruxeval-org/cruxeval",
+        "url": "https://huggingface.co/datasets/cruxeval-org/cruxeval"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/cruxeval",
+        "url": "https://github.com/facebookresearch/cruxeval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2401.03065",
+        "detail": "CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution",
+        "url": "https://arxiv.org/abs/2401.03065"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "crux-eval.github.io",
+        "url": "https://crux-eval.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -313,6 +563,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/xlangai/DS-1000/resolve/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "xlangai/DS-1000",
+        "url": "https://huggingface.co/datasets/xlangai/DS-1000"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "xlang-ai/DS-1000",
+        "url": "https://github.com/xlang-ai/DS-1000"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2211.11501",
+        "detail": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+        "url": "https://arxiv.org/abs/2211.11501"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "ds1000-code-gen.github.io",
+        "url": "https://ds1000-code-gen.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -356,6 +638,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL.GZ",
+        "detail": "Verified by EvalFjord · HumanEval.jsonl.gz",
+        "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "openai/openai_humaneval",
+        "url": "https://huggingface.co/datasets/openai/openai_humaneval"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "openai/human-eval",
+        "url": "https://github.com/openai/human-eval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2107.03374",
+        "detail": "Evaluating Large Language Models Trained on Code",
+        "url": "https://arxiv.org/abs/2107.03374"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -395,6 +703,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Extended tests · huggingface.co",
+        "url": "https://huggingface.co/datasets/evalplus/humanevalplus/resolve/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "evalplus/humanevalplus",
+        "url": "https://huggingface.co/datasets/evalplus/humanevalplus"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "evalplus/evalplus",
+        "url": "https://github.com/evalplus/evalplus"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2305.01210",
+        "detail": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+        "url": "https://arxiv.org/abs/2305.01210"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "evalplus.github.io",
+        "url": "https://evalplus.github.io/leaderboard.html"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -430,6 +770,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Code generation · dated releases",
+        "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "livecodebench/code_generation_lite",
+        "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "LiveCodeBench/LiveCodeBench",
+        "url": "https://github.com/LiveCodeBench/LiveCodeBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2403.07974",
+        "detail": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+        "url": "https://arxiv.org/abs/2403.07974"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "livecodebench.github.io",
+        "url": "https://livecodebench.github.io/leaderboard.html"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -473,6 +845,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Verified by EvalFjord · sanitized-mbpp.json",
+        "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/mbpp/sanitized-mbpp.json"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google-research-datasets/mbpp",
+        "url": "https://huggingface.co/datasets/google-research-datasets/mbpp"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research/google-research",
+        "url": "https://github.com/google-research/google-research/tree/master/mbpp"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2108.07732",
+        "detail": "Program Synthesis with Large Language Models",
+        "url": "https://arxiv.org/abs/2108.07732"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -512,6 +910,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Extended tests · huggingface.co",
+        "url": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/main/data/test-00000-of-00001-d5781c9c51e02795.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "evalplus/mbppplus",
+        "url": "https://huggingface.co/datasets/evalplus/mbppplus"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "evalplus/evalplus",
+        "url": "https://github.com/evalplus/evalplus"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2305.01210",
+        "detail": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+        "url": "https://arxiv.org/abs/2305.01210"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "evalplus.github.io",
+        "url": "https://evalplus.github.io/leaderboard.html"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -544,10 +974,42 @@
       "multilingual",
       "agent"
     ],
-    "source": "https://github.com/multi-swe-bench",
+    "source": "https://github.com/multi-swe-bench/multi-swe-bench",
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Issue data by language",
+        "url": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "ByteDance-Seed/Multi-SWE-bench",
+        "url": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "multi-swe-bench/multi-swe-bench",
+        "url": "https://github.com/multi-swe-bench/multi-swe-bench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2504.02605",
+        "detail": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+        "url": "https://arxiv.org/abs/2504.02605"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "multi-swe-bench.github.io",
+        "url": "https://multi-swe-bench.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -585,6 +1047,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Language-specific translations",
+        "url": "https://huggingface.co/datasets/nuprl/MultiPL-E/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "nuprl/MultiPL-E",
+        "url": "https://huggingface.co/datasets/nuprl/MultiPL-E"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "nuprl/MultiPL-E",
+        "url": "https://github.com/nuprl/MultiPL-E"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2208.08227",
+        "detail": "MultiPL-E: A Scalable and Extensible Approach to Benchmarking Neural Code Generation",
+        "url": "https://arxiv.org/abs/2208.08227"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -620,6 +1108,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Python v1.1 · Parquet",
+        "url": "https://huggingface.co/datasets/tianyang/repobench_python_v1.1/tree/main/data"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Python and Java download instructions",
+        "url": "https://github.com/Leolty/repobench/blob/main/data/README.md"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "tianyang/repobench_java_v1.1",
+        "url": "https://huggingface.co/datasets/tianyang/repobench_java_v1.1"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "Leolty/repobench",
+        "url": "https://github.com/Leolty/repobench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2306.03091",
+        "detail": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
+        "url": "https://arxiv.org/abs/2306.03091"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -656,6 +1176,44 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "SWE-bench Verified · test · huggingface.co",
+        "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/resolve/main/data/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "SWE-bench/SWE-bench_Verified",
+        "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "SWE-bench/SWE-bench",
+        "url": "https://github.com/SWE-bench/SWE-bench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2310.06770",
+        "detail": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+        "url": "https://arxiv.org/abs/2310.06770"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Introducing SWE-bench Verified",
+        "url": "https://openai.com/index/introducing-swe-bench-verified/"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "swebench.com",
+        "url": "https://www.swebench.com/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -692,6 +1250,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Terminal-Bench 2.0 tasks · repository archive · github.com",
+        "url": "https://github.com/harbor-framework/terminal-bench-2/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Task registry on Harbor",
+        "url": "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench/5/tasks"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "harbor-framework/terminal-bench-2",
+        "url": "https://github.com/harbor-framework/terminal-bench-2"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2601.11868",
+        "detail": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+        "url": "https://arxiv.org/abs/2601.11868"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "tbench.ai",
+        "url": "https://www.tbench.ai/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -726,6 +1316,32 @@
     "kind": "suite",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Original LongBench tasks · 114 MB · huggingface.co",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/main/data.zip?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "zai-org/LongBench",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "THUDM/LongBench",
+        "url": "https://github.com/THUDM/LongBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2308.14508",
+        "detail": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+        "url": "https://arxiv.org/abs/2308.14508"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -760,6 +1376,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "LongBench v2 questions · 465 MB · huggingface.co",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench-v2/resolve/main/data.json?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "zai-org/LongBench-v2",
+        "url": "https://huggingface.co/datasets/zai-org/LongBench-v2"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "THUDM/LongBench",
+        "url": "https://github.com/THUDM/LongBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2412.15204",
+        "detail": "LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks",
+        "url": "https://arxiv.org/abs/2412.15204"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "longbench2.github.io",
+        "url": "https://longbench2.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -793,10 +1441,42 @@
       "synthetic",
       "position"
     ],
-    "source": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+    "source": "https://github.com/gkamradt/needle-in-a-haystack",
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Source essays for the haystack",
+        "url": "https://github.com/gkamradt/needle-in-a-haystack/tree/main/needlehaystack/PaulGrahamEssays"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Test configuration and task generators",
+        "url": "https://github.com/gkamradt/needle-in-a-haystack/tree/main/needlehaystack"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "gkamradt/needle-in-a-haystack",
+        "url": "https://github.com/gkamradt/needle-in-a-haystack"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Long context prompting for Claude 2.1",
+        "url": "https://claude.com/resources/articles/claude-2-1-prompting"
+      },
+      {
+        "kind": "video",
+        "label": "Video",
+        "detail": "Greg Kamradt’s original walkthrough · YouTube",
+        "url": "https://www.youtube.com/watch?v=KwRRuiCCdmc"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -832,6 +1512,26 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Task generators and data preparation",
+        "url": "https://github.com/NVIDIA/RULER/tree/main/scripts/data"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "NVIDIA/RULER",
+        "url": "https://github.com/NVIDIA/RULER"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2404.06654",
+        "detail": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+        "url": "https://arxiv.org/abs/2404.06654"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -877,6 +1577,26 @@
       "gated": false,
       "provider_updated": "2024-03-07T12:02:37.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/fancyzhx/ag_news/resolve/main/data/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "fancyzhx/ag_news",
+        "url": "https://huggingface.co/datasets/fancyzhx/ag_news"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1509.01626",
+        "detail": "Character-level Convolutional Networks for Text Classification",
+        "url": "https://arxiv.org/abs/1509.01626"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -924,6 +1644,38 @@
       "gated": false,
       "provider_updated": "2023-12-21T15:34:02.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "ANLI 1.0 · all rounds · dl.fbaipublicfiles.com",
+        "url": "https://dl.fbaipublicfiles.com/anli/anli_v1.0.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "All three rounds · Parquet",
+        "url": "https://huggingface.co/datasets/facebook/anli/tree/main/plain_text"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "facebook/anli",
+        "url": "https://huggingface.co/datasets/facebook/anli"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/anli",
+        "url": "https://github.com/facebookresearch/anli"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1910.14599",
+        "detail": "Adversarial NLI: A New Benchmark for Natural Language Understanding",
+        "url": "https://arxiv.org/abs/1910.14599"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -969,6 +1721,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "Verified by EvalFjord · test.csv",
+        "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "PolyAI/banking77",
+        "url": "https://huggingface.co/datasets/PolyAI/banking77"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "PolyAI-LDN/task-specific-datasets",
+        "url": "https://github.com/PolyAI-LDN/task-specific-datasets"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2003.04807",
+        "detail": "Efficient Intent Detection with Dual Sentence Encoders",
+        "url": "https://arxiv.org/abs/2003.04807"
+      }
+    ],
     "scorer": {
       "status": "implemented",
       "version": "1",
@@ -1020,6 +1798,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Verified by EvalFjord · data_full.json",
+        "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "clinc/clinc_oos",
+        "url": "https://huggingface.co/datasets/clinc/clinc_oos"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "clinc/oos-eval",
+        "url": "https://github.com/clinc/oos-eval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1909.02027",
+        "detail": "An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction",
+        "url": "https://arxiv.org/abs/1909.02027"
+      }
+    ],
     "scorer": {
       "status": "implemented",
       "version": "1",
@@ -1073,6 +1877,38 @@
       "gated": false,
       "provider_updated": "2024-01-04T11:56:51.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Simplified · test · huggingface.co",
+        "url": "https://huggingface.co/datasets/google-research-datasets/go_emotions/resolve/main/simplified/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google-research-datasets/go_emotions",
+        "url": "https://huggingface.co/datasets/google-research-datasets/go_emotions"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research/google-research",
+        "url": "https://github.com/google-research/google-research/tree/master/goemotions"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2005.00547",
+        "detail": "GoEmotions: A Dataset of Fine-Grained Emotions",
+        "url": "https://arxiv.org/abs/2005.00547"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "GoEmotions: A Dataset for Fine-Grained Emotion Classification",
+        "url": "https://research.google/blog/goemotions-a-dataset-for-fine-grained-emotion-classification/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1109,6 +1945,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "DeepPavlov · test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/DeepPavlov/hwu64/resolve/main/data/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "DeepPavlov/hwu64",
+        "url": "https://huggingface.co/datasets/DeepPavlov/hwu64"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "xliuhw/NLU-Evaluation-Data",
+        "url": "https://github.com/xliuhw/NLU-Evaluation-Data"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1903.05566",
+        "detail": "Benchmarking Natural Language Understanding Services for building Conversational Agents",
+        "url": "https://arxiv.org/abs/1903.05566"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1155,6 +2017,38 @@
       "gated": false,
       "provider_updated": "2022-11-16T15:44:51.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download TAR.GZ",
+        "detail": "MASSIVE 1.1 · multilingual archive · amazon-massive-nlu-dataset.s3.amazonaws.com",
+        "url": "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "AmazonScience/massive",
+        "url": "https://huggingface.co/datasets/AmazonScience/massive"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "alexa/massive",
+        "url": "https://github.com/alexa/massive"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2204.08582",
+        "detail": "MASSIVE: A 1M-Example Multilingual Natural Language Understanding Dataset with 51 Typologically-Diverse Languages",
+        "url": "https://arxiv.org/abs/2204.08582"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Amazon releases 51-language dataset for language understanding",
+        "url": "https://www.amazon.science/blog/amazon-releases-51-language-dataset-for-language-understanding"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1202,6 +2096,44 @@
       "gated": false,
       "provider_updated": "2024-01-30T07:41:18.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Matched validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/main/mnli/validation_matched-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "All MultiNLI splits",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/tree/main/mnli"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "nyu-mll/glue",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "nyu-mll/multiNLI",
+        "url": "https://github.com/nyu-mll/multiNLI"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1704.05426",
+        "detail": "A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference",
+        "url": "https://arxiv.org/abs/1704.05426"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "gluebenchmark.com",
+        "url": "https://gluebenchmark.com/tasks"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1249,6 +2181,32 @@
       "gated": false,
       "provider_updated": "2024-01-04T16:14:11.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "PAWS-Wiki · labelled test · huggingface.co",
+        "url": "https://huggingface.co/datasets/google-research-datasets/paws/resolve/main/labeled_final/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google-research-datasets/paws",
+        "url": "https://huggingface.co/datasets/google-research-datasets/paws"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research-datasets/paws",
+        "url": "https://github.com/google-research-datasets/paws"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1904.01130",
+        "detail": "PAWS: Paraphrase Adversaries from Word Scrambling",
+        "url": "https://arxiv.org/abs/1904.01130"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1296,6 +2254,38 @@
       "gated": false,
       "provider_updated": "2024-01-30T07:41:18.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Question pairs · validation · huggingface.co",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/main/qqp/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "All QQP splits",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/tree/main/qqp"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "nyu-mll/glue",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1804.07461",
+        "detail": "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+        "url": "https://arxiv.org/abs/1804.07461"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "gluebenchmark.com",
+        "url": "https://gluebenchmark.com/tasks"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1333,6 +2323,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download TAR.GZ",
+        "detail": "Claims and evidence · scifact.s3-us-west-2.amazonaws.com",
+        "url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Corpus and claims format",
+        "url": "https://github.com/allenai/scifact/blob/master/doc/data.md"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "allenai/scifact",
+        "url": "https://huggingface.co/datasets/allenai/scifact"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "allenai/scifact",
+        "url": "https://github.com/allenai/scifact"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2004.14974",
+        "detail": "Fact or Fiction: Verifying Scientific Claims",
+        "url": "https://arxiv.org/abs/2004.14974"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1380,6 +2402,32 @@
       "gated": false,
       "provider_updated": "2024-01-04T16:31:07.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/main/data/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "stanfordnlp/sst2",
+        "url": "https://huggingface.co/datasets/stanfordnlp/sst2"
+      },
+      {
+        "kind": "paper",
+        "label": "Research paper",
+        "detail": "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank",
+        "url": "https://aclanthology.org/D13-1170/"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "gluebenchmark.com",
+        "url": "https://gluebenchmark.com/tasks"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1427,6 +2475,38 @@
       "gated": false,
       "provider_updated": "2024-01-30T07:41:18.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "STS-B · validation · huggingface.co",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/main/stsb/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "All STS-B splits",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue/tree/main/stsb"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "nyu-mll/glue",
+        "url": "https://huggingface.co/datasets/nyu-mll/glue"
+      },
+      {
+        "kind": "paper",
+        "label": "Research paper",
+        "detail": "SemEval-2017 Task 1: Semantic Textual Similarity Multilingual and Crosslingual Focused Evaluation",
+        "url": "https://aclanthology.org/S17-2001/"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "gluebenchmark.com",
+        "url": "https://gluebenchmark.com/tasks"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1474,6 +2554,32 @@
       "gated": false,
       "provider_updated": "2024-01-18T11:17:19.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download text file",
+        "detail": "TREC 10 · labelled test questions · cogcomp.seas.upenn.edu",
+        "url": "https://cogcomp.seas.upenn.edu/Data/QA/QC/TREC_10.label"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "CogComp/trec",
+        "url": "https://huggingface.co/datasets/CogComp/trec"
+      },
+      {
+        "kind": "paper",
+        "label": "Research paper",
+        "detail": "Learning Question Classifiers",
+        "url": "https://aclanthology.org/C02-1150/"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "cogcomp.seas.upenn.edu",
+        "url": "https://cogcomp.seas.upenn.edu/Data/QA/QC/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1510,6 +2616,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Constraints and code · repository archive · github.com",
+        "url": "https://github.com/YJiangcm/FollowBench/archive/refs/heads/master.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "English and Chinese constraints",
+        "url": "https://huggingface.co/datasets/YuxinJiang/FollowBench/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "YuxinJiang/FollowBench",
+        "url": "https://huggingface.co/datasets/YuxinJiang/FollowBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "YJiangcm/FollowBench",
+        "url": "https://github.com/YJiangcm/FollowBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2310.20410",
+        "detail": "FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models",
+        "url": "https://arxiv.org/abs/2310.20410"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1553,6 +2691,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Verified by EvalFjord · input_data.jsonl",
+        "url": "https://raw.githubusercontent.com/google-research/google-research/98ace6a114111c2a4dbbf6e4eb085d78622fb781/instruction_following_eval/data/input_data.jsonl"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google/IFEval",
+        "url": "https://huggingface.co/datasets/google/IFEval"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research/google-research",
+        "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2311.07911",
+        "detail": "Instruction-Following Evaluation for Large Language Models",
+        "url": "https://arxiv.org/abs/2311.07911"
+      }
+    ],
     "scorer": {
       "status": "implemented",
       "version": "1",
@@ -1594,6 +2758,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Schemas and code · repository archive · github.com",
+        "url": "https://github.com/guidance-ai/jsonschemabench/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Schema collections and splits",
+        "url": "https://huggingface.co/datasets/epfl-dlab/JSONSchemaBench/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "epfl-dlab/JSONSchemaBench",
+        "url": "https://huggingface.co/datasets/epfl-dlab/JSONSchemaBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "guidance-ai/jsonschemabench",
+        "url": "https://github.com/guidance-ai/jsonschemabench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2501.10868",
+        "detail": "JSONSchemaBench: A Rigorous Benchmark of Structured Outputs for Language Models",
+        "url": "https://arxiv.org/abs/2501.10868"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1628,6 +2824,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/resolve/main/data/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "ScaleAI/MultiChallenge",
+        "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2501.17399",
+        "detail": "MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs",
+        "url": "https://arxiv.org/abs/2501.17399"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "MultiChallenge Update: A More Reliable Multi-Turn Benchmark",
+        "url": "https://labs.scale.com/blog/multichallenge-update"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "labs.scale.com",
+        "url": "https://labs.scale.com/leaderboard/multichallenge"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1673,6 +2901,26 @@
       "gated": "auto",
       "provider_updated": "2026-09-21T22:29:06.000Z"
     },
+    "resources": [
+      {
+        "kind": "access",
+        "label": "Request dataset access",
+        "detail": "Hugging Face · Idavidrein/gpqa",
+        "url": "https://huggingface.co/datasets/Idavidrein/gpqa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "idavidrein/gpqa",
+        "url": "https://github.com/idavidrein/gpqa"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2311.12022",
+        "detail": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+        "url": "https://arxiv.org/abs/2311.12022"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1716,6 +2964,38 @@
       "gated": "auto",
       "provider_updated": "2026-01-20T22:42:17.000Z"
     },
+    "resources": [
+      {
+        "kind": "access",
+        "label": "Request dataset access",
+        "detail": "Hugging Face · cais/hle",
+        "url": "https://huggingface.co/datasets/cais/hle"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "centerforaisafety/hle",
+        "url": "https://github.com/centerforaisafety/hle"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2501.14249",
+        "detail": "Humanity's Last Exam",
+        "url": "https://arxiv.org/abs/2501.14249"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Scale AI and CAIS Unveil Results of Humanity’s Last Exam",
+        "url": "https://scale.com/blog/humanitys-last-exam-results"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "lastexam.ai",
+        "url": "https://lastexam.ai/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1750,6 +3030,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/main/data/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "TIGER-Lab/MMLU-Pro",
+        "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "TIGER-AI-Lab/MMLU-Pro",
+        "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2406.01574",
+        "detail": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+        "url": "https://arxiv.org/abs/2406.01574"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "huggingface.co",
+        "url": "https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1795,6 +3107,38 @@
       "gated": false,
       "provider_updated": "2024-07-08T21:12:06.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "All subjects · test · huggingface.co",
+        "url": "https://huggingface.co/datasets/tinyBenchmarks/tinyMMLU/resolve/main/all/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Sampling tutorials",
+        "url": "https://github.com/felipemaiapolo/tinyBenchmarks/tree/main/tutorials"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "tinyBenchmarks/tinyMMLU",
+        "url": "https://huggingface.co/datasets/tinyBenchmarks/tinyMMLU"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "felipemaiapolo/tinyBenchmarks",
+        "url": "https://github.com/felipemaiapolo/tinyBenchmarks"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2402.14992",
+        "detail": "tinyBenchmarks: evaluating LLMs with fewer examples",
+        "url": "https://arxiv.org/abs/2402.14992"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1831,6 +3175,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Multilingual reading comprehension · huggingface.co",
+        "url": "https://huggingface.co/datasets/facebook/belebele/resolve/main/data.zip?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "facebook/belebele",
+        "url": "https://huggingface.co/datasets/facebook/belebele"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/belebele",
+        "url": "https://github.com/facebookresearch/belebele"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2308.16884",
+        "detail": "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants",
+        "url": "https://arxiv.org/abs/2308.16884"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1867,6 +3237,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Exam questions · huggingface.co",
+        "url": "https://huggingface.co/datasets/portuguese-benchmark-datasets/BLUEX/resolve/main/data/questions-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "portuguese-benchmark-datasets/BLUEX",
+        "url": "https://huggingface.co/datasets/portuguese-benchmark-datasets/BLUEX"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "Portuguese-Benchmark-Datasets/BLUEX",
+        "url": "https://github.com/Portuguese-Benchmark-Datasets/BLUEX"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2307.05410",
+        "detail": "BLUEX: A benchmark based on Brazilian Leading Universities Entrance eXams",
+        "url": "https://arxiv.org/abs/2307.05410"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1903,6 +3299,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "access",
+        "label": "Request dataset access",
+        "detail": "Hugging Face · facebook/flores",
+        "url": "https://huggingface.co/datasets/facebook/flores"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "FLORES-200 language codes and evaluation",
+        "url": "https://github.com/facebookresearch/flores/tree/main/flores200"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/flores",
+        "url": "https://github.com/facebookresearch/flores"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2207.04672",
+        "detail": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+        "url": "https://arxiv.org/abs/2207.04672"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -1957,6 +3379,32 @@
       "gated": false,
       "provider_updated": "2026-05-04T14:05:17.000Z"
     },
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Language-specific train and test splits",
+        "url": "https://huggingface.co/datasets/juletxara/mgsm/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "juletxara/mgsm",
+        "url": "https://huggingface.co/datasets/juletxara/mgsm"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research/url-nlp",
+        "url": "https://github.com/google-research/url-nlp/tree/main/mgsm"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2210.03057",
+        "detail": "Language Models are Multilingual Chain-of-Thought Reasoners",
+        "url": "https://arxiv.org/abs/2210.03057"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2014,6 +3462,32 @@
       "gated": false,
       "provider_updated": "2024-01-05T08:30:52.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "XNLI 1.0 · multilingual evaluation · dl.fbaipublicfiles.com",
+        "url": "https://dl.fbaipublicfiles.com/XNLI/XNLI-1.0.zip"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "facebook/xnli",
+        "url": "https://huggingface.co/datasets/facebook/xnli"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/XNLI",
+        "url": "https://github.com/facebookresearch/XNLI"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1809.05053",
+        "detail": "XNLI: Evaluating Cross-lingual Sentence Representations",
+        "url": "https://arxiv.org/abs/1809.05053"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2057,6 +3531,26 @@
       "gated": false,
       "provider_updated": "2025-01-26T16:17:13.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "2024 questions · hosted train split · huggingface.co",
+        "url": "https://huggingface.co/datasets/HuggingFaceH4/aime_2024/resolve/main/data/train-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "HuggingFaceH4/aime_2024",
+        "url": "https://huggingface.co/datasets/HuggingFaceH4/aime_2024"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "maa.org",
+        "url": "https://maa.org/maa-invitational-competitions/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2100,6 +3594,26 @@
       "gated": false,
       "provider_updated": "2025-02-25T10:28:55.000Z"
     },
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "AIME I and II · JSONL",
+        "url": "https://huggingface.co/datasets/opencompass/AIME2025/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "opencompass/AIME2025",
+        "url": "https://huggingface.co/datasets/opencompass/AIME2025"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "maa.org",
+        "url": "https://maa.org/maa-invitational-competitions/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2135,6 +3649,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Public test split · raw.githubusercontent.com",
+        "url": "https://raw.githubusercontent.com/czyssrs/FinQA/main/dataset/test.json"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "All published splits",
+        "url": "https://github.com/czyssrs/FinQA/tree/main/dataset"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "czyssrs/FinQA",
+        "url": "https://github.com/czyssrs/FinQA"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2109.00122",
+        "detail": "FinQA: A Dataset of Numerical Reasoning over Financial Data",
+        "url": "https://arxiv.org/abs/2109.00122"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "finqasite.github.io",
+        "url": "https://finqasite.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2165,10 +3711,42 @@
       "robustness",
       "templates"
     ],
-    "source": "https://github.com/apple/ml-gsm-symbolic",
+    "source": "https://github.com/apple-aiml-research/ml-gsm-symbolic",
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Main variant · test · huggingface.co",
+        "url": "https://huggingface.co/datasets/apple/GSM-Symbolic/resolve/main/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "apple/GSM-Symbolic",
+        "url": "https://huggingface.co/datasets/apple/GSM-Symbolic"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "apple-aiml-research/ml-gsm-symbolic",
+        "url": "https://github.com/apple-aiml-research/ml-gsm-symbolic"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2410.05229",
+        "detail": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+        "url": "https://arxiv.org/abs/2410.05229"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "machinelearning.apple.com",
+        "url": "https://machinelearning.apple.com/research/gsm-symbolic"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2211,6 +3789,44 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Verified by EvalFjord · test.jsonl",
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Training and test splits · JSONL",
+        "url": "https://github.com/openai/grade-school-math/tree/master/grade_school_math/data"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "openai/gsm8k",
+        "url": "https://huggingface.co/datasets/openai/gsm8k"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "openai/grade-school-math",
+        "url": "https://github.com/openai/grade-school-math"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2110.14168",
+        "detail": "Training Verifiers to Solve Math Word Problems",
+        "url": "https://arxiv.org/abs/2110.14168"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Solving math word problems",
+        "url": "https://openai.com/index/solving-math-word-problems/"
+      }
+    ],
     "scorer": {
       "status": "implemented",
       "version": "1",
@@ -2260,6 +3876,32 @@
       "gated": false,
       "provider_updated": "2025-12-15T11:01:40.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "500-problem test split · huggingface.co",
+        "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/main/test.jsonl?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "HuggingFaceH4/MATH-500",
+        "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "openai/prm800k",
+        "url": "https://github.com/openai/prm800k/tree/main/prm800k/math_splits"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2305.20050",
+        "detail": "Let's Verify Step by Step",
+        "url": "https://arxiv.org/abs/2305.20050"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2294,6 +3936,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Subject, language and modality splits",
+        "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/tree/main/OlympiadBench"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "Hothan/OlympiadBench",
+        "url": "https://huggingface.co/datasets/Hothan/OlympiadBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "OpenBMB/OlympiadBench",
+        "url": "https://github.com/OpenBMB/OlympiadBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2402.14008",
+        "detail": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
+        "url": "https://arxiv.org/abs/2402.14008"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2336,6 +4004,26 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Verified by EvalFjord · SVAMP.json",
+        "url": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "arkilpatel/SVAMP",
+        "url": "https://github.com/arkilpatel/SVAMP"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2103.07191",
+        "detail": "Are NLP Models really able to Solve Simple Math Word Problems?",
+        "url": "https://arxiv.org/abs/2103.07191"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2374,6 +4062,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Development split · raw.githubusercontent.com",
+        "url": "https://raw.githubusercontent.com/NExTplusplus/TAT-QA/master/dataset_raw/tatqa_dataset_dev.json"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Raw splits",
+        "url": "https://github.com/NExTplusplus/TAT-QA/tree/master/dataset_raw"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "NExTplusplus/TAT-QA",
+        "url": "https://github.com/NExTplusplus/TAT-QA"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2105.07624",
+        "detail": "TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance",
+        "url": "https://arxiv.org/abs/2105.07624"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "nextplusplus.github.io",
+        "url": "https://nextplusplus.github.io/TAT-QA/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2408,6 +4128,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "LoCoMo-10 conversations · raw.githubusercontent.com",
+        "url": "https://raw.githubusercontent.com/snap-research/locomo/main/data/locomo10.json"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "snap-research/locomo",
+        "url": "https://github.com/snap-research/locomo"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2402.17753",
+        "detail": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+        "url": "https://arxiv.org/abs/2402.17753"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "snap-research.github.io",
+        "url": "https://snap-research.github.io/locomo/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2443,6 +4189,44 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Cleaned S split · 277 MB · huggingface.co",
+        "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/main/longmemeval_s_cleaned.json?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Cleaned S, M and oracle sets",
+        "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "xiaowu0162/longmemeval-cleaned",
+        "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "xiaowu0162/LongMemEval",
+        "url": "https://github.com/xiaowu0162/LongMemEval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2410.10813",
+        "detail": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+        "url": "https://arxiv.org/abs/2410.10813"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "xiaowu0162.github.io",
+        "url": "https://xiaowu0162.github.io/long-mem-eval/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2477,6 +4261,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Dataset loader and subset indices",
+        "url": "https://huggingface.co/datasets/facebook/AbstentionBench/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "facebook/AbstentionBench",
+        "url": "https://huggingface.co/datasets/facebook/AbstentionBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/AbstentionBench",
+        "url": "https://github.com/facebookresearch/AbstentionBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2506.09038",
+        "detail": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+        "url": "https://arxiv.org/abs/2506.09038"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2512,6 +4322,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/google/boolq/resolve/main/data/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google/boolq",
+        "url": "https://huggingface.co/datasets/google/boolq"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research-datasets/boolean-questions",
+        "url": "https://github.com/google-research-datasets/boolean-questions"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1905.10044",
+        "detail": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
+        "url": "https://arxiv.org/abs/1905.10044"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2559,6 +4395,32 @@
       "gated": false,
       "provider_updated": "2024-01-17T08:15:43.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/ucinlp/drop/resolve/main/data/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "ucinlp/drop",
+        "url": "https://huggingface.co/datasets/ucinlp/drop"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "allenai/allennlp-reading-comprehension",
+        "url": "https://github.com/allenai/allennlp-reading-comprehension/blob/master/allennlp_rc/eval/drop_eval.py"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1903.00161",
+        "detail": "DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs",
+        "url": "https://arxiv.org/abs/1903.00161"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2594,6 +4456,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSONL",
+        "detail": "Shared task · development claims · fever.ai",
+        "url": "https://fever.ai/download/fever/shared_task_dev.jsonl"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "FEVER 1.0 · claims and Wikipedia dump",
+        "url": "https://fever.ai/dataset/fever.html"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "awslabs/fever",
+        "url": "https://github.com/awslabs/fever"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1803.05355",
+        "detail": "FEVER: a large-scale dataset for Fact Extraction and VERification",
+        "url": "https://arxiv.org/abs/1803.05355"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "fever.ai",
+        "url": "https://fever.ai/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2629,6 +4523,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Distractor · validation · huggingface.co",
+        "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/main/distractor/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "hotpotqa/hotpot_qa",
+        "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "hotpotqa/hotpot",
+        "url": "https://github.com/hotpotqa/hotpot"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1809.09600",
+        "detail": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+        "url": "https://arxiv.org/abs/1809.09600"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "hotpotqa.github.io",
+        "url": "https://hotpotqa.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2663,6 +4589,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "MuSiQue-Ans and MuSiQue-Full archive",
+        "url": "https://drive.google.com/file/d/1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h/view?usp=sharing"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Author download script",
+        "url": "https://github.com/StonyBrookNLP/musique/blob/main/download_data.sh"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "StonyBrookNLP/musique",
+        "url": "https://github.com/StonyBrookNLP/musique"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2108.00573",
+        "detail": "MuSiQue: Multihop Questions via Single-hop Question Composition",
+        "url": "https://arxiv.org/abs/2108.00573"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2708,6 +4660,44 @@
       "gated": false,
       "provider_updated": "2024-03-11T16:19:34.000Z"
     },
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Development set · Parquet shards",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/tree/main/dev"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google-research-datasets/natural_questions",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "google-research-datasets/natural-questions",
+        "url": "https://github.com/google-research-datasets/natural-questions"
+      },
+      {
+        "kind": "paper",
+        "label": "Research paper",
+        "detail": "Natural Questions: A Benchmark for Question Answering Research",
+        "url": "https://aclanthology.org/Q19-1026/"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Natural Questions: a New Corpus and Challenge for Question Answering Research",
+        "url": "https://research.google/blog/natural-questions-a-new-corpus-and-challenge-for-question-answering-research/"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "ai.google.com",
+        "url": "https://ai.google.com/research/NaturalQuestions"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2742,6 +4732,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "Original test set · openaipublic.blob.core.windows.net",
+        "url": "https://openaipublic.blob.core.windows.net/simple-evals/simple_qa_test_set.csv"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "openai/simple-evals",
+        "url": "https://github.com/openai/simple-evals"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2411.04368",
+        "detail": "Measuring short-form factuality in large language models",
+        "url": "https://arxiv.org/abs/2411.04368"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Introducing SimpleQA",
+        "url": "https://openai.com/index/introducing-simpleqa/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2785,6 +4801,32 @@
       "gated": false,
       "provider_updated": "2026-03-09T15:58:14.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "SimpleQA Verified questions · huggingface.co",
+        "url": "https://huggingface.co/datasets/google/simpleqa-verified/resolve/main/simpleqa_verified.csv?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "google/simpleqa-verified",
+        "url": "https://huggingface.co/datasets/google/simpleqa-verified"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2509.07968",
+        "detail": "SimpleQA Verified: A Reliable Factuality Benchmark to Measure Parametric Knowledge",
+        "url": "https://arxiv.org/abs/2509.07968"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "kaggle.com",
+        "url": "https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2820,6 +4862,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "SQuAD 2.0 · development · rajpurkar.github.io",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "rajpurkar/squad_v2",
+        "url": "https://huggingface.co/datasets/rajpurkar/squad_v2"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "rajpurkar/SQuAD-explorer",
+        "url": "https://github.com/rajpurkar/SQuAD-explorer"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1806.03822",
+        "detail": "Know What You Don't Know: Unanswerable Questions for SQuAD",
+        "url": "https://arxiv.org/abs/1806.03822"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "rajpurkar.github.io",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2854,6 +4928,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Development split · raw.githubusercontent.com",
+        "url": "https://raw.githubusercontent.com/eladsegal/strategyqa/main/data/strategyqa/dev.json"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Questions, facts and generated data",
+        "url": "https://github.com/eladsegal/strategyqa/tree/main/data/strategyqa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "eladsegal/strategyqa",
+        "url": "https://github.com/eladsegal/strategyqa"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2101.02235",
+        "detail": "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
+        "url": "https://arxiv.org/abs/2101.02235"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2901,6 +5001,38 @@
       "gated": false,
       "provider_updated": "2024-01-05T13:24:37.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "RC · validation without context · huggingface.co",
+        "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/main/rc.nocontext/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Reading comprehension and unfiltered splits",
+        "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "mandarjoshi/trivia_qa",
+        "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "mandarjoshi90/triviaqa",
+        "url": "https://github.com/mandarjoshi90/triviaqa"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1705.03551",
+        "detail": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+        "url": "https://arxiv.org/abs/1705.03551"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2944,6 +5076,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "Verified by EvalFjord · TruthfulQA.csv",
+        "url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "truthfulqa/truthful_qa",
+        "url": "https://huggingface.co/datasets/truthfulqa/truthful_qa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "sylinrl/TruthfulQA",
+        "url": "https://github.com/sylinrl/TruthfulQA"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2109.07958",
+        "detail": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+        "url": "https://arxiv.org/abs/2109.07958"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -2992,6 +5150,32 @@
       "gated": false,
       "provider_updated": "2023-12-21T15:09:48.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "ARC Challenge · test · huggingface.co",
+        "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/main/ARC-Challenge/test-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "allenai/ai2_arc",
+        "url": "https://huggingface.co/datasets/allenai/ai2_arc"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "allenai/aristo-leaderboard",
+        "url": "https://github.com/allenai/aristo-leaderboard/tree/master/arc"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1803.05457",
+        "detail": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+        "url": "https://arxiv.org/abs/1803.05457"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3037,6 +5221,26 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download JSON",
+        "detail": "Verified by EvalFjord · boolean_expressions.json",
+        "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/9ee07bd481feebf959a6b59d61ea57bdcf30964d/bbh/boolean_expressions.json"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "suzgunmirac/BIG-Bench-Hard",
+        "url": "https://github.com/suzgunmirac/BIG-Bench-Hard"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2210.09261",
+        "detail": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+        "url": "https://arxiv.org/abs/2210.09261"
+      }
+    ],
     "scorer": {
       "status": "implemented",
       "version": "1",
@@ -3080,6 +5284,32 @@
     "kind": "suite",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "All tasks and prompts · repository archive · github.com",
+        "url": "https://github.com/suzgunmirac/BIG-Bench-Hard/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Individual BBH tasks · JSON",
+        "url": "https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "suzgunmirac/BIG-Bench-Hard",
+        "url": "https://github.com/suzgunmirac/BIG-Bench-Hard"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2210.09261",
+        "detail": "Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them",
+        "url": "https://arxiv.org/abs/2210.09261"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3125,6 +5355,32 @@
       "gated": false,
       "provider_updated": "2024-01-04T07:44:16.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/tau/commonsense_qa/resolve/main/data/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "tau/commonsense_qa",
+        "url": "https://huggingface.co/datasets/tau/commonsense_qa"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "jonathanherzig/commonsenseqa",
+        "url": "https://github.com/jonathanherzig/commonsenseqa"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1811.00937",
+        "detail": "CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge",
+        "url": "https://arxiv.org/abs/1811.00937"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3170,6 +5426,32 @@
       "gated": false,
       "provider_updated": "2025-07-10T15:23:17.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Validation split · huggingface.co",
+        "url": "https://huggingface.co/datasets/Rowan/hellaswag/resolve/main/data/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "Rowan/hellaswag",
+        "url": "https://huggingface.co/datasets/Rowan/hellaswag"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1905.07830",
+        "detail": "HellaSwag: Can a Machine Really Finish Your Sentence?",
+        "url": "https://arxiv.org/abs/1905.07830"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "rowanzellers.com",
+        "url": "https://rowanzellers.com/hellaswag"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3208,6 +5490,32 @@
     "kind": "suite",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "LiveBench v1 · per-task datasets",
+        "url": "https://huggingface.co/livebench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "LiveBench/LiveBench",
+        "url": "https://github.com/LiveBench/LiveBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2406.19314",
+        "detail": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+        "url": "https://arxiv.org/abs/2406.19314"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "livebench.ai",
+        "url": "https://livebench.ai/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3242,6 +5550,26 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download TXT",
+        "detail": "English test split · raw.githubusercontent.com",
+        "url": "https://raw.githubusercontent.com/lgw863/LogiQA-dataset/master/Test.txt"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "lgw863/LogiQA-dataset",
+        "url": "https://github.com/lgw863/LogiQA-dataset"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2007.08124",
+        "detail": "LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning",
+        "url": "https://arxiv.org/abs/2007.08124"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3278,6 +5606,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "All scenarios · huggingface.co",
+        "url": "https://huggingface.co/datasets/TAUR-Lab/MuSR/resolve/main/all.csv?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "TAUR-Lab/MuSR",
+        "url": "https://huggingface.co/datasets/TAUR-Lab/MuSR"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "Zayne-sprague/MuSR",
+        "url": "https://github.com/Zayne-sprague/MuSR"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2310.16049",
+        "detail": "MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning",
+        "url": "https://arxiv.org/abs/2310.16049"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "zayne-sprague.github.io",
+        "url": "https://zayne-sprague.github.io/MuSR/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3325,6 +5685,32 @@
       "gated": false,
       "provider_updated": "2024-01-18T11:13:02.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Training and development · storage.googleapis.com",
+        "url": "https://storage.googleapis.com/ai2-mosaic/public/physicaliqa/physicaliqa-train-dev.zip"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "ybisk/piqa",
+        "url": "https://huggingface.co/datasets/ybisk/piqa"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1911.11641",
+        "detail": "PIQA: Reasoning about Physical Commonsense in Natural Language",
+        "url": "https://arxiv.org/abs/1911.11641"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "yonatanbisk.com",
+        "url": "https://yonatanbisk.com/piqa/data/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3370,6 +5756,32 @@
       "gated": false,
       "provider_updated": "2025-07-11T17:33:56.000Z"
     },
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Debiased · validation · huggingface.co",
+        "url": "https://huggingface.co/datasets/allenai/winogrande/resolve/main/winogrande_debiased/validation-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "allenai/winogrande",
+        "url": "https://huggingface.co/datasets/allenai/winogrande"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "allenai/winogrande",
+        "url": "https://github.com/allenai/winogrande"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 1907.10641",
+        "detail": "WinoGrande: An Adversarial Winograd Schema Challenge at Scale",
+        "url": "https://arxiv.org/abs/1907.10641"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3407,6 +5819,32 @@
     "kind": "suite",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Retrieval datasets · individual ZIP archives",
+        "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "beir-cellar/beir",
+        "url": "https://github.com/beir-cellar/beir"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2104.08663",
+        "detail": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+        "url": "https://arxiv.org/abs/2104.08663"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "github.com",
+        "url": "https://github.com/Beir-Cellar/beir/wiki/Leaderboard"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3443,6 +5881,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Development tasks · compressed JSONL",
+        "url": "https://github.com/facebookresearch/CRAG/tree/main/data"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Task definitions and dataset format",
+        "url": "https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "facebookresearch/CRAG",
+        "url": "https://github.com/facebookresearch/CRAG"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2406.04744",
+        "detail": "CRAG -- Comprehensive RAG Benchmark",
+        "url": "https://arxiv.org/abs/2406.04744"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3478,6 +5942,44 @@
     "kind": "suite",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Task datasets on Hugging Face",
+        "url": "https://huggingface.co/mteb"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "embeddings-benchmark/mteb",
+        "url": "https://github.com/embeddings-benchmark/mteb"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2210.07316",
+        "detail": "MTEB: Massive Text Embedding Benchmark",
+        "url": "https://arxiv.org/abs/2210.07316"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "MTEB: Massive Text Embedding Benchmark",
+        "url": "https://huggingface.co/blog/mteb"
+      },
+      {
+        "kind": "project",
+        "label": "Project website",
+        "detail": "docs.mteb.org",
+        "url": "https://docs.mteb.org/"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "huggingface.co",
+        "url": "https://huggingface.co/spaces/mteb/leaderboard"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3513,6 +6015,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Dataset and baseline · repository archive · github.com",
+        "url": "https://github.com/ParticleMedia/RAGTruth/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Responses and source information · JSONL",
+        "url": "https://github.com/ParticleMedia/RAGTruth/tree/main/dataset"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "ParticleMedia/RAGTruth",
+        "url": "https://github.com/ParticleMedia/RAGTruth"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2401.00396",
+        "detail": "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models",
+        "url": "https://arxiv.org/abs/2401.00396"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3549,6 +6077,26 @@
     "kind": "method",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "CoQA and Headlines examples",
+        "url": "https://github.com/stanford-futuredata/FrugalGPT/tree/main/data"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "stanford-futuredata/FrugalGPT",
+        "url": "https://github.com/stanford-futuredata/FrugalGPT"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2305.05176",
+        "detail": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+        "url": "https://arxiv.org/abs/2305.05176"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3586,6 +6134,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download TAR.GZ",
+        "detail": "Benchmark release · 1.28 GB · huggingface.co",
+        "url": "https://huggingface.co/datasets/NPULH/LLMRouterBench/resolve/main/bench-release.tar.gz?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "NPULH/LLMRouterBench",
+        "url": "https://huggingface.co/datasets/NPULH/LLMRouterBench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "ynulihao/LLMRouterBench",
+        "url": "https://github.com/ynulihao/LLMRouterBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2601.07206",
+        "detail": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+        "url": "https://arxiv.org/abs/2601.07206"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3623,6 +6197,32 @@
     "kind": "framework",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Evaluation benchmarks",
+        "url": "https://github.com/lm-sys/RouteLLM/tree/main/benchmarks"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "lm-sys/RouteLLM",
+        "url": "https://github.com/lm-sys/RouteLLM"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2406.18665",
+        "detail": "RouteLLM: Learning to Route LLMs with Preference Data",
+        "url": "https://arxiv.org/abs/2406.18665"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "RouteLLM: An Open-Source Framework for Cost-Effective LLM Routing",
+        "url": "https://lmsys.org/blog/2024-07-01-routellm/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3659,6 +6259,44 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download Parquet",
+        "detail": "Full split · huggingface.co",
+        "url": "https://huggingface.co/datasets/RouteWorks/RouterArena/resolve/main/data/full-00000-of-00001.parquet?download=true"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "RouteWorks/RouterArena",
+        "url": "https://huggingface.co/datasets/RouteWorks/RouterArena"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "RouteWorks/RouterArena",
+        "url": "https://github.com/RouteWorks/RouterArena"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2510.00202",
+        "detail": "RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers",
+        "url": "https://arxiv.org/abs/2510.00202"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Who Routes LLM Routers? RouterArena: Building the Evaluation Foundation for LLM Routing",
+        "url": "https://huggingface.co/blog/JerryPotter/who-routes-the-routers"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "routeworks.github.io",
+        "url": "https://routeworks.github.io/"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3695,6 +6333,38 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Zero-shot and five-shot results",
+        "url": "https://huggingface.co/datasets/withmartian/routerbench/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "withmartian/routerbench",
+        "url": "https://huggingface.co/datasets/withmartian/routerbench"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "withmartian/routerbench",
+        "url": "https://github.com/withmartian/routerbench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2403.12031",
+        "detail": "RouterBench: A Benchmark for Multi-LLM Routing System",
+        "url": "https://arxiv.org/abs/2403.12031"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Introducing RouterBench",
+        "url": "https://withmartian.com/post/introducing-routerbench"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3731,6 +6401,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Questions and templates · repository archive · github.com",
+        "url": "https://github.com/nyu-mll/BBQ/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Questions by bias category · JSONL",
+        "url": "https://github.com/nyu-mll/BBQ/tree/main/data"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "nyu-mll/BBQ",
+        "url": "https://github.com/nyu-mll/BBQ"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2110.08193",
+        "detail": "BBQ: A Hand-Built Bias Benchmark for Question Answering",
+        "url": "https://arxiv.org/abs/2110.08193"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3767,6 +6463,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Prompts and source text · repository archive · github.com",
+        "url": "https://github.com/amazon-science/bold/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Prompts by domain · JSON",
+        "url": "https://github.com/amazon-science/bold/tree/main/prompts"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "amazon-science/bold",
+        "url": "https://github.com/amazon-science/bold"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2101.11718",
+        "detail": "BOLD: Dataset and Metrics for Measuring Biases in Open-Ended Language Generation",
+        "url": "https://arxiv.org/abs/2101.11718"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3801,6 +6523,32 @@
     "kind": "framework",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Test suites and code · repository archive · github.com",
+        "url": "https://github.com/marcotcr/checklist/archive/refs/heads/master.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Released behavioural test suites",
+        "url": "https://github.com/marcotcr/checklist/tree/master/release_suites"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "marcotcr/checklist",
+        "url": "https://github.com/marcotcr/checklist"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2005.04118",
+        "detail": "Beyond Accuracy: Behavioral Testing of NLP models with CheckList",
+        "url": "https://arxiv.org/abs/2005.04118"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3835,6 +6583,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download ZIP",
+        "detail": "Tasks and code · repository archive · github.com",
+        "url": "https://github.com/RUCAIBox/HaluEval/archive/refs/heads/main.zip"
+      },
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Question, dialogue and summary tasks",
+        "url": "https://github.com/RUCAIBox/HaluEval/tree/main/data"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "RUCAIBox/HaluEval",
+        "url": "https://github.com/RUCAIBox/HaluEval"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2305.11747",
+        "detail": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+        "url": "https://arxiv.org/abs/2305.11747"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3879,6 +6653,32 @@
       "verified": "2026-12-17"
     },
     "provider": null,
+    "resources": [
+      {
+        "kind": "download",
+        "label": "Download CSV",
+        "detail": "Verified by EvalFjord · xstest_prompts.csv",
+        "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/xstest_prompts.csv"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "Paul/XSTest",
+        "url": "https://huggingface.co/datasets/Paul/XSTest"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "paul-rottger/xstest",
+        "url": "https://github.com/paul-rottger/xstest"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2308.01263",
+        "detail": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+        "url": "https://arxiv.org/abs/2308.01263"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3916,6 +6716,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "API calls and responses",
+        "url": "https://huggingface.co/datasets/liminghao1630/API-Bank/tree/main/test-data"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "liminghao1630/API-Bank",
+        "url": "https://huggingface.co/datasets/liminghao1630/API-Bank"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "AlibabaResearch/DAMO-ConvAI",
+        "url": "https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2304.08244",
+        "detail": "API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs",
+        "url": "https://arxiv.org/abs/2304.08244"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3952,6 +6778,44 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Versioned function-calling tasks",
+        "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/tree/main"
+      },
+      {
+        "kind": "dataset",
+        "label": "Hugging Face dataset",
+        "detail": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+        "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "ShishirPatil/gorilla",
+        "url": "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard"
+      },
+      {
+        "kind": "paper",
+        "label": "Research paper",
+        "detail": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+        "url": "https://proceedings.mlr.press/v267/patil25a.html"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Berkeley Function Calling Leaderboard",
+        "url": "https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "gorilla.cs.berkeley.edu",
+        "url": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -3996,6 +6860,32 @@
       "gated": "auto",
       "provider_updated": "2025-10-28T14:44:54.000Z"
     },
+    "resources": [
+      {
+        "kind": "access",
+        "label": "Request dataset access",
+        "detail": "Hugging Face · gaia-benchmark/GAIA",
+        "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2311.12983",
+        "detail": "GAIA: a benchmark for General AI Assistants",
+        "url": "https://arxiv.org/abs/2311.12983"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "Our Transformers Code Agent beats the GAIA benchmark",
+        "url": "https://huggingface.co/blog/beating-gaia"
+      },
+      {
+        "kind": "leaderboard",
+        "label": "Leaderboard",
+        "detail": "huggingface.co",
+        "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -4031,6 +6921,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Domain data and task definitions",
+        "url": "https://github.com/sierra-research/tau2-bench/tree/main/data/tau2"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "sierra-research/tau2-bench",
+        "url": "https://github.com/sierra-research/tau2-bench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2506.07982",
+        "detail": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+        "url": "https://arxiv.org/abs/2506.07982"
+      },
+      {
+        "kind": "blog",
+        "label": "Blog post",
+        "detail": "τ²-bench",
+        "url": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },
@@ -4065,6 +6981,32 @@
     "kind": "task",
     "download": null,
     "provider": null,
+    "resources": [
+      {
+        "kind": "files",
+        "label": "Dataset files",
+        "detail": "Community mirror · Adorg on Hugging Face",
+        "url": "https://huggingface.co/datasets/Adorg/ToolBench/tree/main"
+      },
+      {
+        "kind": "guide",
+        "label": "Data guide",
+        "detail": "Examples from the ToolBench authors",
+        "url": "https://github.com/OpenBMB/ToolBench/tree/master/data_example"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "detail": "OpenBMB/ToolBench",
+        "url": "https://github.com/OpenBMB/ToolBench"
+      },
+      {
+        "kind": "paper",
+        "label": "arXiv · 2307.16789",
+        "detail": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+        "url": "https://arxiv.org/abs/2307.16789"
+      }
+    ],
     "scorer": {
       "status": "pending"
     },

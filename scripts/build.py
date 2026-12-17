@@ -1,6 +1,7 @@
 import csv,json,html,os,re,collections,shutil
 from pathlib import Path
 from site_icons import icon
+from resources import KINDS, resources_for
 d=Path('docs')
 base=os.environ.get('SITE_URL','https://dmoliveira.github.io/evalfjord').rstrip('/')+'/'
 assert re.fullmatch(r'https://[\w./-]+',base)
@@ -8,6 +9,7 @@ def get(n):return json.loads(Path('registry/'+n+'.json').read_text())
 locks,providers,sizes=map(get,['locks','provider','profiles'])
 scorers=get('scorers')
 families=get('families')
+resources,publications=map(get,['resources','publications'])
 esc=html.escape
 items=[]
 measured=get('measured')
@@ -21,6 +23,7 @@ for x in csv.DictReader(open('registry/sources.psv'),delimiter='|'):
     x['kind']=next((a for a in ['method','framework','suite'] if a in x['tags']),'task')
     x['download']=locks.get(k)
     x['provider']=providers.get(k)
+    x['resources']=resources_for(x,resources[k],publications)
     x['scorer']=scorers.get(k,{'status':'pending'})
     x['status']='verified' if k in locks else 'reference'
     x['interfaces']=['generative']
@@ -38,6 +41,7 @@ for x in csv.DictReader(open('registry/sources.psv'),delimiter='|'):
     x['stats'].update(measured.get(k,{}))
     items.append(x)
 assert set(locks)<=set(i['id'] for i in items)
+assert set(resources)=={i['id'] for i in items}
 items.sort(key=lambda x:(x['status']!='verified',x['priority'],x['family'],x['id']))
 public_items=[{k:v for k,v in x.items() if k!='priority'} for x in items]
 public_items.sort(key=lambda x:(families.get(x['family'],{}).get('label',x['family']),x['name'].casefold(),x['id']))
@@ -223,6 +227,17 @@ def options(key, label, title=''):
         <option value="">All {label}</option>{choices}</select>{icon('chevron')}</label>'''
 
 
+def resource_list(item, hidden=False):
+    """The catalogue dialog and the permanent task page offer the same links."""
+    attrs = f' id="links-{item["id"]}" hidden' if hidden else ''
+    links = []
+    for link in item['resources']:
+        kind = link['kind']
+        links.append(f'''<li><a class="resource" data-kind="{kind}" href="{esc(link['url'])}" target="_blank" rel="noopener noreferrer">
+          {icon(kind)}<span>{esc(link['label'])}<small>{esc(link['detail'])}</small></span>{icon('external')}</a></li>''')
+    return f'<ul class="resource-list"{attrs}>' + ''.join(links) + '</ul>'
+
+
 examples = {
     'humaneval': 'Generate Python functions from docstrings.',
     'swebench': 'Resolve real-world issues in GitHub repositories.',
@@ -238,7 +253,10 @@ def row(item):
     count = f'{item["download"]["rows"]:,}' if item['download'] else 'Reference'
     tags = ''.join(f'<span>{esc(tag.replace("-", " "))}</span>' for tag in item['tags'][:2])
     label = family_label(family)
-    return f'''<tr class="benchmark-row" data-id="{key}" {attrs} style="--tint:{families[family]['color']}">
+    kinds = '|'.join(link['kind'] for link in item['resources'])
+    total = len(item['resources'])
+    description = f"{total} resources for {esc(item['name'])}"
+    return f'''<tr class="benchmark-row" data-id="{key}" {attrs} data-resource="{kinds}" style="--tint:{families[family]['color']}">
         <th scope="row">
           <div class="row-name">{family_icon(family)}
             <div><a class="benchmark" href="tasks/{key}/index.html">{esc(item['name'])}</a>
@@ -249,6 +267,7 @@ def row(item):
         <td class="task"><div>{tags}</div></td>
         <td class="origin"><a class="source" href="{esc(item['source'])}">{esc(item['entity'])}&nbsp;{icon('external')}</a></td>
         <td class="metric">{esc(item['metric'])} · {count}{' cases' if item['download'] else ''}</td>
+        <td class="links"><a class="link-count" href="tasks/{key}/index.html#resources" aria-label="{description}" title="{description}" aria-haspopup="dialog">{icon('links')}<span>{total}<span class="link-unit"> links</span></span></a></td>
         <td class="save"><button type="button" aria-label="Bookmark {esc(item['name'])}" aria-pressed="false">{icon('bookmark')}</button></td>
       </tr>
 '''
@@ -259,6 +278,7 @@ def catalogue():
     by_id = {item['id']: item for item in public_items}
     ordered = [by_id[k] for k in examples if k in by_id]
     ordered += sorted((i for i in public_items if i['id'] not in examples), key=lambda i: i['name'].casefold())
+    kinds = ''.join(f'<option value="{key}">{name}</option>' for key, name in KINDS.items())
     return f'''<section id="catalogue" aria-labelledby="catalogue-title">
     <div class="section-heading">
       <div><p class="step">03 / Library</p><h2 id="catalogue-title">Benchmark catalogue <span class="badge">{len(public_items)}</span></h2></div>
@@ -271,7 +291,9 @@ def catalogue():
       <label class="search">{icon('search')}<input id="search" type="search" placeholder="Search benchmarks…" aria-label="Search benchmarks"></label>
       {options('family', 'territories', 'Territory')}{options('task', 'tasks', 'Task')}
       <button type="button" id="more-filters" aria-controls="extra-filters" aria-expanded="false" aria-label="More filters" title="More filters">{icon('sliders')}</button>
-      <div id="extra-filters" hidden>{options('output', 'outputs')}{options('interfaces', 'interfaces')}{options('status', 'statuses')}
+      <div id="extra-filters" hidden>
+        <label class="select"><select aria-label="Resource type" data-key="resource"><option value="">All resources</option>{kinds}</select>{icon('chevron')}</label>
+        {options('output', 'outputs')}{options('interfaces', 'interfaces')}{options('status', 'statuses')}
         <label class="select"><select id="page-size" aria-label="Results per page">
           <option value="">4 per page</option><option value="12">12 per page</option>
           <option value="24">24 per page</option><option value="all">Show all</option>
@@ -283,6 +305,7 @@ def catalogue():
       <table aria-label="Benchmarks">
         <thead><tr><th scope="col" aria-sort="none"><button type="button" id="sort">Benchmark {icon('sort')}</button></th>
           <th scope="col">Territory</th><th scope="col">Task</th><th class="origin" scope="col">Source</th><th class="metric" scope="col">Metric and data</th>
+          <th scope="col" class="links">Links</th>
           <th scope="col" class="save"><button type="button" id="saved-only" aria-label="Show bookmarked benchmarks" title="Show bookmarked benchmarks" aria-pressed="false">{icon('bookmark')}</button></th></tr></thead>
         <tbody>
         {''.join(row(i) for i in ordered)}
@@ -298,6 +321,13 @@ def catalogue():
         <button type="button" id="next" aria-label="Next page">{icon('arrow')}</button>
       </nav>
     </div>
+    <dialog id="resource-dialog" aria-labelledby="resource-label resource-title" closedby="any">
+      <form method="dialog"><button aria-label="Close resources">{icon('close')}</button></form>
+      <p class="step" id="resource-label">Resources for</p>
+      <h2 id="resource-title"></h2>
+      {''.join(resource_list(i, hidden=True) for i in ordered)}
+      <a class="text-link" id="view-benchmark">View benchmark {icon('arrow')}</a>
+    </dialog>
   </section>
 '''
 
@@ -355,28 +385,32 @@ def task_page(i, path):
         page += f'<br>{esc(scorer["note"])}'
     page += f'''</p>
   </section>
-  <section>
-    <h2>Data access</h2>
-    <a class="text-link" href="{esc(i['source'])}">View upstream source {icon('external')}</a>'''
+  <section id="resources" aria-labelledby="resource-title">
+    <h2 id="resource-title">Resources <span class="badge">{len(i['resources'])}</span></h2>
+    {resource_list(i)}'''
+    if i['provider']:
+        page += f'<details><summary>Provider metadata</summary><pre>{esc(json.dumps(i["provider"], indent=2))}</pre></details>'
+    page += '\n  </section>\n'
     lock = i['download']
     if lock:
         stats = i['stats']
-        page += f'''
-    <h3>{lock['rows']:,} cases</h3>
-    <p>{esc(lock['split'])} · {lock['bytes']:,} transfer bytes</p>
-    <pre><code>fjord get {k}
+        page += f'''  <section class="pinned-data">
+    <div>
+      <h2>Verified download</h2>
+      <p>{lock['rows']:,} cases · {esc(lock['split'])} · {lock['bytes']:,} transfer bytes</p>
+      <pre><code>fjord get {k}
 python3 scripts/plan.py tiny --ids {k}</code></pre>
-    <a class="text-link" href="{esc(lock['url'])}">Pinned file {icon('external')}</a>
-    <p>Review upstream terms before use. A verified file has passed integrity checks. Scoring adapters are separate.</p>
-    <details><summary>SHA-256 checksum</summary><code>{lock['sha256']}</code></details>
-    <h3>Input statistics</h3>
-    <p>Median {stats['median_input_chars']:g} characters · p95 {stats['p95_input_chars']} · max {stats['max_input_chars']}<br>
-      Exact duplicates {stats['duplicate_rate']:.2%} · blank inputs {stats['missing_rate']:.2%}</p>'''
-    else:
-        page += '<h3>Reference</h3><p>Follow the upstream source for access. This entry has no built-in downloader.</p>'
-    if i['provider']:
-        page += f'<details><summary>Provider metadata</summary><pre>{esc(json.dumps(i["provider"], indent=2))}</pre></details>'
-    return page + '\n  </section>\n' + footer('../../')
+      <details><summary>SHA-256 checksum</summary><code>{lock['sha256']}</code></details>
+    </div>
+    <div>
+      <h2>Input statistics</h2>
+      <p>Median {stats['median_input_chars']:g} characters · p95 {stats['p95_input_chars']} · max {stats['max_input_chars']}<br>
+        Exact duplicates {stats['duplicate_rate']:.2%} · blank inputs {stats['missing_rate']:.2%}</p>
+      <p>Verification covers file integrity. Review upstream terms before use. Scoring adapters are separate.</p>
+    </div>
+  </section>
+'''
+    return page + footer('../../')
 
 
 links = [base]

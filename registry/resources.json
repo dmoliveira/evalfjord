@@ -1,0 +1,553 @@
+{
+  "tinymmlu": {
+    "file": ["All subjects · test", "all/test-00000-of-00001.parquet"],
+    "github": "felipemaiapolo/tinyBenchmarks",
+    "arxiv": "2402.14992",
+    "guide": ["Sampling tutorials", "https://github.com/felipemaiapolo/tinyBenchmarks/tree/main/tutorials"]
+  },
+  "mmlupro": {
+    "hf": "TIGER-Lab/MMLU-Pro",
+    "file": ["Test split", "data/test-00000-of-00001.parquet"],
+    "arxiv": "2406.01574",
+    "leaderboard": "https://huggingface.co/spaces/TIGER-Lab/MMLU-Pro"
+  },
+  "arc": {
+    "file": ["ARC Challenge · test", "ARC-Challenge/test-00000-of-00001.parquet"],
+    "github": "allenai/aristo-leaderboard/tree/master/arc",
+    "arxiv": "1803.05457"
+  },
+  "hellaswag": {
+    "file": ["Validation split", "data/validation-00000-of-00001.parquet"],
+    "arxiv": "1905.07830",
+    "project": "https://rowanzellers.com/hellaswag"
+  },
+  "winogrande": {
+    "file": ["Debiased · validation", "winogrande_debiased/validation-00000-of-00001.parquet"],
+    "github": "allenai/winogrande",
+    "arxiv": "1907.10641"
+  },
+  "piqa": {
+    "file": ["Training and development", "https://storage.googleapis.com/ai2-mosaic/public/physicaliqa/physicaliqa-train-dev.zip"],
+    "arxiv": "1911.11641",
+    "project": "https://yonatanbisk.com/piqa/data/"
+  },
+  "csqa": {
+    "file": ["Validation split", "data/validation-00000-of-00001.parquet"],
+    "github": "jonathanherzig/commonsenseqa",
+    "arxiv": "1811.00937"
+  },
+  "bbh": {
+    "arxiv": "2210.09261"
+  },
+  "bbh-suite": {
+    "file": ["All tasks and prompts · repository archive", "https://github.com/suzgunmirac/BIG-Bench-Hard/archive/refs/heads/main.zip"],
+    "files": ["Individual BBH tasks · JSON", "https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh"],
+    "arxiv": "2210.09261"
+  },
+  "gpqa": {
+    "github": "idavidrein/gpqa",
+    "arxiv": "2311.12022"
+  },
+  "musr": {
+    "hf": "TAUR-Lab/MuSR",
+    "file": ["All scenarios", "all.csv"],
+    "arxiv": "2310.16049",
+    "project": "https://zayne-sprague.github.io/MuSR/"
+  },
+  "logiqa": {
+    "file": ["English test split", "https://raw.githubusercontent.com/lgw863/LogiQA-dataset/master/Test.txt"],
+    "arxiv": "2007.08124"
+  },
+  "livebench": {
+    "files": ["LiveBench v1 · per-task datasets", "https://huggingface.co/livebench"],
+    "arxiv": "2406.19314",
+    "leaderboard": "https://livebench.ai/"
+  },
+  "hle": {
+    "github": "centerforaisafety/hle",
+    "arxiv": "2501.14249",
+    "blog": "https://scale.com/blog/humanitys-last-exam-results",
+    "project": "https://lastexam.ai/"
+  },
+  "banking77": {
+    "hf": "PolyAI/banking77",
+    "arxiv": "2003.04807"
+  },
+  "clinc150": {
+    "hf": "clinc/clinc_oos",
+    "arxiv": "1909.02027"
+  },
+  "massive": {
+    "file": ["MASSIVE 1.1 · multilingual archive", "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz"],
+    "github": "alexa/massive",
+    "arxiv": "2204.08582",
+    "blog": "https://www.amazon.science/blog/amazon-releases-51-language-dataset-for-language-understanding"
+  },
+  "hwu64": {
+    "hf": "DeepPavlov/hwu64",
+    "file": ["DeepPavlov · test split", "data/test-00000-of-00001.parquet"],
+    "arxiv": "1903.05566"
+  },
+  "agnews": {
+    "file": ["Test split", "data/test-00000-of-00001.parquet"],
+    "arxiv": "1509.01626"
+  },
+  "sst2": {
+    "file": ["Validation split", "data/validation-00000-of-00001.parquet"],
+    "paper": "https://aclanthology.org/D13-1170/",
+    "project": "https://gluebenchmark.com/tasks"
+  },
+  "goemotions": {
+    "file": ["Simplified · test", "simplified/test-00000-of-00001.parquet"],
+    "github": "google-research/google-research/tree/master/goemotions",
+    "arxiv": "2005.00547",
+    "blog": "https://research.google/blog/goemotions-a-dataset-for-fine-grained-emotion-classification/"
+  },
+  "boolq": {
+    "hf": "google/boolq",
+    "file": ["Validation split", "data/validation-00000-of-00001.parquet"],
+    "arxiv": "1905.10044"
+  },
+  "mnli": {
+    "file": ["Matched validation split", "mnli/validation_matched-00000-of-00001.parquet"],
+    "files": ["All MultiNLI splits", "https://huggingface.co/datasets/nyu-mll/glue/tree/main/mnli"],
+    "github": "nyu-mll/multiNLI",
+    "arxiv": "1704.05426",
+    "project": "https://gluebenchmark.com/tasks"
+  },
+  "qqp": {
+    "file": ["Question pairs · validation", "qqp/validation-00000-of-00001.parquet"],
+    "files": ["All QQP splits", "https://huggingface.co/datasets/nyu-mll/glue/tree/main/qqp"],
+    "arxiv": "1804.07461",
+    "project": "https://gluebenchmark.com/tasks"
+  },
+  "paws": {
+    "file": ["PAWS-Wiki · labelled test", "labeled_final/test-00000-of-00001.parquet"],
+    "github": "google-research-datasets/paws",
+    "arxiv": "1904.01130"
+  },
+  "stsb": {
+    "file": ["STS-B · validation", "stsb/validation-00000-of-00001.parquet"],
+    "files": ["All STS-B splits", "https://huggingface.co/datasets/nyu-mll/glue/tree/main/stsb"],
+    "paper": "https://aclanthology.org/S17-2001/",
+    "project": "https://gluebenchmark.com/tasks"
+  },
+  "scifact": {
+    "file": ["Claims and evidence", "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz"],
+    "hf": "allenai/scifact",
+    "arxiv": "2004.14974",
+    "guide": ["Corpus and claims format", "https://github.com/allenai/scifact/blob/master/doc/data.md"]
+  },
+  "trec": {
+    "file": ["TREC 10 · labelled test questions", "https://cogcomp.seas.upenn.edu/Data/QA/QC/TREC_10.label"],
+    "paper": "https://aclanthology.org/C02-1150/",
+    "project": "https://cogcomp.seas.upenn.edu/Data/QA/QC/"
+  },
+  "anli": {
+    "file": ["ANLI 1.0 · all rounds", "https://dl.fbaipublicfiles.com/anli/anli_v1.0.zip"],
+    "files": ["All three rounds · Parquet", "https://huggingface.co/datasets/facebook/anli/tree/main/plain_text"],
+    "github": "facebookresearch/anli",
+    "arxiv": "1910.14599"
+  },
+  "llmrouterbench": {
+    "hf": "NPULH/LLMRouterBench",
+    "file": ["Benchmark release · 1.28 GB", "bench-release.tar.gz"],
+    "arxiv": "2601.07206"
+  },
+  "routerbench": {
+    "hf": "withmartian/routerbench",
+    "files": ["Zero-shot and five-shot results", "https://huggingface.co/datasets/withmartian/routerbench/tree/main"],
+    "github": "withmartian/routerbench",
+    "blog": "https://withmartian.com/post/introducing-routerbench"
+  },
+  "routerarena": {
+    "hf": "RouteWorks/RouterArena",
+    "file": ["Full split", "data/full-00000-of-00001.parquet"],
+    "github": "RouteWorks/RouterArena",
+    "blog": "https://huggingface.co/blog/JerryPotter/who-routes-the-routers",
+    "leaderboard": "https://routeworks.github.io/"
+  },
+  "routellm": {
+    "files": ["Evaluation benchmarks", "https://github.com/lm-sys/RouteLLM/tree/main/benchmarks"],
+    "arxiv": "2406.18665",
+    "blog": "https://lmsys.org/blog/2024-07-01-routellm/"
+  },
+  "frugalgpt": {
+    "files": ["CoQA and Headlines examples", "https://github.com/stanford-futuredata/FrugalGPT/tree/main/data"],
+    "github": "stanford-futuredata/FrugalGPT"
+  },
+  "squad2": {
+    "hf": "rajpurkar/squad_v2",
+    "file": ["SQuAD 2.0 · development", "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json"],
+    "github": "rajpurkar/SQuAD-explorer",
+    "arxiv": "1806.03822"
+  },
+  "truthfulqa": {
+    "hf": "truthfulqa/truthful_qa",
+    "arxiv": "2109.07958"
+  },
+  "triviaqa": {
+    "file": ["RC · validation without context", "rc.nocontext/validation-00000-of-00001.parquet"],
+    "files": ["Reading comprehension and unfiltered splits", "https://huggingface.co/datasets/mandarjoshi/trivia_qa/tree/main"],
+    "github": "mandarjoshi90/triviaqa",
+    "arxiv": "1705.03551"
+  },
+  "nq": {
+    "files": ["Development set · Parquet shards", "https://huggingface.co/datasets/google-research-datasets/natural_questions/tree/main/dev"],
+    "github": "google-research-datasets/natural-questions",
+    "paper": "https://aclanthology.org/Q19-1026/",
+    "project": "https://ai.google.com/research/NaturalQuestions",
+    "blog": "https://research.google/blog/natural-questions-a-new-corpus-and-challenge-for-question-answering-research/"
+  },
+  "hotpotqa": {
+    "hf": "hotpotqa/hotpot_qa",
+    "file": ["Distractor · validation", "distractor/validation-00000-of-00001.parquet"],
+    "arxiv": "1809.09600",
+    "project": "https://hotpotqa.github.io/"
+  },
+  "drop": {
+    "file": ["Validation split", "data/validation-00000-of-00001.parquet"],
+    "github": "allenai/allennlp-reading-comprehension/blob/master/allennlp_rc/eval/drop_eval.py",
+    "arxiv": "1903.00161"
+  },
+  "simpleqa": {
+    "file": ["Original test set", "https://openaipublic.blob.core.windows.net/simple-evals/simple_qa_test_set.csv"],
+    "arxiv": "2411.04368",
+    "blog": "https://openai.com/index/introducing-simpleqa/"
+  },
+  "simpleqav": {
+    "file": ["SimpleQA Verified questions", "simpleqa_verified.csv"],
+    "arxiv": "2509.07968",
+    "leaderboard": "https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified"
+  },
+  "abstention": {
+    "hf": "facebook/AbstentionBench",
+    "guide": ["Dataset loader and subset indices", "https://huggingface.co/datasets/facebook/AbstentionBench/tree/main"],
+    "arxiv": "2506.09038"
+  },
+  "fever": {
+    "file": ["Shared task · development claims", "https://fever.ai/download/fever/shared_task_dev.jsonl"],
+    "files": ["FEVER 1.0 · claims and Wikipedia dump", "https://fever.ai/dataset/fever.html"],
+    "github": "awslabs/fever",
+    "arxiv": "1803.05355"
+  },
+  "strategyqa": {
+    "file": ["Development split", "https://raw.githubusercontent.com/eladsegal/strategyqa/main/data/strategyqa/dev.json"],
+    "files": ["Questions, facts and generated data", "https://github.com/eladsegal/strategyqa/tree/main/data/strategyqa"],
+    "arxiv": "2101.02235"
+  },
+  "musique": {
+    "files": ["MuSiQue-Ans and MuSiQue-Full archive", "https://drive.google.com/file/d/1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h/view?usp=sharing"],
+    "arxiv": "2108.00573",
+    "guide": ["Author download script", "https://github.com/StonyBrookNLP/musique/blob/main/download_data.sh"]
+  },
+  "humaneval": {
+    "hf": "openai/openai_humaneval",
+    "arxiv": "2107.03374"
+  },
+  "humanevalplus": {
+    "hf": "evalplus/humanevalplus",
+    "file": ["Extended tests", "test.jsonl"],
+    "arxiv": "2305.01210",
+    "leaderboard": "https://evalplus.github.io/leaderboard.html"
+  },
+  "mbpp": {
+    "hf": "google-research-datasets/mbpp",
+    "arxiv": "2108.07732"
+  },
+  "mbppplus": {
+    "hf": "evalplus/mbppplus",
+    "file": ["Extended tests", "data/test-00000-of-00001-d5781c9c51e02795.parquet"],
+    "arxiv": "2305.01210",
+    "leaderboard": "https://evalplus.github.io/leaderboard.html"
+  },
+  "livecodebench": {
+    "hf": "livecodebench/code_generation_lite",
+    "files": ["Code generation · dated releases", "https://huggingface.co/datasets/livecodebench/code_generation_lite/tree/main"],
+    "arxiv": "2403.07974",
+    "leaderboard": "https://livecodebench.github.io/leaderboard.html"
+  },
+  "cruxeval": {
+    "hf": "cruxeval-org/cruxeval",
+    "arxiv": "2401.03065",
+    "project": "https://crux-eval.github.io/"
+  },
+  "cruxinput": {
+    "hf": "cruxeval-org/cruxeval",
+    "file": ["Shared input/output tasks", "test.jsonl"],
+    "arxiv": "2401.03065",
+    "project": "https://crux-eval.github.io/"
+  },
+  "multiple": {
+    "hf": "nuprl/MultiPL-E",
+    "files": ["Language-specific translations", "https://huggingface.co/datasets/nuprl/MultiPL-E/tree/main"],
+    "arxiv": "2208.08227"
+  },
+  "codexglue": {
+    "hf": "google/code_x_glue_cc_clone_detection_big_clone_bench",
+    "files": ["BigCloneBench · Parquet shards", "https://huggingface.co/datasets/google/code_x_glue_cc_clone_detection_big_clone_bench/tree/main/data"],
+    "guide": ["BigCloneBench · clone detection", "https://github.com/microsoft/CodeXGLUE/tree/main/Code-Code/Clone-detection-BigCloneBench"],
+    "arxiv": "2102.04664"
+  },
+  "ds1000": {
+    "hf": "xlangai/DS-1000",
+    "file": ["Test split", "test.jsonl"],
+    "arxiv": "2211.11501",
+    "project": "https://ds1000-code-gen.github.io/"
+  },
+  "bigcodebench": {
+    "hf": "bigcode/bigcodebench",
+    "file": ["Version 0.1.4", "data/v0.1.4-00000-of-00001.parquet"],
+    "files": ["Versioned releases · Parquet", "https://huggingface.co/datasets/bigcode/bigcodebench/tree/main/data"],
+    "arxiv": "2406.15877",
+    "blog": "https://huggingface.co/blog/terryyz/bigcodebench-hard",
+    "leaderboard": "https://bigcode-bench.github.io/"
+  },
+  "aider": {
+    "file": ["Polyglot exercises · repository archive", "https://github.com/Aider-AI/polyglot-benchmark/archive/refs/heads/main.zip"],
+    "blog": "https://aider.chat/2024/12/21/polyglot.html",
+    "leaderboard": "https://aider.chat/docs/leaderboards/"
+  },
+  "apps": {
+    "hf": "codeparrot/apps",
+    "file": ["Test split · 1.29 GB", "test.jsonl"],
+    "arxiv": "2105.09938"
+  },
+  "contests": {
+    "hf": "deepmind/code_contests",
+    "file": ["Test split", "data/test-00000-of-00001-9c49eeff30aacaa8.parquet"],
+    "arxiv": "2203.07814",
+    "blog": "https://deepmind.google/blog/competitive-programming-with-alphacode/"
+  },
+  "repobench": {
+    "files": ["Python v1.1 · Parquet", "https://huggingface.co/datasets/tianyang/repobench_python_v1.1/tree/main/data"],
+    "hf": "tianyang/repobench_java_v1.1",
+    "guide": ["Python and Java download instructions", "https://github.com/Leolty/repobench/blob/main/data/README.md"],
+    "arxiv": "2306.03091"
+  },
+  "crosscode": {
+    "file": ["CrossCodeEval archive", "https://github.com/amazon-science/cceval/raw/refs/heads/main/data/crosscodeeval_data.tar.xz"],
+    "arxiv": "2310.11248",
+    "project": "https://crosscodeeval.github.io/"
+  },
+  "swebench": {
+    "hf": "SWE-bench/SWE-bench_Verified",
+    "file": ["SWE-bench Verified · test", "data/test-00000-of-00001.parquet"],
+    "github": "SWE-bench/SWE-bench",
+    "source_kind": "leaderboard",
+    "arxiv": "2310.06770",
+    "blog": "https://openai.com/index/introducing-swe-bench-verified/"
+  },
+  "multiswe": {
+    "hf": "ByteDance-Seed/Multi-SWE-bench",
+    "files": ["Issue data by language", "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench/tree/main"],
+    "arxiv": "2504.02605",
+    "project": "https://multi-swe-bench.github.io/"
+  },
+  "terminal": {
+    "file": ["Terminal-Bench 2.0 tasks · repository archive", "https://github.com/harbor-framework/terminal-bench-2/archive/refs/heads/main.zip"],
+    "files": ["Task registry on Harbor", "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench/5/tasks"],
+    "github": "harbor-framework/terminal-bench-2",
+    "arxiv": "2601.11868"
+  },
+  "gsm8k": {
+    "hf": "openai/gsm8k",
+    "files": ["Training and test splits · JSONL", "https://github.com/openai/grade-school-math/tree/master/grade_school_math/data"],
+    "arxiv": "2110.14168",
+    "blog": "https://openai.com/index/solving-math-word-problems/"
+  },
+  "gsmsymbolic": {
+    "hf": "apple/GSM-Symbolic",
+    "file": ["Main variant · test", "main/test.jsonl"],
+    "arxiv": "2410.05229",
+    "project": "https://machinelearning.apple.com/research/gsm-symbolic"
+  },
+  "math500": {
+    "file": ["500-problem test split", "test.jsonl"],
+    "github": "openai/prm800k/tree/main/prm800k/math_splits",
+    "arxiv": "2305.20050"
+  },
+  "svamp": {
+    "arxiv": "2103.07191"
+  },
+  "aime24": {
+    "file": ["2024 questions · hosted train split", "data/train-00000-of-00001.parquet"],
+    "project": "https://maa.org/maa-invitational-competitions/"
+  },
+  "aime25": {
+    "files": ["AIME I and II · JSONL", "https://huggingface.co/datasets/opencompass/AIME2025/tree/main"],
+    "project": "https://maa.org/maa-invitational-competitions/"
+  },
+  "olympiad": {
+    "hf": "Hothan/OlympiadBench",
+    "files": ["Subject, language and modality splits", "https://huggingface.co/datasets/Hothan/OlympiadBench/tree/main/OlympiadBench"],
+    "arxiv": "2402.14008"
+  },
+  "finqa": {
+    "file": ["Public test split", "https://raw.githubusercontent.com/czyssrs/FinQA/main/dataset/test.json"],
+    "files": ["All published splits", "https://github.com/czyssrs/FinQA/tree/main/dataset"],
+    "arxiv": "2109.00122",
+    "project": "https://finqasite.github.io/"
+  },
+  "tatqa": {
+    "file": ["Development split", "https://raw.githubusercontent.com/NExTplusplus/TAT-QA/master/dataset_raw/tatqa_dataset_dev.json"],
+    "files": ["Raw splits", "https://github.com/NExTplusplus/TAT-QA/tree/master/dataset_raw"],
+    "arxiv": "2105.07624",
+    "project": "https://nextplusplus.github.io/TAT-QA/"
+  },
+  "ifeval": {
+    "hf": "google/IFEval",
+    "arxiv": "2311.07911"
+  },
+  "jsonschema": {
+    "hf": "epfl-dlab/JSONSchemaBench",
+    "file": ["Schemas and code · repository archive", "https://github.com/guidance-ai/jsonschemabench/archive/refs/heads/main.zip"],
+    "files": ["Schema collections and splits", "https://huggingface.co/datasets/epfl-dlab/JSONSchemaBench/tree/main"],
+    "arxiv": "2501.10868"
+  },
+  "bfcl": {
+    "source_kind": "leaderboard",
+    "hf": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+    "files": ["Versioned function-calling tasks", "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/tree/main"],
+    "github": "ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard",
+    "paper": "https://proceedings.mlr.press/v267/patil25a.html",
+    "blog": "https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html"
+  },
+  "apibank": {
+    "hf": "liminghao1630/API-Bank",
+    "files": ["API calls and responses", "https://huggingface.co/datasets/liminghao1630/API-Bank/tree/main/test-data"],
+    "arxiv": "2304.08244"
+  },
+  "toolbench": {
+    "files": ["Community mirror · Adorg on Hugging Face", "https://huggingface.co/datasets/Adorg/ToolBench/tree/main"],
+    "guide": ["Examples from the ToolBench authors", "https://github.com/OpenBMB/ToolBench/tree/master/data_example"],
+    "arxiv": "2307.16789"
+  },
+  "followbench": {
+    "hf": "YuxinJiang/FollowBench",
+    "file": ["Constraints and code · repository archive", "https://github.com/YJiangcm/FollowBench/archive/refs/heads/master.zip"],
+    "files": ["English and Chinese constraints", "https://huggingface.co/datasets/YuxinJiang/FollowBench/tree/main"],
+    "arxiv": "2310.20410"
+  },
+  "multichallenge": {
+    "file": ["Test split", "data/test-00000-of-00001.parquet"],
+    "arxiv": "2501.17399",
+    "leaderboard": "https://labs.scale.com/leaderboard/multichallenge",
+    "blog": "https://labs.scale.com/blog/multichallenge-update"
+  },
+  "tau2": {
+    "files": ["Domain data and task definitions", "https://github.com/sierra-research/tau2-bench/tree/main/data/tau2"],
+    "arxiv": "2506.07982",
+    "blog": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios"
+  },
+  "gaia": {
+    "arxiv": "2311.12983",
+    "blog": "https://huggingface.co/blog/beating-gaia",
+    "leaderboard": "https://huggingface.co/spaces/gaia-benchmark/leaderboard"
+  },
+  "beir": {
+    "files": ["Retrieval datasets · individual ZIP archives", "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/"],
+    "arxiv": "2104.08663",
+    "leaderboard": "https://github.com/Beir-Cellar/beir/wiki/Leaderboard"
+  },
+  "mteb": {
+    "files": ["Task datasets on Hugging Face", "https://huggingface.co/mteb"],
+    "arxiv": "2210.07316",
+    "project": "https://docs.mteb.org/",
+    "blog": "https://huggingface.co/blog/mteb",
+    "leaderboard": "https://huggingface.co/spaces/mteb/leaderboard"
+  },
+  "ruler": {
+    "guide": ["Task generators and data preparation", "https://github.com/NVIDIA/RULER/tree/main/scripts/data"],
+    "arxiv": "2404.06654"
+  },
+  "needle": {
+    "files": ["Source essays for the haystack", "https://github.com/gkamradt/needle-in-a-haystack/tree/main/needlehaystack/PaulGrahamEssays"],
+    "guide": ["Test configuration and task generators", "https://github.com/gkamradt/needle-in-a-haystack/tree/main/needlehaystack"],
+    "blog": "https://claude.com/resources/articles/claude-2-1-prompting",
+    "video": ["Greg Kamradt’s original walkthrough · YouTube", "https://www.youtube.com/watch?v=KwRRuiCCdmc"]
+  },
+  "longbench": {
+    "hf": "zai-org/LongBench",
+    "file": ["Original LongBench tasks · 114 MB", "data.zip"],
+    "arxiv": "2308.14508"
+  },
+  "longbench2": {
+    "hf": "zai-org/LongBench-v2",
+    "file": ["LongBench v2 questions · 465 MB", "data.json"],
+    "arxiv": "2412.15204",
+    "leaderboard": "https://longbench2.github.io/"
+  },
+  "locomo": {
+    "file": ["LoCoMo-10 conversations", "https://raw.githubusercontent.com/snap-research/locomo/main/data/locomo10.json"],
+    "arxiv": "2402.17753",
+    "project": "https://snap-research.github.io/locomo/"
+  },
+  "longmemeval": {
+    "hf": "xiaowu0162/longmemeval-cleaned",
+    "file": ["Cleaned S split · 277 MB", "longmemeval_s_cleaned.json"],
+    "files": ["Cleaned S, M and oracle sets", "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/tree/main"],
+    "arxiv": "2410.10813",
+    "project": "https://xiaowu0162.github.io/long-mem-eval/"
+  },
+  "ragtruth": {
+    "file": ["Dataset and baseline · repository archive", "https://github.com/ParticleMedia/RAGTruth/archive/refs/heads/main.zip"],
+    "files": ["Responses and source information · JSONL", "https://github.com/ParticleMedia/RAGTruth/tree/main/dataset"],
+    "arxiv": "2401.00396"
+  },
+  "crag": {
+    "files": ["Development tasks · compressed JSONL", "https://github.com/facebookresearch/CRAG/tree/main/data"],
+    "guide": ["Task definitions and dataset format", "https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md"],
+    "arxiv": "2406.04744"
+  },
+  "xstest": {
+    "hf": "Paul/XSTest",
+    "arxiv": "2308.01263"
+  },
+  "bbq": {
+    "file": ["Questions and templates · repository archive", "https://github.com/nyu-mll/BBQ/archive/refs/heads/main.zip"],
+    "files": ["Questions by bias category · JSONL", "https://github.com/nyu-mll/BBQ/tree/main/data"],
+    "arxiv": "2110.08193"
+  },
+  "bold": {
+    "file": ["Prompts and source text · repository archive", "https://github.com/amazon-science/bold/archive/refs/heads/main.zip"],
+    "files": ["Prompts by domain · JSON", "https://github.com/amazon-science/bold/tree/main/prompts"],
+    "arxiv": "2101.11718"
+  },
+  "halueval": {
+    "file": ["Tasks and code · repository archive", "https://github.com/RUCAIBox/HaluEval/archive/refs/heads/main.zip"],
+    "files": ["Question, dialogue and summary tasks", "https://github.com/RUCAIBox/HaluEval/tree/main/data"],
+    "arxiv": "2305.11747"
+  },
+  "checklist": {
+    "file": ["Test suites and code · repository archive", "https://github.com/marcotcr/checklist/archive/refs/heads/master.zip"],
+    "files": ["Released behavioural test suites", "https://github.com/marcotcr/checklist/tree/master/release_suites"],
+    "arxiv": "2005.04118"
+  },
+  "xnli": {
+    "file": ["XNLI 1.0 · multilingual evaluation", "https://dl.fbaipublicfiles.com/XNLI/XNLI-1.0.zip"],
+    "github": "facebookresearch/XNLI",
+    "arxiv": "1809.05053"
+  },
+  "mgsm": {
+    "files": ["Language-specific train and test splits", "https://huggingface.co/datasets/juletxara/mgsm/tree/main"],
+    "github": "google-research/url-nlp/tree/main/mgsm",
+    "arxiv": "2210.03057"
+  },
+  "belebele": {
+    "hf": "facebook/belebele",
+    "file": ["Multilingual reading comprehension", "data.zip"],
+    "arxiv": "2308.16884"
+  },
+  "bluex": {
+    "hf": "portuguese-benchmark-datasets/BLUEX",
+    "file": ["Exam questions", "data/questions-00000-of-00001.parquet"],
+    "arxiv": "2307.05410"
+  },
+  "flores": {
+    "hf": "facebook/flores",
+    "gated": true,
+    "guide": ["FLORES-200 language codes and evaluation", "https://github.com/facebookresearch/flores/tree/main/flores200"],
+    "arxiv": "2207.04672"
+  }
+}

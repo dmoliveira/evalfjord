@@ -10,6 +10,14 @@
 
 Choose a run size and open **View plan & sampling rules** to copy the planning command. Select a territory on the map to filter the catalogue. Bookmark benchmarks in your browser, or share a filtered table or grid using its URL. Execution ordering stays in the internal registry and queue; published catalogue exports and pages omit priority levels.
 
+### Find data, code and papers
+
+Open **Links** on any catalogue row or card. The first link takes you to a file, a collection of splits, an access request or a setup guide. The remaining links include GitHub repositories, Hugging Face datasets, papers, blog posts and leaderboards. Try [GSM8K](https://dmoliveira.github.io/evalfjord/tasks/gsm8k/#resources) or [GPQA Diamond](https://dmoliveira.github.io/evalfjord/tasks/gpqa/#resources).
+
+Use **More filters → All resources** to find [direct downloads](https://dmoliveira.github.io/evalfjord/?resource=download#catalogue) or [research papers](https://dmoliveira.github.io/evalfjord/?resource=paper#catalogue). Search also matches paper titles and arXiv IDs. Only the 11 pinned files labelled **Verified by EvalFjord** support `fjord get`. Other files come directly from their hosts and can change.
+
+The JSON and CSV catalogues include `resources` for each entry: a list of `kind`, `label`, `detail` and `url` objects, JSON-encoded in CSV. The separate `download` field contains the CLI lock or is empty.
+
 > [!IMPORTANT]
 > Verified means that the pinned file passed size, SHA-256 and parsing checks. Scores, licence clearance and model performance are separate questions. No commercial API is called.
 
@@ -121,3 +129,5 @@ The synthetic suite exercises every implemented adapter and all six planner size
 ## 🛠️ Contribute
 
 Read [the protocol](guide/PROTOCOL.md), take a row from [the queue](guide/queue.csv) and add a tested source. Rebuild with `python3 scripts/build.py`. See [the roadmap](ROADMAP.md) for acceptance criteria. Upstream rights and terms remain with their respective owners.
+
+To update links, edit the benchmark ID in [registry/resources.json](registry/resources.json). The build reuses its existing source, provider access rules and pinned file. For a `file`, give a split description and either a full HTTPS URL or a file path within the Hugging Face dataset. Use `files` for a collection and `guide` for setup instructions. Check each destination and add paper and blog titles to [registry/publications.json](registry/publications.json) so the site builds offline.
